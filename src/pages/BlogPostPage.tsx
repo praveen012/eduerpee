@@ -12,6 +12,20 @@ function formatDate(iso: string, lang: string) {
   return new Date(iso).toLocaleDateString(lang, { year: "numeric", month: "long", day: "numeric" });
 }
 
+// Short, honest "about the company" blurb shown at the end of every post — gives every
+// article a consistent Azamgarh/Purvanchal entity signal (useful for local SEO and for AI
+// answer engines checking brand/location consistency) without editing each post's body.
+const AUTHOR_BLURB: Record<string, { text: string; cta: string }> = {
+  en: {
+    text: "EduErpee Technology Private Limited is headquartered in Azamgarh (Purvanchal, Uttar Pradesh), building ERP software, custom development and AI solutions for clients on-site locally and remotely across India, the USA and the EU.",
+    cta: "See where we work →",
+  },
+  hi: {
+    text: "EduErpee Technology Private Limited का मुख्यालय आज़मगढ़ (पूर्वांचल, उत्तर प्रदेश) में है — यह ERP सॉफ्टवेयर, कस्टम डेवलपमेंट और AI सॉल्यूशंस क्लाइंट्स को लोकल ऑन-साइट और भारत, USA व EU में रिमोट, दोनों तरह से उपलब्ध कराता है।",
+    cta: "हम कहां काम करते हैं, देखें →",
+  },
+};
+
 function BlockRenderer({ block, lang }: { block: BlogBlock; lang: string }) {
   switch (block.type) {
     case "heading":
@@ -106,7 +120,16 @@ export default function BlogPostPage() {
                 <BlockRenderer key={i} block={block} lang={lang} />
               ))}
             </div>
-            <div className="mt-10 border-t border-ink-900/10 dark:border-white/10 pt-6">
+            <div className="mt-10 rounded-lg border border-ink-900/10 dark:border-white/10 bg-mist-100/60 dark:bg-navy-900/30 p-5">
+              <p className="text-[13px] leading-relaxed text-ink-600 dark:text-mist-200/75">
+                {(AUTHOR_BLURB[lang] ?? AUTHOR_BLURB.en).text}{" "}
+                <Link to={`/${lang}/locations`} className="font-medium text-brand-orange hover:underline">
+                  {(AUTHOR_BLURB[lang] ?? AUTHOR_BLURB.en).cta}
+                </Link>
+              </p>
+            </div>
+
+            <div className="mt-6 border-t border-ink-900/10 dark:border-white/10 pt-6">
               <Link
                 to={`/${lang}/blog`}
                 className="text-[12.5px] text-ink-500 dark:text-mist-200/60 hover:text-brand-orange"
