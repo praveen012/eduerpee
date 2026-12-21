@@ -393,9 +393,9 @@ export const contactInfo = {
     {
       label: "Registered Office",
       address: "519/216A, KATRA, Mubarak Pur, Azamgarh – Sadar, Uttar Pradesh, India – 276404",
-      // City-level coordinates (latlong.net / GeoNames) — swap for the exact Google Business Profile
-      // pin coordinates once the GBP listing for this office is verified, for maximum precision.
-      geo: { lat: 26.07207, lng: 83.18565 },
+      // Exact Google Business Profile pin coordinates for "Eduerpee Technology Private Limited"
+      // (maps.google.com place link, Dec 2026) — precise to the actual office location.
+      geo: { lat: 26.0888321, lng: 83.299857 },
     },
     {
       label: "Branch – Greater Noida",
