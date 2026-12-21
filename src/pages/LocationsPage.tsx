@@ -1,5 +1,8 @@
 import { MapPin, CheckCircle2 } from "lucide-react";
+import { Link } from "react-router-dom";
 import { SEO } from "@/components/common/SEO";
+import { cityPages } from "@/data/cityPages";
+import { useI18n } from "@/i18n/I18nProvider";
 import { PageHero } from "@/components/common/PageHero";
 import { Container } from "@/components/common/Container";
 import { SectionHeader } from "@/components/common/SectionHeader";
@@ -46,6 +49,7 @@ function officeLocalBusinessJsonLd(
 }
 
 function RegionGroup({ group }: { group: ServiceAreaGroup }) {
+  const { lang } = useI18n();
   return (
     <div>
       <h2 className="font-display text-2xl font-semibold tracking-tight text-ink-900 dark:text-mist-100">
@@ -55,18 +59,29 @@ function RegionGroup({ group }: { group: ServiceAreaGroup }) {
         {group.intro}
       </p>
       <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {group.cities.map((city) => (
-          <div
-            key={city.name}
-            className="flex items-start gap-3 rounded-lg border border-ink-900/10 dark:border-white/10 bg-white/90 dark:bg-navy-900/90 backdrop-blur-sm px-4 py-3.5"
-          >
-            <MapPin className="h-4 w-4 shrink-0 mt-0.5 text-brand-orange" />
-            <div>
-              <p className="text-[13.5px] font-semibold text-ink-800 dark:text-mist-100">{city.name}</p>
-              <p className="mt-0.5 text-[12.5px] leading-snug text-ink-500 dark:text-mist-200/60">{city.note}</p>
+        {group.cities.map((city) => {
+          const cityPage = cityPages.find((c) => c.cityName === city.name);
+          const content = (
+            <>
+              <MapPin className="h-4 w-4 shrink-0 mt-0.5 text-brand-orange" />
+              <div>
+                <p className="text-[13.5px] font-semibold text-ink-800 dark:text-mist-100">{city.name}</p>
+                <p className="mt-0.5 text-[12.5px] leading-snug text-ink-500 dark:text-mist-200/60">{city.note}</p>
+              </div>
+            </>
+          );
+          const className =
+            "flex items-start gap-3 rounded-lg border border-ink-900/10 dark:border-white/10 bg-white/90 dark:bg-navy-900/90 backdrop-blur-sm px-4 py-3.5 transition-colors hover:border-brand-orange/40";
+          return cityPage ? (
+            <Link key={city.name} to={`/${lang}/locations/${cityPage.slug}`} className={className}>
+              {content}
+            </Link>
+          ) : (
+            <div key={city.name} className={className}>
+              {content}
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
