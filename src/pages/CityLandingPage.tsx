@@ -8,7 +8,7 @@ import { CTAButton } from "@/components/common/CTAButton";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { Icon } from "@/utils/icon";
 import { services, contactInfo } from "@/data/content";
-import { cityPages } from "@/data/cityPages";
+import { useLocalizedCityPage } from "@/data/useLocalizedCityPage";
 import { useI18n } from "@/i18n/I18nProvider";
 
 const SITE_URL = "https://www.eduerpee.com";
@@ -16,7 +16,7 @@ const SITE_URL = "https://www.eduerpee.com";
 export default function CityLandingPage() {
   const { citySlug } = useParams();
   const { lang } = useI18n();
-  const city = cityPages.find((c) => c.slug === citySlug);
+  const city = useLocalizedCityPage(citySlug);
 
   if (!city) return <Navigate to={`/${lang}/404`} replace />;
 
