@@ -14,6 +14,7 @@ const ServiceDetailPage = lazy(() => import("@/pages/ServiceDetailPage"));
 const IndustriesPage = lazy(() => import("@/pages/IndustriesPage"));
 const LocationsPage = lazy(() => import("@/pages/LocationsPage"));
 const CityLandingPage = lazy(() => import("@/pages/CityLandingPage"));
+const SchoolErpCityPage = lazy(() => import("@/pages/SchoolErpCityPage"));
 const TechnologiesPage = lazy(() => import("@/pages/TechnologiesPage"));
 const CaseStudiesPage = lazy(() => import("@/pages/CaseStudiesPage"));
 const BlogPage = lazy(() => import("@/pages/BlogPage"));
@@ -49,6 +50,7 @@ export default function App() {
               <Route path="industries" element={<IndustriesPage />} />
               <Route path="locations" element={<LocationsPage />} />
               <Route path="locations/:citySlug" element={<CityLandingPage />} />
+              <Route path="school-erp-software/:citySlug" element={<SchoolErpCityPage />} />
               <Route path="technologies" element={<TechnologiesPage />} />
               <Route path="case-studies" element={<CaseStudiesPage />} />
               <Route path="clients" element={<CaseStudiesPage />} />

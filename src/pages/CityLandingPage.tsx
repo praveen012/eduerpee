@@ -8,6 +8,7 @@ import { CTAButton } from "@/components/common/CTAButton";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { Icon } from "@/utils/icon";
 import { services, contactInfo } from "@/data/content";
+import { schoolErpCityPages } from "@/data/schoolErpCityPages";
 import { useLocalizedCityPage } from "@/data/useLocalizedCityPage";
 import { useI18n } from "@/i18n/I18nProvider";
 
@@ -139,6 +140,14 @@ export default function CityLandingPage() {
               <MapPin className="h-4 w-4 text-brand-orange" />
               Nearest office: Azamgarh HQ, Uttar Pradesh
             </p>
+            {schoolErpCityPages.some((c) => c.slug === city.slug) && (
+              <Link
+                to={`/${lang}/school-erp-software/${city.slug}`}
+                className="text-[13px] font-medium text-brand-orange hover:underline"
+              >
+                School ERP Software in {city.cityName} →
+              </Link>
+            )}
             <CTAButton href={`/${lang}/contact`}>Talk to the Team</CTAButton>
             <Link
               to={`/${lang}/locations`}
