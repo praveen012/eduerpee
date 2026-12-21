@@ -17,15 +17,30 @@ import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 const SITE_URL = "https://www.eduerpee.com";
 
-function officeLocalBusinessJsonLd(group: ServiceAreaGroup, office: { address: string }) {
+function officeLocalBusinessJsonLd(
+  group: ServiceAreaGroup,
+  office: { address: string; geo?: { lat: number; lng: number } },
+) {
   return {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
+    "@id": `${SITE_URL}/en/locations#${group.id}`,
     name: `EduErpee Technology – ${group.heading}`,
     url: `${SITE_URL}/en/locations`,
+    image: `${SITE_URL}/logo.png`,
     telephone: contactInfo.phone,
     email: contactInfo.email,
+    priceRange: contactInfo.priceRange,
     address: { "@type": "PostalAddress", streetAddress: office.address, addressCountry: "IN" },
+    ...(office.geo && {
+      geo: { "@type": "GeoCoordinates", latitude: office.geo.lat, longitude: office.geo.lng },
+    }),
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: contactInfo.openingHours.days,
+      opens: contactInfo.openingHours.opens,
+      closes: contactInfo.openingHours.closes,
+    },
     areaServed: group.schemaAreaServed,
   };
 }
@@ -100,6 +115,19 @@ export default function LocationsPage() {
       <section className="py-16 sm:py-24">
         <Container className="space-y-16">
           <RegionGroup group={purvanchalGroup} />
+
+          <div className="overflow-hidden rounded-lg border border-ink-900/10 dark:border-white/10">
+            <iframe
+              title="EduErpee Technology — Azamgarh office location"
+              src={`https://www.google.com/maps?q=${encodeURIComponent(azamgarhOffice.address)}&output=embed`}
+              width="100%"
+              height="320"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+
           <RegionGroup group={delhiNcrGroup} />
 
           <div>

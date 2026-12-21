@@ -9,7 +9,7 @@ export const seoTranslations: Partial<Record<string, Partial<Record<SeoPageKey, 
     home: {
       title: "AI डेवलपमेंट, Azure क्लाउड और IT स्टाफ ऑगमेंटेशन",
       description:
-        "EduErpee Technology Private Limited स्कूलों, हेल्थकेयर, रिटेल और एंटरप्राइज़ बिज़नेस के लिए AI डेवलपमेंट, Microsoft Azure क्लाउड सॉल्यूशंस, कस्टम ERP सिस्टम्स और IT स्टाफ ऑगमेंटेशन प्रदान करता है — USA, EU और भारत में।",
+        "EduErpee Technology Private Limited का मुख्यालय आज़मगढ़ (पूर्वांचल, उत्तर प्रदेश) में है — यह स्कूलों, हेल्थकेयर, रिटेल और एंटरप्राइज़ बिज़नेस के लिए AI डेवलपमेंट, Microsoft Azure क्लाउड सॉल्यूशंस, कस्टम ERP सिस्टम्स और IT स्टाफ ऑगमेंटेशन प्रदान करता है — भारत, USA और EU में।",
     },
     about: {
       title: "हमारे बारे में",

@@ -386,14 +386,22 @@ export const trustStats = [
 export const contactInfo = {
   phone: "+91 91980 42867",
   email: "support@eduerpee.com",
+  // priceRange / openingHours are shared across both offices for schema.org LocalBusiness markup.
+  priceRange: "₹₹",
+  openingHours: { opens: "10:00", closes: "19:00", days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] },
   offices: [
     {
       label: "Registered Office",
       address: "519/216A, KATRA, Mubarak Pur, Azamgarh – Sadar, Uttar Pradesh, India – 276404",
+      // City-level coordinates (latlong.net / GeoNames) — swap for the exact Google Business Profile
+      // pin coordinates once the GBP listing for this office is verified, for maximum precision.
+      geo: { lat: 26.07207, lng: 83.18565 },
     },
     {
       label: "Branch – Greater Noida",
       address: "Lower Ground Floor, Near Shiva Smart City-2, Talabpur Dadri, Gr. Noida, Uttar Pradesh – 203207",
+      // City-level (Dadri, Greater Noida) coordinates — same precision caveat as above.
+      geo: { lat: 28.55057, lng: 77.55129 },
     },
   ],
   social: {

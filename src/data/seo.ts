@@ -13,7 +13,7 @@ export const seoBase = {
   home: {
     title: "AI Development, Azure Cloud & IT Staff Augmentation",
     description:
-      "EduErpee Technology Private Limited delivers AI development, Microsoft Azure cloud solutions, custom ERP systems and IT staff augmentation for schools, healthcare, retail and enterprise businesses across USA, EU and India.",
+      "EduErpee Technology Private Limited, headquartered in Azamgarh (Purvanchal, Uttar Pradesh), delivers AI development, Microsoft Azure cloud solutions, custom ERP systems and IT staff augmentation for schools, healthcare, retail and enterprise businesses across India, USA and the EU.",
   },
   about: {
     title: "About Us",

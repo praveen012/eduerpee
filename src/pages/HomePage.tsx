@@ -1,4 +1,5 @@
 import { SEO } from "@/components/common/SEO";
+import { contactInfo } from "@/data/content";
 import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 import { Hero } from "@/components/sections/Hero";
 import { ClientShowcase3D } from "@/components/sections/ClientShowcase3D";
@@ -24,28 +25,49 @@ export default function HomePage() {
     logo: "https://www.eduerpee.com/logo.png",
     email: "support@eduerpee.com",
     telephone: "+91-91980-42867",
-    address: [
+    priceRange: contactInfo.priceRange,
+    // Primary/registered address is the Azamgarh HQ — the strongest single-location signal for
+    // Purvanchal local search. Greater Noida is represented as a `department` branch (schema.org
+    // allows an Organization to list branch locations this way) rather than a second top-level
+    // address, which search engines can otherwise read as an ambiguous multi-location entity.
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "519/216A, KATRA, Mubarak Pur",
+      addressLocality: "Azamgarh",
+      addressRegion: "Uttar Pradesh",
+      postalCode: "276404",
+      addressCountry: "IN",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: contactInfo.offices[0].geo.lat,
+      longitude: contactInfo.offices[0].geo.lng,
+    },
+    department: [
       {
-        "@type": "PostalAddress",
-        streetAddress: "519/216A, KATRA, Mubarak Pur",
-        addressLocality: "Azamgarh",
-        addressRegion: "Uttar Pradesh",
-        postalCode: "276404",
-        addressCountry: "IN",
-      },
-      {
-        "@type": "PostalAddress",
-        streetAddress: "Lower Ground Floor, Near Shiva Smart City-2, Talabpur Dadri",
-        addressLocality: "Greater Noida",
-        addressRegion: "Uttar Pradesh",
-        postalCode: "203207",
-        addressCountry: "IN",
+        "@type": "ProfessionalService",
+        name: "EduErpee Technology – Greater Noida Branch",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Lower Ground Floor, Near Shiva Smart City-2, Talabpur Dadri",
+          addressLocality: "Greater Noida",
+          addressRegion: "Uttar Pradesh",
+          postalCode: "203207",
+          addressCountry: "IN",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: contactInfo.offices[1].geo.lat,
+          longitude: contactInfo.offices[1].geo.lng,
+        },
+        areaServed: ["Delhi NCR", "Greater Noida"],
       },
     ],
     // On-site support near Azamgarh/Greater Noida; remote delivery for every other area listed —
     // see src/data/locations.ts and the Locations page (/locations) for the honest breakdown.
     areaServed: [
       "Azamgarh",
+      "Purvanchal",
       "Varanasi",
       "Gorakhpur",
       "Lucknow",
