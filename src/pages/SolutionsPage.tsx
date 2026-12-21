@@ -5,14 +5,16 @@ import { SolutionCard } from "@/components/cards/SolutionCard";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { solutions } from "@/data/content";
 import { useLocalizedContent } from "@/data/useLocalizedContent";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 export default function SolutionsPage() {
   const { solutions: localizedSolutions } = useLocalizedContent();
+  const seo = useLocalizedSeo("solutions");
   return (
     <>
       <SEO
-        title="ERP & Software Solutions"
-        description="Ready-to-deploy software from EduErpee: school, institute, HRMS, CMS, inventory, library, transport, pathology lab, hospital & clinic systems, plus custom ERP/CRM."
+        title={seo.title}
+        description={seo.description}
         path="/solutions"
         jsonLd={{
           "@context": "https://schema.org",

@@ -3,13 +3,15 @@ import { PageHero } from "@/components/common/PageHero";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { services } from "@/data/content";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 export default function ServicesPage() {
+  const seo = useLocalizedSeo("services");
   return (
     <>
       <SEO
-        title="IT Services"
-        description="EduErpee Technology: web & mobile development, UI/UX, AI development with Claude & OpenAI, cloud & DevOps (Azure), digital marketing and IT consulting."
+        title={seo.title}
+        description={seo.description}
         path="/services"
         jsonLd={{
           "@context": "https://schema.org",

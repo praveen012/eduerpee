@@ -2,13 +2,15 @@ import { SEO } from "@/components/common/SEO";
 import { PageHero } from "@/components/common/PageHero";
 import { TechStackSection } from "@/components/sections/TechStackSection";
 import { FooterCTA } from "@/components/sections/FooterCTA";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 export default function TechnologiesPage() {
+  const seo = useLocalizedSeo("technologies");
   return (
     <>
       <SEO
-        title="Technology Stack"
-        description="The frontend, backend, database, cloud and AI technologies EduErpee Technology builds with."
+        title={seo.title}
+        description={seo.description}
         path="/technologies"
         jsonLd={{
           "@context": "https://schema.org",

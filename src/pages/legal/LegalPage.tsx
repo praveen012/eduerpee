@@ -1,5 +1,6 @@
 import { SEO } from "@/components/common/SEO";
 import { Container } from "@/components/common/Container";
+import { useLocalizedLegalSuffix } from "@/data/useLocalizedSeo";
 import type { ReactNode } from "react";
 
 export function LegalPage({
@@ -11,9 +12,10 @@ export function LegalPage({
   path: string;
   children: ReactNode;
 }) {
+  const suffix = useLocalizedLegalSuffix();
   return (
     <>
-      <SEO title={title} description={`${title} for EduErpee Technology Private Limited.`} path={path} />
+      <SEO title={title} description={`${title} ${suffix}`} path={path} />
       <section className="py-16 sm:py-24">
         <Container className="max-w-3xl">
           <h1 className="font-display text-3xl font-semibold text-ink-900 dark:text-mist-100">{title}</h1>

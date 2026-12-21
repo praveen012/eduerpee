@@ -1,4 +1,5 @@
 import { SEO } from "@/components/common/SEO";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 import { PageHero } from "@/components/common/PageHero";
 import { About } from "@/components/sections/About";
 import { WhyUsSection } from "@/components/sections/WhyUsSection";
@@ -6,11 +7,12 @@ import { TeamSection } from "@/components/sections/TeamSection";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 
 export default function AboutPage() {
+  const seo = useLocalizedSeo("about");
   return (
     <>
       <SEO
-        title="About Us"
-        description="EduErpee Technology Private Limited — a decade-old IT partner delivering ERP, software, cloud and AI solutions for 100+ businesses across USA, EU and India."
+        title={seo.title}
+        description={seo.description}
         path="/about"
         jsonLd={{
           "@context": "https://schema.org",

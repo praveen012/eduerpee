@@ -5,16 +5,18 @@ import { TestimonialCard } from "@/components/cards/TestimonialCard";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { testimonials } from "@/data/content";
 import { useLocalizedContent } from "@/data/useLocalizedContent";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 import { useI18n } from "@/i18n/I18nProvider";
 
 export default function CaseStudiesPage() {
   const { t } = useI18n();
   const { testimonials: localizedTestimonials } = useLocalizedContent();
+  const seo = useLocalizedSeo("caseStudies");
   return (
     <>
       <SEO
-        title="Case Studies & Client Success Stories"
-        description="Real results from EduErpee clients across e-commerce, real estate, wholesale, interior design and education."
+        title={seo.title}
+        description={seo.description}
         path="/case-studies"
         jsonLd={{
           "@context": "https://schema.org",

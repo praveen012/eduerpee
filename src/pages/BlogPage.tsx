@@ -7,6 +7,7 @@ import { FooterCTA } from "@/components/sections/FooterCTA";
 import { blogPosts } from "@/data/blogPosts";
 import { useLocalizedBlogPosts } from "@/data/useLocalizedBlogPost";
 import { useI18n } from "@/i18n/I18nProvider";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 const categories = [
   "AI & Automation", "ERP", "Software Development", "Cloud & DevOps",
@@ -21,12 +22,13 @@ function formatDate(iso: string, lang: string) {
 export default function BlogPage() {
   const { lang } = useI18n();
   const localizedPosts = useLocalizedBlogPosts();
+  const seo = useLocalizedSeo("blog");
 
   return (
     <>
       <SEO
-        title="Blog"
-        description="Insights on ERP, AI, cloud, cybersecurity and digital transformation from EduErpee Technology."
+        title={seo.title}
+        description={seo.description}
         path="/blog"
         jsonLd={{
           "@context": "https://schema.org",

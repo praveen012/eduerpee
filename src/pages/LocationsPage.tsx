@@ -13,6 +13,7 @@ import {
   locationFaqs,
   type ServiceAreaGroup,
 } from "@/data/locations";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 const SITE_URL = "https://www.eduerpee.com";
 
@@ -57,6 +58,7 @@ function RegionGroup({ group }: { group: ServiceAreaGroup }) {
 }
 
 export default function LocationsPage() {
+  const seo = useLocalizedSeo("locations");
   const azamgarhOffice = contactInfo.offices[0];
   const greaterNoidaOffice = contactInfo.offices[1];
 
@@ -84,8 +86,8 @@ export default function LocationsPage() {
   return (
     <>
       <SEO
-        title="Areas We Serve: Purvanchal, Delhi NCR & International Clients"
-        description="EduErpee Technology serves Azamgarh, Varanasi, Gorakhpur, Lucknow, Jaunpur, Mau and Delhi NCR with on-site support, plus remote delivery for clients across the USA, EU, UAE and the Gulf."
+        title={seo.title}
+        description={seo.description}
         path="/locations"
         jsonLd={jsonLd}
       />

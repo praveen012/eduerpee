@@ -5,14 +5,16 @@ import { TeamCard } from "@/components/cards/TeamCard";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { team } from "@/data/content";
 import { useLocalizedContent } from "@/data/useLocalizedContent";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 export default function TeamPage() {
   const { team: localizedTeam } = useLocalizedContent();
+  const seo = useLocalizedSeo("team");
   return (
     <>
       <SEO
-        title="Our Team"
-        description="Meet the leadership team at EduErpee Technology Private Limited."
+        title={seo.title}
+        description={seo.description}
         path="/team"
         jsonLd={{
           "@context": "https://schema.org",

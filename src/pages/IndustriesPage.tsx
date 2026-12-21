@@ -3,13 +3,15 @@ import { PageHero } from "@/components/common/PageHero";
 import { IndustriesSection } from "@/components/sections/IndustriesSection";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { industries } from "@/data/content";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 export default function IndustriesPage() {
+  const seo = useLocalizedSeo("industries");
   return (
     <>
       <SEO
-        title="Industries We Serve"
-        description="EduErpee builds technology for education, healthcare, retail, manufacturing, real estate, logistics and more."
+        title={seo.title}
+        description={seo.description}
         path="/industries"
         jsonLd={{
           "@context": "https://schema.org",

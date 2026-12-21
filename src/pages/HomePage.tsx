@@ -1,4 +1,5 @@
 import { SEO } from "@/components/common/SEO";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 import { Hero } from "@/components/sections/Hero";
 import { ClientShowcase3D } from "@/components/sections/ClientShowcase3D";
 import { About } from "@/components/sections/About";
@@ -14,6 +15,7 @@ import { GlobalPresenceSection } from "@/components/sections/GlobalPresenceSecti
 import { FooterCTA } from "@/components/sections/FooterCTA";
 
 export default function HomePage() {
+  const seo = useLocalizedSeo("home");
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -65,12 +67,7 @@ export default function HomePage() {
 
   return (
     <>
-      <SEO
-        title="AI Development, Azure Cloud & IT Staff Augmentation"
-        description="EduErpee Technology Private Limited delivers AI development, Microsoft Azure cloud solutions, custom ERP systems and IT staff augmentation for schools, healthcare, retail and enterprise businesses across USA, EU and India."
-        path="/"
-        jsonLd={jsonLd}
-      />
+      <SEO title={seo.title} description={seo.description} path="/" jsonLd={jsonLd} />
       <Hero />
       <ClientShowcase3D />
       <About />

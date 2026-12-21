@@ -3,14 +3,16 @@ import { PageHero } from "@/components/common/PageHero";
 import { Container } from "@/components/common/Container";
 import { CTAButton } from "@/components/common/CTAButton";
 import { useI18n } from "@/i18n/I18nProvider";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 export default function CareersPage() {
   const { lang } = useI18n();
+  const seo = useLocalizedSeo("careers");
   return (
     <>
       <SEO
-        title="Careers"
-        description="Careers at EduErpee Technology Private Limited."
+        title={seo.title}
+        description={seo.description}
         path="/careers"
         jsonLd={{
           "@context": "https://schema.org",

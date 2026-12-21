@@ -3,12 +3,14 @@ import { Container } from "@/components/common/Container";
 import { CTAButton } from "@/components/common/CTAButton";
 import { ModuleMap } from "@/components/common/ModuleMap";
 import { useI18n } from "@/i18n/I18nProvider";
+import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 
 export default function NotFoundPage() {
   const { t, lang } = useI18n();
+  const seo = useLocalizedSeo("notFound");
   return (
     <>
-      <SEO title="Page Not Found" description="The page you're looking for doesn't exist." path="/404" />
+      <SEO title={seo.title} description={seo.description} path="/404" />
       <section className="flex min-h-[70vh] items-center bg-navy-950">
         <Container className="grid grid-cols-1 items-center gap-10 py-20 lg:grid-cols-2">
           <div>
