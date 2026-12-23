@@ -84,6 +84,7 @@ export default function HomePage() {
       "https://instagram.com/eduerpeetechnology",
       "https://www.linkedin.com/company/eduerpee-technology",
       "https://www.youtube.com/@EduerpeeTechnology",
+      "https://www.justdial.com/Azamgarh/Eduerpee-Technology-Private-Limited",
     ],
   };
 
