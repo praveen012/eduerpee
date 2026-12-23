@@ -9,6 +9,11 @@ import { Icon } from "@/utils/icon";
 import { solutions } from "@/data/content";
 import { useLocalizedContent } from "@/data/useLocalizedContent";
 import { useI18n } from "@/i18n/I18nProvider";
+import {
+  solutionDetailLabels,
+  solutionDetailsEn,
+  solutionDetailsHi,
+} from "@/data/solutionDetails";
 
 export default function SolutionDetailPage() {
   const { slug } = useParams();
@@ -19,23 +24,47 @@ export default function SolutionDetailPage() {
 
   if (!solution || !localizedSolution) return <Navigate to={`/${lang}/404`} replace />;
 
+  // Hindi has its own copy; every other language falls back to English.
+  const labels = solutionDetailLabels[lang === "hi" ? "hi" : "en"];
+  const detail =
+    (lang === "hi" ? solutionDetailsHi[solution.id] : undefined) ?? solutionDetailsEn[solution.id];
+
+  const jsonLd: Record<string, unknown>[] = [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      name: `${labels.nameLead} ${localizedSolution.title}`,
+      applicationCategory: "BusinessApplication",
+      description: localizedSolution.description,
+      offers: { "@type": "Offer", availability: "https://schema.org/InStock" },
+      provider: { "@type": "Organization", name: "Eduerpee Technology", url: "https://www.eduerpee.com" },
+    },
+  ];
+  if (detail) {
+    jsonLd.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: detail.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    });
+  }
+
+  const h2 = "font-display text-xl font-semibold text-ink-900 dark:text-mist-100";
+  const para = "mt-3 text-[14px] leading-relaxed text-ink-500 dark:text-mist-200/70";
+
   return (
     <>
       <SEO
         title={localizedSolution.title}
         description={localizedSolution.description}
         path={solution.href}
-        jsonLd={{
-          "@context": "https://schema.org",
-          "@type": "SoftwareApplication",
-          name: `EduErpee ${solution.title}`,
-          applicationCategory: "BusinessApplication",
-          description: solution.description,
-          offers: { "@type": "Offer", availability: "https://schema.org/InStock" },
-        }}
+        jsonLd={jsonLd}
       />
       <PageHero
-        eyebrow="Solution"
+        eyebrow={labels.eyebrow}
         title={localizedSolution.title}
         description={localizedSolution.description}
         icon={<Icon name={solution.icon} className="h-6 w-6" />}
@@ -44,80 +73,82 @@ export default function SolutionDetailPage() {
       <section className="py-16 sm:py-24">
         <Container className="grid grid-cols-1 gap-12 lg:grid-cols-3">
           <div className="lg:col-span-2 space-y-10">
-            <div>
-              <h2 className="font-display text-xl font-semibold text-ink-900 dark:text-mist-100">
-                The problem
-              </h2>
-              <p className="mt-3 text-[14px] leading-relaxed text-ink-500 dark:text-mist-200/70">
-                Manual, spreadsheet-driven or disconnected processes slow teams down and create
-                errors that are expensive to fix later. {localizedSolution.title} replaces that patchwork
-                with one connected system.
-              </p>
-            </div>
+            {detail && (
+              <>
+                <div>
+                  <h2 className={h2}>{labels.problem}</h2>
+                  <p className={para}>{detail.problem}</p>
+                </div>
+                <div>
+                  <h2 className={h2}>{labels.whoFor}</h2>
+                  <p className={para}>{detail.whoFor}</p>
+                </div>
+              </>
+            )}
 
             <div>
-              <h2 className="font-display text-xl font-semibold text-ink-900 dark:text-mist-100">
-                Key features
-              </h2>
-              <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-2">
-                {localizedSolution.features.map((f) => (
-                  <div key={f} className="flex items-center gap-2 text-[13.5px] text-ink-700 dark:text-mist-200/85">
-                    <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-orange" />
-                    {f}
+              <h2 className={h2}>{labels.features}</h2>
+              {detail ? (
+                <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                  {detail.highlights.map((h) => (
+                    <div key={h.title} className="flex gap-2">
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" />
+                      <div>
+                        <h3 className="text-[13.5px] font-medium text-ink-800 dark:text-mist-200">{h.title}</h3>
+                        <p className="mt-1 text-[13px] leading-relaxed text-ink-500 dark:text-mist-200/65">{h.text}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-2">
+                  {localizedSolution.features.map((f) => (
+                    <div key={f} className="flex items-center gap-2 text-[13.5px] text-ink-700 dark:text-mist-200/85">
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-orange" />
+                      {f}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {detail && (
+              <>
+                <div>
+                  <h2 className={h2}>{labels.deployment}</h2>
+                  <p className={para}>{detail.deployment}</p>
+                </div>
+
+                <div>
+                  <h2 className={h2}>{labels.faq}</h2>
+                  <div className="mt-4 space-y-4">
+                    {detail.faqs.map((f) => (
+                      <div key={f.q}>
+                        <h3 className="text-[13.5px] font-medium text-ink-800 dark:text-mist-200">{f.q}</h3>
+                        <p className="mt-1 text-[13px] text-ink-500 dark:text-mist-200/65">{f.a}</p>
+                      </div>
+                    ))}
                   </div>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <h2 className="font-display text-xl font-semibold text-ink-900 dark:text-mist-100">
-                Deployment
-              </h2>
-              <p className="mt-3 text-[14px] leading-relaxed text-ink-500 dark:text-mist-200/70">
-                Deployed on cloud or on-premise, whichever fits — with an Android companion app,
-                staff training and 24/7 support included after go-live.
-              </p>
-            </div>
-
-            <div>
-              <h2 className="font-display text-xl font-semibold text-ink-900 dark:text-mist-100">FAQ</h2>
-              <div className="mt-4 space-y-4">
-                <div>
-                  <h3 className="text-[13.5px] font-medium text-ink-800 dark:text-mist-200">
-                    How long does setup take?
-                  </h3>
-                  <p className="mt-1 text-[13px] text-ink-500 dark:text-mist-200/65">
-                    Most clients are live within days, including data migration and staff training.
-                  </p>
                 </div>
-                <div>
-                  <h3 className="text-[13.5px] font-medium text-ink-800 dark:text-mist-200">
-                    Can it be customised to our workflow?
-                  </h3>
-                  <p className="mt-1 text-[13px] text-ink-500 dark:text-mist-200/65">
-                    Yes — every product is fully customisable to match existing processes rather
-                    than forcing a rebuild of how the business operates.
-                  </p>
-                </div>
-              </div>
-            </div>
+              </>
+            )}
           </div>
 
           <aside className="rounded-lg border border-ink-900/10 dark:border-white/10 p-6 h-fit">
             <h3 className="font-display text-[15px] font-semibold text-ink-900 dark:text-mist-100">
-              Book a free demo
+              {labels.demoTitle}
             </h3>
             <p className="mt-2 text-[13px] text-ink-500 dark:text-mist-200/70">
-              See {localizedSolution.title} configured for a business like yours — no commitment required.
+              {labels.demoText(localizedSolution.title)}
             </p>
             <CTAButton href={`/${lang}/contact`} className="mt-5 w-full justify-center">
-              Book Free Demo
+              {labels.demoCta}
             </CTAButton>
             <Link
               to={`/${lang}/solutions`}
               className="mt-3 block text-center text-[12.5px] text-ink-500 dark:text-mist-200/60 hover:text-brand-orange"
             >
-              ← Back to all solutions
+              {labels.back}
             </Link>
           </aside>
         </Container>
