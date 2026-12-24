@@ -5,6 +5,8 @@ import { useI18n } from "@/i18n/I18nProvider";
 import { contactInfo } from "@/data/content";
 import { primaryNav } from "@/data/nav";
 import { schoolErpCityPages } from "@/data/schoolErpCityPages";
+import { serviceCityLinks, serviceFooterGroups } from "@/data/serviceCityLinks";
+import type { ServiceKey } from "@/data/serviceCityTypes";
 import { FacebookIcon, InstagramIcon, LinkedinIcon, YoutubeIcon, WhatsappIcon } from "@/components/common/SocialIcons";
 
 export function Footer() {
@@ -132,6 +134,30 @@ export function Footer() {
             ))}
           </ul>
         </div>
+
+        {(Object.keys(serviceFooterGroups) as ServiceKey[]).map((key) => {
+          const cfg = serviceFooterGroups[key];
+          const items = serviceCityLinks.filter((p) => p.service === key);
+          return (
+            <div key={key} className="mt-8 border-t border-white/10 pt-8">
+              <h3 className="font-mono text-[11px] uppercase tracking-[0.16em] text-mist-200/40">
+                {(lang === "hi" ? cfg.hi : cfg.en).group}
+              </h3>
+              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                {items.map((page) => (
+                  <li key={page.slug}>
+                    <Link
+                      to={withLang(`/${cfg.path}/${page.slug}`)}
+                      className="inline-block py-1.5 text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors"
+                    >
+                      {(lang === "hi" ? cfg.hi : cfg.en).label(lang === "hi" ? page.hi : page.en)}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          );
+        })}
 
         <div className="mt-14 border-t border-white/10 pt-8 pb-16 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between md:pb-0">
           <p className="text-[12.5px] text-mist-200/40">

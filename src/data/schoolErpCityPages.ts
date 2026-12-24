@@ -350,4 +350,128 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       ],
     },
   },
+  {
+    slug: "ballia",
+    isHq: false,
+    en: {
+      cityName: "Ballia",
+      seoTitle: "School Management Software in Ballia",
+      seoDescription:
+        "School ERP software for Ballia schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+      heroDescription:
+        "School management software for Ballia, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
+      schoolContext: [
+        "Schools in Ballia often draw students from the town and from villages around it, which makes fee collection and attendance harder to keep tidy. A student's fee can be paid in parts by different family members, and a parent living a distance away may not hear about absences until much later.",
+        "A school management system lets the office record each payment against the student, see dues at a glance and send parents attendance and result updates. We set it up for Ballia schools remotely from Azamgarh, train your staff online, and come to the school when you ask us to. Starting with fees and attendance and adding other modules later keeps the first rollout simple.",
+      ],
+      faqs: [
+        {
+          question: "Does EduErpee have an office in Ballia?",
+          answer:
+            "No. The nearest office is our Azamgarh headquarters. Ballia schools are supported remotely, and the team can visit on request for demos and training.",
+        },
+        {
+          question: "Can parents who live far from the school get updates?",
+          answer:
+            "Yes. The parent portal and the Android companion app let parents see attendance, fees and results without visiting the school office.",
+        },
+        {
+          question: "Is school ERP and school management software the same thing?",
+          answer:
+            "Yes. Both names describe the same kind of system, covering admissions, attendance, fees, exams, the parent portal, payroll and library in one place.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "बलिया",
+      seoTitle: "बलिया में स्कूल मैनेजमेंट सॉफ्टवेयर",
+      seoDescription:
+        "बलिया के स्कूलों के लिए स्कूल ERP सॉफ्टवेयर — एडमिशन, अटेंडेंस, फीस, एग्ज़ाम और पैरेंट ऐप — EduErpee Technology से, आज़मगढ़ से रिमोट डिलीवरी और ज़रूरत पर ऑन-साइट विज़िट के साथ।",
+      heroDescription:
+        "बलिया के लिए स्कूल मैनेजमेंट सॉफ्टवेयर, हमारी आज़मगढ़ टीम द्वारा रिमोट सेटअप और सपोर्ट के साथ, और ज़रूरत पर ऑन-साइट विज़िट।",
+      schoolContext: [
+        "बलिया के स्कूलों में अक्सर शहर के साथ आसपास के गाँवों से भी बच्चे आते हैं, जिससे फीस कलेक्शन और अटेंडेंस का हिसाब साफ रखना कठिन होता है। किसी बच्चे की फीस परिवार के अलग-अलग लोग हिस्सों में जमा कर सकते हैं, और दूर रहने वाले पैरेंट को अनुपस्थिति का पता काफी देर से चलता है।",
+        "स्कूल मैनेजमेंट सिस्टम में ऑफिस हर भुगतान को छात्र के नाम दर्ज करता है, बकाया एक नज़र में देखता है और पैरेंट्स को अटेंडेंस व रिज़ल्ट के अपडेट भेजता है। हम बलिया के स्कूलों के लिए इसे आज़मगढ़ से रिमोट सेट करते हैं, आपके स्टाफ को ऑनलाइन ट्रेनिंग देते हैं, और आप कहें तब स्कूल आते हैं। फीस और अटेंडेंस से शुरू करके बाकी मॉड्यूल बाद में जोड़ने से पहला रोलआउट आसान रहता है।",
+      ],
+      faqs: [
+        {
+          question: "क्या EduErpee का बलिया में ऑफिस है?",
+          answer:
+            "नहीं। सबसे नज़दीकी ऑफिस हमारा आज़मगढ़ मुख्यालय है। बलिया के स्कूलों को रिमोट सपोर्ट मिलता है, और टीम डेमो व ट्रेनिंग के लिए ज़रूरत पर आ सकती है।",
+        },
+        {
+          question: "क्या स्कूल से दूर रहने वाले पैरेंट को अपडेट मिल सकते हैं?",
+          answer:
+            "जी हाँ। पैरेंट पोर्टल और Android कम्पैनियन ऐप से पैरेंट स्कूल ऑफिस आए बिना अटेंडेंस, फीस और रिज़ल्ट देख सकते हैं।",
+        },
+        {
+          question: "क्या स्कूल ERP और स्कूल मैनेजमेंट सॉफ्टवेयर एक ही चीज़ है?",
+          answer:
+            "जी हाँ। दोनों नाम एक ही तरह के सिस्टम के हैं, जिसमें एडमिशन, अटेंडेंस, फीस, एग्ज़ाम, पैरेंट पोर्टल, पेरोल और लाइब्रेरी एक जगह होते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    slug: "ghazipur",
+    isHq: false,
+    en: {
+      cityName: "Ghazipur",
+      seoTitle: "School ERP Software in Ghazipur",
+      seoDescription:
+        "School management ERP for Ghazipur schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+      heroDescription:
+        "School ERP for Ghazipur schools, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
+      schoolContext: [
+        "A Ghazipur school that has grown past a few hundred students often finds the same problem: the records are all there, but across a fee register, an attendance register and a stack of marksheets. Compiling a fee statement or a report card then takes a person several days of the term.",
+        "EduErpee's School Management ERP brings admissions, attendance, fees, exams, payroll and the library into one system with a parent portal. We set it up remotely from Azamgarh, help bring in existing student and fee records, and train your office staff and teachers online. We visit Ghazipur when you ask for it, for a demo or on go-live day.",
+      ],
+      faqs: [
+        {
+          question: "Does EduErpee have an office in Ghazipur?",
+          answer:
+            "No. The nearest office is our Azamgarh headquarters. Ghazipur schools are supported remotely, and the team can visit on request.",
+        },
+        {
+          question: "Can you bring our existing student and fee records into the system?",
+          answer:
+            "We help bring existing records in. The time needed depends on how organised your current registers or spreadsheets are.",
+        },
+        {
+          question: "How is the price decided?",
+          answer:
+            "Pricing is set per school based on the modules you need and the size of the school, and we give a quote after understanding your requirements.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "गाज़ीपुर",
+      seoTitle: "गाज़ीपुर में स्कूल ERP सॉफ्टवेयर",
+      seoDescription:
+        "गाज़ीपुर के स्कूलों के लिए स्कूल मैनेजमेंट ERP — एडमिशन, अटेंडेंस, फीस, एग्ज़ाम और पैरेंट ऐप — EduErpee Technology से, आज़मगढ़ से रिमोट डिलीवरी और ज़रूरत पर ऑन-साइट विज़िट के साथ।",
+      heroDescription:
+        "गाज़ीपुर के स्कूलों के लिए स्कूल ERP, हमारी आज़मगढ़ टीम द्वारा रिमोट सेटअप और सपोर्ट के साथ, और ज़रूरत पर ऑन-साइट विज़िट।",
+      schoolContext: [
+        "गाज़ीपुर का जो स्कूल कुछ सौ छात्रों से आगे बढ़ चुका है, वह अक्सर एक जैसी समस्या देखता है: रिकॉर्ड सब हैं, पर फीस रजिस्टर, अटेंडेंस रजिस्टर और मार्कशीट के ढेर में बिखरे हैं। फीस स्टेटमेंट या रिपोर्ट कार्ड बनाने में फिर किसी व्यक्ति के सत्र के कई दिन लग जाते हैं।",
+        "EduErpee का स्कूल मैनेजमेंट ERP एडमिशन, अटेंडेंस, फीस, एग्ज़ाम, पेरोल और लाइब्रेरी को पैरेंट पोर्टल के साथ एक सिस्टम में लाता है। हम इसे आज़मगढ़ से रिमोट सेट करते हैं, मौजूदा छात्र और फीस रिकॉर्ड लाने में मदद करते हैं, और आपके ऑफिस स्टाफ और शिक्षकों को ऑनलाइन ट्रेनिंग देते हैं। आप कहें तो डेमो या गो-लाइव के दिन गाज़ीपुर आते हैं।",
+      ],
+      faqs: [
+        {
+          question: "क्या EduErpee का गाज़ीपुर में ऑफिस है?",
+          answer:
+            "नहीं। सबसे नज़दीकी ऑफिस हमारा आज़मगढ़ मुख्यालय है। गाज़ीपुर के स्कूलों को रिमोट सपोर्ट मिलता है, और टीम माँगने पर आ सकती है।",
+        },
+        {
+          question: "क्या आप हमारे मौजूदा छात्र और फीस रिकॉर्ड सिस्टम में ला सकते हैं?",
+          answer:
+            "हम मौजूदा रिकॉर्ड लाने में मदद करते हैं। कितना समय लगेगा यह इस पर निर्भर है कि आपके मौजूदा रजिस्टर या स्प्रेडशीट कितने व्यवस्थित हैं।",
+        },
+        {
+          question: "कीमत कैसे तय होती है?",
+          answer:
+            "प्राइसिंग हर स्कूल के लिए उसके चुने मॉड्यूल और स्कूल के आकार के हिसाब से तय होती है, और आपकी ज़रूरत समझकर हम कोटेशन देते हैं।",
+        },
+      ],
+    },
+  },
 ];

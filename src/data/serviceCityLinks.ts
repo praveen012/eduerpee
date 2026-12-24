@@ -1,0 +1,55 @@
+// Lightweight link index for the footer (kept separate so the full page copy in
+// serviceCityPages.ts stays out of the main bundle). Must list the same slugs as the page
+// data — scripts check this at build time.
+import type { ServiceKey } from "./serviceCityTypes";
+
+export interface ServiceCityLink {
+  service: ServiceKey;
+  slug: string;
+  en: string;
+  hi: string;
+}
+
+export const serviceCityLinks: ServiceCityLink[] = [
+  { service: "hospital", slug: "mau", en: "Mau", hi: "मऊ" },
+  { service: "hospital", slug: "azamgarh", en: "Azamgarh", hi: "आज़मगढ़" },
+  { service: "hospital", slug: "ballia", en: "Ballia", hi: "बलिया" },
+  { service: "hospital", slug: "varanasi", en: "Varanasi", hi: "वाराणसी" },
+  { service: "hospital", slug: "ghazipur", en: "Ghazipur", hi: "गाज़ीपुर" },
+  { service: "institute", slug: "azamgarh", en: "Azamgarh", hi: "आज़मगढ़" },
+  { service: "institute", slug: "varanasi", en: "Varanasi", hi: "वाराणसी" },
+  { service: "institute", slug: "gorakhpur", en: "Gorakhpur", hi: "गोरखपुर" },
+  { service: "institute", slug: "jaunpur", en: "Jaunpur", hi: "जौनपुर" },
+  { service: "website", slug: "mau", en: "Mau", hi: "मऊ" },
+  { service: "website", slug: "azamgarh", en: "Azamgarh", hi: "आज़मगढ़" },
+  { service: "website", slug: "varanasi", en: "Varanasi", hi: "वाराणसी" },
+  { service: "website", slug: "gorakhpur", en: "Gorakhpur", hi: "गोरखपुर" },
+  { service: "website", slug: "ballia", en: "Ballia", hi: "बलिया" },
+  { service: "erp", slug: "purvanchal", en: "Purvanchal", hi: "पूर्वांचल" },
+];
+
+export const serviceFooterGroups: Record<
+  ServiceKey,
+  { path: string; en: { group: string; label: (c: string) => string }; hi: { group: string; label: (c: string) => string } }
+> = {
+  hospital: {
+    path: "hospital-management-software",
+    en: { group: "Hospital Management Software", label: (c) => `Hospital Software in ${c}` },
+    hi: { group: "हॉस्पिटल मैनेजमेंट सॉफ्टवेयर", label: (c) => `${c} में हॉस्पिटल सॉफ्टवेयर` },
+  },
+  institute: {
+    path: "institute-management-software",
+    en: { group: "Coaching & Institute Software", label: (c) => `Coaching & Institute Software in ${c}` },
+    hi: { group: "कोचिंग व इंस्टीट्यूट सॉफ्टवेयर", label: (c) => `${c} में कोचिंग व इंस्टीट्यूट सॉफ्टवेयर` },
+  },
+  website: {
+    path: "website-development-company",
+    en: { group: "Website Development & Designing", label: (c) => `Website Development in ${c}` },
+    hi: { group: "वेबसाइट डेवलपमेंट व डिज़ाइन", label: (c) => `${c} में वेबसाइट डेवलपमेंट` },
+  },
+  erp: {
+    path: "custom-erp-development",
+    en: { group: "Custom ERP Development", label: (c) => `Custom ERP Development in ${c}` },
+    hi: { group: "कस्टम ERP डेवलपमेंट", label: (c) => `${c} में कस्टम ERP डेवलपमेंट` },
+  },
+};
