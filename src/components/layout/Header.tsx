@@ -12,6 +12,7 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState<string | null>(null);
+  const [mobileSection, setMobileSection] = useState<string | null>(null);
   const [langOpen, setLangOpen] = useState(false);
   const { t, lang, languages, currentLanguage, setLanguage } = useI18n();
   const closeTimer = useRef<number | null>(null);
@@ -174,24 +175,39 @@ export function Header() {
       </Container>
 
       {mobileOpen && (
-        <div className="lg:hidden border-t border-ink-900/8 bg-white">
-          <Container className="py-4 flex flex-col gap-1">
+        <div className="lg:hidden max-h-[calc(100vh-76px)] overflow-y-auto border-t border-ink-900/8 bg-white">
+          <Container className="flex flex-col py-3">
             {primaryNav.map((item) => (
-              <div key={item.label}>
-                <Link
-                  to={withLang(item.href)}
-                  className="block py-2.5 text-[15px] font-medium text-ink-800"
-                  onClick={() => setMobileOpen(false)}
-                >
-                  {item.label}
-                </Link>
-                {item.children && (
-                  <div className="pl-3 border-l border-ink-900/10 ml-1 mb-2 flex flex-col gap-1">
+              <div key={item.label} className="border-b border-ink-900/6 last:border-b-0">
+                <div className="flex items-stretch">
+                  <Link
+                    to={withLang(item.href)}
+                    className="flex min-h-[48px] flex-1 items-center text-[15.5px] font-semibold text-ink-800"
+                    onClick={() => setMobileOpen(false)}
+                  >
+                    {item.label}
+                  </Link>
+                  {item.children && (
+                    <button
+                      type="button"
+                      aria-label={`${item.label} menu`}
+                      aria-expanded={mobileSection === item.label}
+                      onClick={() => setMobileSection((v) => (v === item.label ? null : item.label))}
+                      className="flex h-12 w-12 items-center justify-center text-ink-500"
+                    >
+                      <ChevronDown
+                        className={`h-5 w-5 transition-transform ${mobileSection === item.label ? "rotate-180" : ""}`}
+                      />
+                    </button>
+                  )}
+                </div>
+                {item.children && mobileSection === item.label && (
+                  <div className="mb-2 ml-1 flex flex-col border-l border-ink-900/10 pl-3">
                     {item.children.map((c) => (
                       <Link
                         key={c.label}
                         to={withLang(c.href)}
-                        className="py-1.5 text-[13.5px] text-ink-500"
+                        className="flex min-h-[44px] items-center text-[14px] text-ink-700 hover:text-brand-orange"
                         onClick={() => setMobileOpen(false)}
                       >
                         {c.label}
@@ -201,11 +217,33 @@ export function Header() {
                 )}
               </div>
             ))}
-            <div className="flex gap-2 mt-3">
+
+            <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Language">
+              {languages
+                .filter((l) => l.implemented)
+                .map((l) => (
+                  <button
+                    key={l.code}
+                    type="button"
+                    onClick={() => {
+                      setLanguage(l.code);
+                      setMobileOpen(false);
+                    }}
+                    className={`min-h-[40px] rounded-full border px-4 text-[13px] font-medium transition-colors ${
+                      l.code === lang
+                        ? "border-brand-orange bg-brand-orange/10 text-brand-orange"
+                        : "border-ink-900/12 text-ink-700 hover:border-brand-orange"
+                    }`}
+                  >
+                    {l.nativeLabel}
+                  </button>
+                ))}
+            </div>
+
+            <div className="mt-4 flex gap-2 pb-2">
               <CTAButton
                 href={withLang("/contact")}
                 className="flex-1 justify-center"
-                icon={false}
                 onClick={() => {
                   trackEvent("cta_click", { cta: "header_mobile_get_consultation" });
                   setMobileOpen(false);

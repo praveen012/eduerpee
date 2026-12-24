@@ -16,7 +16,7 @@ export function Footer() {
   return (
     <footer className="bg-navy-950 text-mist-200">
       <Container className="py-16">
-        <div className="grid grid-cols-2 gap-10 md:grid-cols-6">
+        <div className="grid grid-cols-2 gap-10 md:grid-cols-6 [&>*]:min-w-0">
           <div className="col-span-2">
             <img src="/logo-lockup-light.png" width={594} height={192} alt="EduErpee Technology" className="h-12 w-auto" />
             <p className="mt-4 text-[13.5px] leading-relaxed text-mist-200/60 max-w-xs">
@@ -49,7 +49,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5">
               {solutions.map((s) => (
                 <li key={s.label}>
-                  <Link to={withLang(s.href)} className="text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors">
+                  <Link to={withLang(s.href)} className="inline-block py-1.5 text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors">
                     {s.label}
                   </Link>
                 </li>
@@ -64,7 +64,7 @@ export function Footer() {
             <ul className="mt-4 space-y-2.5">
               {services.map((s) => (
                 <li key={s.label}>
-                  <Link to={withLang(s.href)} className="text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors">
+                  <Link to={withLang(s.href)} className="inline-block py-1.5 text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors">
                     {s.label}
                   </Link>
                 </li>
@@ -86,7 +86,7 @@ export function Footer() {
                 ["Blog", "/blog"],
               ].map(([label, href]) => (
                 <li key={label}>
-                  <Link to={withLang(href)} className="text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors">
+                  <Link to={withLang(href)} className="inline-block py-1.5 text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors">
                     {label}
                   </Link>
                 </li>
@@ -94,18 +94,18 @@ export function Footer() {
             </ul>
           </div>
 
-          <div>
+          <div className="col-span-2 md:col-span-1">
             <h3 className="font-mono text-[11px] uppercase tracking-[0.16em] text-mist-200/40">
               {t.footer.contact}
             </h3>
             <ul className="mt-4 space-y-3 text-[13.5px] text-mist-200/70">
               <li className="flex items-start gap-2">
                 <Phone className="h-4 w-4 mt-0.5 shrink-0 text-brand-orange" />
-                <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`}>{contactInfo.phone}</a>
+                <a href={`tel:${contactInfo.phone.replace(/\s/g, "")}`} className="inline-block py-1">{contactInfo.phone}</a>
               </li>
               <li className="flex items-start gap-2">
                 <Mail className="h-4 w-4 mt-0.5 shrink-0 text-brand-orange" />
-                <a href={`mailto:${contactInfo.email}`}>{contactInfo.email}</a>
+                <a href={`mailto:${contactInfo.email}`} className="inline-block min-w-0 break-all py-1">{contactInfo.email}</a>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-brand-orange" />
@@ -124,7 +124,7 @@ export function Footer() {
               <li key={page.slug}>
                 <Link
                   to={withLang(`/school-erp-software/${page.slug}`)}
-                  className="text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors"
+                  className="inline-block py-1.5 text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors"
                 >
                   {lang === "hi" ? `${page.hi.cityName} में स्कूल ERP` : `School ERP in ${page.en.cityName}`}
                 </Link>
@@ -133,15 +133,15 @@ export function Footer() {
           </ul>
         </div>
 
-        <div className="mt-14 border-t border-white/10 pt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 border-t border-white/10 pt-8 pb-16 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between md:pb-0">
           <p className="text-[12.5px] text-mist-200/40">
             © {new Date().getFullYear()} EduErpee Technology Private Limited. {t.footer.rights}
           </p>
           <div className="flex flex-wrap gap-x-5 gap-y-2 text-[12.5px] text-mist-200/50">
-            <Link to={withLang("/privacy-policy")} className="hover:text-mist-100">Privacy Policy</Link>
-            <Link to={withLang("/terms-and-conditions")} className="hover:text-mist-100">Terms &amp; Conditions</Link>
-            <Link to={withLang("/cookie-policy")} className="hover:text-mist-100">Cookie Policy</Link>
-            <Link to={withLang("/disclaimer")} className="hover:text-mist-100">Disclaimer</Link>
+            <Link to={withLang("/privacy-policy")} className="inline-block py-1 hover:text-mist-100">Privacy Policy</Link>
+            <Link to={withLang("/terms-and-conditions")} className="inline-block py-1 hover:text-mist-100">Terms &amp; Conditions</Link>
+            <Link to={withLang("/cookie-policy")} className="inline-block py-1 hover:text-mist-100">Cookie Policy</Link>
+            <Link to={withLang("/disclaimer")} className="inline-block py-1 hover:text-mist-100">Disclaimer</Link>
           </div>
         </div>
       </Container>
