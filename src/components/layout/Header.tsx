@@ -1,12 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { Menu, X, Search, Sun, Moon, ChevronDown, Globe2 } from "lucide-react";
+import { Menu, X, Search, ChevronDown, Globe2 } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { CTAButton } from "@/components/common/CTAButton";
 import { Icon } from "@/utils/icon";
 import { primaryNav } from "@/data/nav";
 import { useI18n } from "@/i18n/I18nProvider";
-import { useTheme } from "@/hooks/useTheme";
 import { trackEvent } from "@/utils/analytics";
 
 export function Header() {
@@ -15,7 +14,6 @@ export function Header() {
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [langOpen, setLangOpen] = useState(false);
   const { t, lang, languages, currentLanguage, setLanguage } = useI18n();
-  const { theme, toggle } = useTheme();
   const closeTimer = useRef<number | null>(null);
 
   useEffect(() => {
@@ -39,16 +37,23 @@ export function Header() {
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-mist-50/90 dark:bg-navy-950/90 backdrop-blur-md border-b border-ink-900/8 dark:border-white/8"
-          : "bg-transparent border-b border-transparent"
+          ? "bg-white/90 backdrop-blur-md border-b border-ink-900/8 shadow-[0_6px_24px_-12px_rgba(15,23,42,0.18)]"
+          : "bg-white/60 backdrop-blur-sm border-b border-transparent"
       }`}
     >
-      <Container className="flex min-h-[76px] items-center justify-between py-1">
-        <Link to={withLang("/")} className="flex items-center shrink-0">
-          <img src="/logo-wordmark-light.png" alt="EduErpee Technology" className="h-[60px] w-auto sm:h-[70px]" />
+      <Container className="flex min-h-[76px] items-center justify-between gap-4 py-1">
+        <Link to={withLang("/")} className="flex shrink-0 items-center">
+          <img
+            src="/logo-lockup.png"
+            width={594}
+            height={192}
+            alt="EduErpee Technology"
+            className="h-[48px] w-auto sm:h-[56px]"
+          />
         </Link>
+        <span className="hidden h-10 w-px shrink-0 bg-ink-900/10 xl:block" aria-hidden="true" />
 
-        <nav className="hidden lg:flex items-center gap-1">
+        <nav className="hidden lg:flex flex-1 items-center gap-0.5 xl:pl-2">
           {primaryNav.map((item, index) => (
             <div
               key={item.label}
@@ -59,10 +64,10 @@ export function Header() {
               <NavLink
                 to={withLang(item.href)}
                 className={({ isActive }) =>
-                  `flex items-center gap-1 rounded-md px-3.5 py-2 text-[14px] font-medium transition-colors ${
+                  `relative flex items-center gap-1 rounded-md px-3 py-2 text-[15px] font-medium transition-colors after:absolute after:inset-x-3 after:-bottom-[15px] after:h-[2px] after:rounded-full after:transition-colors ${
                     isActive
-                      ? "text-brand-orange"
-                      : "text-ink-700 dark:text-mist-200/90 hover:text-brand-orange"
+                      ? "text-brand-orange after:bg-brand-orange"
+                      : "text-ink-800 after:bg-transparent hover:text-brand-orange"
                   }`
                 }
               >
@@ -72,7 +77,7 @@ export function Header() {
 
               {item.children && openMenu === item.label && (
                 <div
-                  className={`absolute top-full mt-1 w-[560px] rounded-lg border border-ink-900/8 dark:border-white/10 bg-white dark:bg-navy-900 p-3 shadow-xl shadow-ink-900/10 ${
+                  className={`absolute top-full mt-1 w-[560px] rounded-lg border border-ink-900/8 bg-white p-3 shadow-xl shadow-ink-900/10 ${
                     // Edge-aware anchoring: items in the first half of the
                     // nav anchor to their own left edge, items in the
                     // second half anchor to their own right edge — a
@@ -90,14 +95,14 @@ export function Header() {
                       <Link
                         key={child.label}
                         to={withLang(child.href)}
-                        className="flex items-start gap-3 rounded-md p-3 hover:bg-mist-100 dark:hover:bg-white/5 transition-colors"
+                        className="flex items-start gap-3 rounded-md p-3 hover:bg-brand-orange/5 transition-colors"
                       >
                         {child.icon && (
                           <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-brand-orange/10 text-brand-orange">
                             <Icon name={child.icon} className="h-4 w-4" />
                           </span>
                         )}
-                        <span className="text-[13.5px] font-medium text-ink-800 dark:text-mist-200 leading-snug">
+                        <span className="text-[13.5px] font-medium text-ink-800 leading-snug">
                           {child.label}
                         </span>
                       </Link>
@@ -109,10 +114,10 @@ export function Header() {
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-2">
+        <div className="hidden lg:flex shrink-0 items-center gap-1.5">
           <button
             aria-label="Search"
-            className="rounded-md p-2 text-ink-700 dark:text-mist-200 hover:bg-ink-900/5 dark:hover:bg-white/10 transition-colors"
+            className="rounded-full p-2 text-ink-700 hover:bg-ink-900/5 transition-colors"
           >
             <Search className="h-[18px] w-[18px]" />
           </button>
@@ -120,13 +125,13 @@ export function Header() {
           <div className="relative">
             <button
               onClick={() => setLangOpen((v) => !v)}
-              className="flex items-center gap-1.5 rounded-md px-2.5 py-2 text-[13px] font-medium text-ink-700 dark:text-mist-200 hover:bg-ink-900/5 dark:hover:bg-white/10 transition-colors"
+              className="flex items-center gap-1.5 rounded-full px-2.5 py-2 text-[13px] font-medium text-ink-700 hover:bg-ink-900/5 transition-colors"
             >
               <Globe2 className="h-4 w-4" />
               {currentLanguage.code.toUpperCase()}
             </button>
             {langOpen && (
-              <div className="absolute right-0 top-full mt-1 max-h-80 w-56 overflow-y-auto rounded-lg border border-ink-900/8 dark:border-white/10 bg-white dark:bg-navy-900 p-1.5 shadow-xl">
+              <div className="absolute right-0 top-full mt-1 max-h-80 w-56 overflow-y-auto rounded-2xl border border-ink-900/8 bg-white p-1.5 shadow-xl">
                 {languages
                   .filter((l) => l.implemented)
                   .map((l) => (
@@ -136,10 +141,10 @@ export function Header() {
                         setLanguage(l.code);
                         setLangOpen(false);
                       }}
-                      className={`flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-[13px] transition-colors ${
+                      className={`flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-[13px] transition-colors ${
                         l.code === lang
                           ? "bg-brand-orange/10 text-brand-orange"
-                          : "text-ink-700 dark:text-mist-200 hover:bg-mist-100 dark:hover:bg-white/5"
+                          : "text-ink-700 hover:bg-mist-50"
                       }`}
                     >
                       <span>{l.nativeLabel}</span>
@@ -149,26 +154,10 @@ export function Header() {
             )}
           </div>
 
-          <button
-            aria-label="Toggle dark mode"
-            onClick={toggle}
-            className="rounded-md p-2 text-ink-700 dark:text-mist-200 hover:bg-ink-900/5 dark:hover:bg-white/10 transition-colors"
-          >
-            {theme === "dark" ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
-          </button>
-
           <CTAButton
             href={withLang("/contact")}
             size="md"
-            icon={false}
-            variant="secondary"
-            onClick={() => trackEvent("cta_click", { cta: "header_book_demo" })}
-          >
-            {t.nav.bookDemo}
-          </CTAButton>
-          <CTAButton
-            href={withLang("/contact")}
-            size="md"
+            className="!rounded-full whitespace-nowrap shadow-[0_8px_20px_-8px_rgba(232,100,10,0.7)]"
             onClick={() => trackEvent("cta_click", { cta: "header_get_consultation" })}
           >
             {t.nav.getConsultation}
@@ -176,7 +165,7 @@ export function Header() {
         </div>
 
         <button
-          className="lg:hidden rounded-md p-2 text-ink-800 dark:text-mist-100"
+          className="lg:hidden rounded-md p-2 text-ink-800"
           onClick={() => setMobileOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -185,24 +174,24 @@ export function Header() {
       </Container>
 
       {mobileOpen && (
-        <div className="lg:hidden border-t border-ink-900/8 dark:border-white/10 bg-mist-50 dark:bg-navy-950">
+        <div className="lg:hidden border-t border-ink-900/8 bg-white">
           <Container className="py-4 flex flex-col gap-1">
             {primaryNav.map((item) => (
               <div key={item.label}>
                 <Link
                   to={withLang(item.href)}
-                  className="block py-2.5 text-[15px] font-medium text-ink-800 dark:text-mist-200"
+                  className="block py-2.5 text-[15px] font-medium text-ink-800"
                   onClick={() => setMobileOpen(false)}
                 >
                   {item.label}
                 </Link>
                 {item.children && (
-                  <div className="pl-3 border-l border-ink-900/10 dark:border-white/10 ml-1 mb-2 flex flex-col gap-1">
+                  <div className="pl-3 border-l border-ink-900/10 ml-1 mb-2 flex flex-col gap-1">
                     {item.children.map((c) => (
                       <Link
                         key={c.label}
                         to={withLang(c.href)}
-                        className="py-1.5 text-[13.5px] text-ink-500 dark:text-mist-200/70"
+                        className="py-1.5 text-[13.5px] text-ink-500"
                         onClick={() => setMobileOpen(false)}
                       >
                         {c.label}

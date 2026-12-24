@@ -12,9 +12,9 @@ interface BaseProps {
 
 const variants: Record<string, string> = {
   primary:
-    "bg-brand-orange text-white hover:bg-brand-orange-dark shadow-[0_1px_0_rgba(0,0,0,0.05)]",
+    "bg-brand-orange text-white hover:bg-brand-orange-dark",
   secondary:
-    "bg-transparent text-ink-900 dark:text-mist-100 border border-ink-900/15 dark:border-mist-100/20 hover:border-brand-orange hover:text-brand-orange",
+    "bg-white text-ink-900 border border-ink-900/15 hover:border-brand-orange hover:text-brand-orange",
   ghost: "bg-white/10 text-white border border-white/25 hover:bg-white/20 backdrop-blur",
 };
 
@@ -37,7 +37,7 @@ export function CTAButton({
   className = "",
   ...rest
 }: Props) {
-  const classes = `group inline-flex items-center gap-2 rounded-md font-medium tracking-tight transition-colors duration-200 ${variants[variant]} ${sizes[size]} ${className}`;
+  const classes = `group inline-flex items-center gap-2 rounded-full font-semibold tracking-tight transition-colors duration-200 ${variants[variant]} ${sizes[size]} ${className}`;
 
   if ("href" in rest && rest.href) {
     const { href, external, ...anchorProps } = rest as {

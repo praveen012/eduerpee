@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Container } from "@/components/common/Container";
-import { BlueprintField } from "@/components/common/BlueprintField";
+import { HeroBackdrop } from "@/components/common/HeroBackdrop";
 
 export function PageHero({
   eyebrow,
@@ -14,26 +14,25 @@ export function PageHero({
   icon?: ReactNode;
 }) {
   return (
-    <section className="relative overflow-hidden bg-navy-950 py-16 sm:py-24">
-      <BlueprintField />
+    <section className="relative overflow-hidden py-16 sm:py-24">
+      <HeroBackdrop />
       <Container className="relative">
         {icon && (
           <span
-            className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-md"
-            style={{ background: "color-mix(in srgb, var(--color-copper) 15%, transparent)", color: "var(--color-copper)" }}
+            className="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-orange/10 text-brand-orange"
           >
             {icon}
           </span>
         )}
-        <span className="inline-flex items-center gap-2 font-body text-[13px]" style={{ color: "var(--color-graphite)" }}>
-          <span className="h-[5px] w-[5px] rounded-full" style={{ background: "var(--color-copper)" }} />
+        <span className="inline-flex items-center gap-2 rounded-full border border-ink-900/8 bg-white/80 px-3.5 py-1.5 text-[13px] font-medium text-ink-700 shadow-sm">
+          <span className="h-2 w-2 rounded-full bg-brand-orange" />
           {eyebrow}
         </span>
-        <h1 className="mt-3 max-w-2xl font-display text-3xl sm:text-5xl font-semibold tracking-tight" style={{ color: "var(--color-vellum)" }}>
+        <h1 className="mt-4 max-w-2xl font-display text-3xl sm:text-5xl font-extrabold tracking-[-0.025em] text-navy-950">
           {title}
         </h1>
         {description && (
-          <p className="mt-4 max-w-xl text-[15px] leading-relaxed" style={{ color: "var(--color-graphite)" }}>{description}</p>
+          <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-ink-700">{description}</p>
         )}
       </Container>
     </section>
