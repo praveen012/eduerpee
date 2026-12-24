@@ -30,6 +30,15 @@ export default function PrivacyPolicyPage() {
           the cookie banner — see our <a href="/en/cookie-policy" className="underline">Cookie Policy</a>.
         </li>
         <li>
+          <strong>Website chat assistant</strong> — if you use our chat assistant and choose to leave
+          an enquiry, the name, phone number, requirement, city and note you type are used only to
+          contact you about that enquiry. They are not stored on our website's servers. The enquiry is
+          prepared as a WhatsApp message that you send to us yourself, and a copy is emailed to our
+          team through our form-delivery provider (Web3Forms). Messages you type or speak while asking
+          general questions are answered in your browser; voice input, where used, is processed by your
+          browser's own speech service.
+        </li>
+        <li>
           <strong>Information from third parties</strong> — if you reach us via LinkedIn, WhatsApp or a
           similar platform, we may receive the profile details that platform shares with businesses.
         </li>
@@ -51,7 +60,7 @@ export default function PrivacyPolicyPage() {
       </h2>
       <p>
         We do not sell personal data. We share information only with: service providers who help us
-        run the business (hosting, email delivery, analytics, customer support and bot-protection
+        run the business (hosting, email and form delivery (such as Web3Forms), analytics, customer support and bot-protection
         providers such as Cloudflare Turnstile), each bound by confidentiality and data-protection
         obligations; professional advisors (accountants, auditors, lawyers) where necessary; and
         authorities where required by applicable law.
