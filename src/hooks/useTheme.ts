@@ -10,8 +10,8 @@ function applyTheme(theme: Theme) {
 
 export function useTheme() {
   const [theme, setThemeState] = useState<Theme>(() => {
-    if (typeof window === "undefined") return "system";
-    return (localStorage.getItem("eduerpee-theme") as Theme) || "system";
+    if (typeof window === "undefined") return "dark";
+    return (localStorage.getItem("eduerpee-theme") as Theme) || "dark";
   });
 
   useEffect(() => {

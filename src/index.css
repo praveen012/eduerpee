@@ -14,10 +14,10 @@
      orange via these two tokens without touching every file by hand. */
   --color-brand-orange: #E8640A; /* Primary — brand orange (from the logo) */
   --color-brand-orange-dark: #C2540A; /* Primary Dark — hover/darker orange */
-  --color-navy-950: #0B1220; /* Dark Background — Midnight Navy */
-  --color-navy-900: #111827; /* Dark Section — Dark Slate */
-  --color-navy-800: #1E293B; /* dark surface, between 900 and 700 */
-  --color-navy-700: #334155; /* border/divider on dark */
+  --color-navy-950: #060A14; /* Dark Background — Midnight Navy */
+  --color-navy-900: #0B1222; /* Dark Section — Dark Slate */
+  --color-navy-800: #141E33; /* dark surface, between 900 and 700 */
+  --color-navy-700: #26324D; /* border/divider on dark */
   --color-navy-600: #475569; /* secondary CTA border on dark */
   --color-ink-900: #0F172A; /* Main Text */
   --color-ink-700: #334155;
@@ -50,9 +50,9 @@
      matching the logo's own blue orbit ring. */
   --color-copper: #E8640A;
   --color-copper-dim: #C2540A;
-  --color-cyanotype: #1565C0; /* logo's orbit-ring blue */
+  --color-cyanotype: #38BDF8; /* logo's orbit-ring blue */
   --color-vellum: #F1F5F9; /* near-white headline text on dark */
-  --color-graphite: #94A3B8; /* secondary text on dark */
+  --color-graphite: #9FB0C8; /* secondary text on dark */
 
   /* ---- "Clear lab" light palette ----
      No longer used by anything live (the hero/below-hero sections that
@@ -68,7 +68,7 @@
   --color-teal-light: #3FB6C2;
   --color-sky: #60A5FA; /* repointed to spec's lighter "stat number / active nav" blue */
 
-  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", monospace;
 }
