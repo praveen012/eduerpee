@@ -14,7 +14,7 @@ export function EcosystemCore() {
             background:
               "radial-gradient(circle at 35% 30%, #3A4356 0%, #232B3D 35%, #141A28 68%, #0B0F19 100%)",
             boxShadow:
-              "inset -6px -6px 14px rgba(0,0,0,0.4), inset 4px 4px 10px rgba(37,99,235,0.18), 0 8px 16px -6px rgba(14,42,75,0.45)",
+              "inset -6px -6px 14px rgba(0,0,0,0.55), inset 4px 4px 10px rgba(37,99,235,0.18), 0 8px 16px -6px rgba(0,0,0,0.6)",
           }}
         >
           E

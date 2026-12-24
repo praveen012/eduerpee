@@ -6,12 +6,8 @@ import { useLocalizedContent } from "@/data/useLocalizedContent";
 import { Container } from "@/components/common/Container";
 import { SectionHeader } from "@/components/common/SectionHeader";
 import { useI18n } from "@/i18n/I18nProvider";
-import { useBreakpointTier } from "@/hooks/useBreakpointTier";
-import { orbits, tabletOrbits } from "./clientOrbitData";
-import { OrbitRing } from "./OrbitRing";
-import { EcosystemCore } from "./EcosystemCore";
-import { ConnectionLines } from "./ConnectionLines";
 import { ClientCard3D } from "./ClientCard3D";
+import { ClientSphere } from "./ClientSphere";
 
 /**
  * A CSS-only 3D "client ecosystem": 3 independently-rotating orbit rings
@@ -27,7 +23,6 @@ export function ClientShowcase3D() {
   const { t } = useI18n();
   const { testimonials, trustStats } = useLocalizedContent();
   const reducedMotion = useReducedMotion();
-  const tier = useBreakpointTier();
   const containerRef = useRef<HTMLDivElement>(null);
   const [parallax, setParallax] = useState({ x: 0, y: 0 });
 
@@ -42,7 +37,6 @@ export function ClientShowcase3D() {
 
   const onMouseLeave = () => setParallax({ x: 0, y: 0 });
 
-  const activeOrbits = tier === "desktop" ? orbits : tabletOrbits;
 
   // Auto-cycling real client quotes — pauses under prefers-reduced-motion
   // and while the person is reading (hover), advances every 4.5s otherwise.
@@ -56,12 +50,12 @@ export function ClientShowcase3D() {
   const activeQuote = testimonials[quoteIndex];
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-white via-[#F1F6FC] to-white py-20 sm:py-28">
+    <section className="relative overflow-hidden bg-navy-950 py-20 sm:py-28">
       <div
         className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(#0E2A4B 1px, transparent 1px), linear-gradient(90deg, #0E2A4B 1px, transparent 1px)",
+            "linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -73,6 +67,7 @@ export function ClientShowcase3D() {
           heading={t.clientShowcase.heading}
           description={t.clientShowcase.description}
           align="center"
+          light
         />
       </Container>
 
@@ -90,7 +85,7 @@ export function ClientShowcase3D() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.9, ease: "easeOut" }}
-            className="relative mx-auto w-full origin-center h-[314px] scale-[0.56] [perspective:1600px] min-[900px]:h-[358px] min-[900px]:scale-[0.64] lg:mx-0 lg:h-[403px] lg:scale-[0.72] xl:h-[459px] xl:scale-[0.82]"
+            className="relative mx-auto w-full origin-center h-[520px] scale-[0.62] [perspective:1800px] min-[900px]:scale-[0.7] lg:mx-0 lg:scale-[0.8] xl:scale-[0.92]"
           >
             <div
               className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 [transform-style:preserve-3d]"
@@ -99,20 +94,7 @@ export function ClientShowcase3D() {
                 transition: "transform 0.4s ease-out",
               }}
             >
-              <ConnectionLines radius={170} />
-              <EcosystemCore />
-              {activeOrbits.map((orbit, i) => (
-                <motion.div
-                  key={orbit.id}
-                  initial={{ opacity: 0 }}
-                  whileInView={{ opacity: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.7, delay: 0.15 + i * 0.2 }}
-                  className="[transform-style:preserve-3d]"
-                >
-                  <OrbitRing orbit={orbit} spinning={!reducedMotion} />
-                </motion.div>
-              ))}
+              <ClientSphere spinning={!reducedMotion} />
             </div>
           </motion.div>
 
@@ -139,7 +121,7 @@ export function ClientShowcase3D() {
                   exit={reducedMotion ? { opacity: 0 } : { opacity: 0, y: -14 }}
                   transition={{ duration: 0.45, ease: "easeOut" }}
                 >
-                  <p className="font-display text-[19px] font-semibold leading-[1.45] tracking-tight text-navy-950 sm:text-[21px]">
+                  <p className="font-display text-[19px] font-semibold leading-[1.45] tracking-tight text-mist-100 sm:text-[21px]">
                     "{activeQuote.quote}"
                   </p>
                   <div className="mt-5 flex items-center gap-3">
@@ -152,8 +134,8 @@ export function ClientShowcase3D() {
                         .toUpperCase()}
                     </span>
                     <span>
-                      <span className="block font-display text-[14px] font-semibold text-navy-950">{activeQuote.company}</span>
-                      <span className="block text-[12px] text-navy-700/70">{activeQuote.industry}</span>
+                      <span className="block font-display text-[14px] font-semibold text-mist-100">{activeQuote.company}</span>
+                      <span className="block text-[12px] text-mist-200/55">{activeQuote.industry}</span>
                     </span>
                   </div>
                 </motion.div>
@@ -173,18 +155,18 @@ export function ClientShowcase3D() {
                 >
                   <span
                     className={`block h-[3px] rounded-full transition-all duration-300 ${
-                      i === quoteIndex ? "w-7 bg-brand-orange" : "w-3.5 bg-navy-900/15 group-hover/dot:bg-navy-900/30"
+                      i === quoteIndex ? "w-7 bg-brand-orange" : "w-3.5 bg-white/15 group-hover/dot:bg-white/30"
                     }`}
                   />
                 </button>
               ))}
             </div>
 
-            <div className="mt-6 grid grid-cols-3 gap-3 border-t border-navy-900/10 pt-6">
+            <div className="mt-6 grid grid-cols-3 gap-3 border-t border-white/8 pt-6">
               {trustStats.slice(0, 3).map((s) => (
                 <div key={s.label}>
-                  <div className="font-display text-[20px] font-bold text-navy-950">{s.value}</div>
-                  <div className="mt-0.5 text-[11px] leading-tight text-navy-700/70">{s.label}</div>
+                  <div className="font-display text-[20px] font-bold text-mist-100">{s.value}</div>
+                  <div className="mt-0.5 text-[11px] leading-tight text-mist-200/55">{s.label}</div>
                 </div>
               ))}
             </div>
@@ -204,6 +186,10 @@ export function ClientShowcase3D() {
       </Container>
 
       <style>{`
+        @keyframes sphereSpin {
+          from { transform: rotateY(0deg); }
+          to { transform: rotateY(360deg); }
+        }
         @keyframes orbitSpinCW {
           from { transform: rotateY(0deg); }
           to { transform: rotateY(360deg); }
