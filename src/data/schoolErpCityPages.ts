@@ -474,4 +474,66 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       ],
     },
   },
+  {
+    slug: "deoria",
+    isHq: false,
+    en: {
+      cityName: "Deoria",
+      seoTitle: "School Management Software in Deoria",
+      seoDescription:
+        "School ERP software for Deoria schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+      heroDescription:
+        "School management software for Deoria, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
+      schoolContext: [
+        "Schools in Deoria often include both town schools and ones serving surrounding villages, and the office has to track fees paid in parts, daily attendance and report cards for all of them. When that lives in registers, a fee statement or a result sheet takes days, and parents hear about problems late.",
+        "EduErpee's School Management ERP brings admissions, attendance, fees, exams, payroll and the library into one system, with a parent portal and an Android companion app. We set it up remotely from Azamgarh, help bring in existing student and fee records, train your staff online, and visit Deoria on request. Starting with fees and attendance keeps the first rollout simple.",
+      ],
+      faqs: [
+        {
+          question: "Does EduErpee have an office in Deoria?",
+          answer:
+            "No. The nearest office is our Azamgarh headquarters. Deoria schools are supported remotely, and the team can visit on request for demos and training.",
+        },
+        {
+          question: "Is school ERP the same as school management software?",
+          answer:
+            "Yes. Both names describe the same kind of system, covering admissions, attendance, fees, exams, the parent portal, payroll and library in one place.",
+        },
+        {
+          question: "Can a small school afford it?",
+          answer:
+            "Pricing is set per school based on the modules you need, and starting with one or two modules keeps the initial cost lower. We give a quote after understanding your requirements.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "देवरिया",
+      seoTitle: "देवरिया में स्कूल मैनेजमेंट सॉफ्टवेयर",
+      seoDescription:
+        "देवरिया के स्कूलों के लिए स्कूल ERP सॉफ्टवेयर — एडमिशन, अटेंडेंस, फीस, एग्ज़ाम और पैरेंट ऐप — EduErpee Technology से, आज़मगढ़ से रिमोट डिलीवरी और ज़रूरत पर ऑन-साइट विज़िट के साथ।",
+      heroDescription:
+        "देवरिया के लिए स्कूल मैनेजमेंट सॉफ्टवेयर, हमारी आज़मगढ़ टीम द्वारा रिमोट सेटअप और सपोर्ट के साथ, और ज़रूरत पर ऑन-साइट विज़िट।",
+      schoolContext: [
+        "देवरिया के स्कूलों में शहर के स्कूल और आसपास के गाँवों को सेवा देने वाले स्कूल दोनों हैं, और ऑफिस को सबके लिए हिस्सों में जमा फीस, रोज़ की अटेंडेंस और रिपोर्ट कार्ड सँभालने होते हैं। जब यह रजिस्टरों में रहता है तो फीस स्टेटमेंट या रिज़ल्ट शीट में दिन लग जाते हैं, और पैरेंट्स को समस्याएँ देर से पता चलती हैं।",
+        "EduErpee का स्कूल मैनेजमेंट ERP एडमिशन, अटेंडेंस, फीस, एग्ज़ाम, पेरोल और लाइब्रेरी को पैरेंट पोर्टल और Android कम्पैनियन ऐप के साथ एक सिस्टम में लाता है। हम इसे आज़मगढ़ से रिमोट सेट करते हैं, मौजूदा छात्र और फीस रिकॉर्ड लाने में मदद करते हैं, स्टाफ को ऑनलाइन ट्रेनिंग देते हैं, और माँगने पर देवरिया आते हैं। फीस और अटेंडेंस से शुरू करने पर पहला रोलआउट आसान रहता है।",
+      ],
+      faqs: [
+        {
+          question: "क्या EduErpee का देवरिया में ऑफिस है?",
+          answer:
+            "नहीं। सबसे नज़दीकी ऑफिस हमारा आज़मगढ़ मुख्यालय है। देवरिया के स्कूलों को रिमोट सपोर्ट मिलता है, और टीम डेमो व ट्रेनिंग के लिए माँगने पर आ सकती है।",
+        },
+        {
+          question: "क्या स्कूल ERP और स्कूल मैनेजमेंट सॉफ्टवेयर एक ही चीज़ है?",
+          answer:
+            "जी हाँ। दोनों नाम एक ही तरह के सिस्टम के हैं, जिसमें एडमिशन, अटेंडेंस, फीस, एग्ज़ाम, पैरेंट पोर्टल, पेरोल और लाइब्रेरी एक जगह होते हैं।",
+        },
+        {
+          question: "क्या छोटा स्कूल इसे वहन कर सकता है?",
+          answer:
+            "प्राइसिंग हर स्कूल के लिए उसके चुने मॉड्यूल के हिसाब से तय होती है, और एक-दो मॉड्यूल से शुरुआत करने पर शुरुआती खर्च कम रहता है। ज़रूरत समझकर हम कोटेशन देते हैं।",
+        },
+      ],
+    },
+  },
 ];

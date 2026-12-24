@@ -16,6 +16,11 @@ export const serviceCityLinks: ServiceCityLink[] = [
   { service: "hospital", slug: "ballia", en: "Ballia", hi: "बलिया" },
   { service: "hospital", slug: "varanasi", en: "Varanasi", hi: "वाराणसी" },
   { service: "hospital", slug: "ghazipur", en: "Ghazipur", hi: "गाज़ीपुर" },
+  { service: "hospital", slug: "gorakhpur", en: "Gorakhpur", hi: "गोरखपुर" },
+  { service: "hospital", slug: "jaunpur", en: "Jaunpur", hi: "जौनपुर" },
+  { service: "hospital", slug: "deoria", en: "Deoria", hi: "देवरिया" },
+  { service: "hospital", slug: "mirzapur", en: "Mirzapur", hi: "मिर्ज़ापुर" },
+  { service: "hospital", slug: "kushinagar", en: "Kushinagar", hi: "कुशीनगर" },
   { service: "institute", slug: "azamgarh", en: "Azamgarh", hi: "आज़मगढ़" },
   { service: "institute", slug: "varanasi", en: "Varanasi", hi: "वाराणसी" },
   { service: "institute", slug: "gorakhpur", en: "Gorakhpur", hi: "गोरखपुर" },
@@ -25,6 +30,10 @@ export const serviceCityLinks: ServiceCityLink[] = [
   { service: "website", slug: "varanasi", en: "Varanasi", hi: "वाराणसी" },
   { service: "website", slug: "gorakhpur", en: "Gorakhpur", hi: "गोरखपुर" },
   { service: "website", slug: "ballia", en: "Ballia", hi: "बलिया" },
+  { service: "website", slug: "ghazipur", en: "Ghazipur", hi: "गाज़ीपुर" },
+  { service: "website", slug: "jaunpur", en: "Jaunpur", hi: "जौनपुर" },
+  { service: "website", slug: "deoria", en: "Deoria", hi: "देवरिया" },
+  { service: "website", slug: "mirzapur", en: "Mirzapur", hi: "मिर्ज़ापुर" },
   { service: "erp", slug: "purvanchal", en: "Purvanchal", hi: "पूर्वांचल" },
 ];
 

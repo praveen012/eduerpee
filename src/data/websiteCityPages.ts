@@ -319,4 +319,256 @@ export const websiteCityPages: ServiceCityPage[] = [
       ],
     },
   },
+  {
+    service: "website",
+    slug: "ghazipur",
+    isHq: false,
+    en: {
+      cityName: "Ghazipur",
+      seoTitle: "Website Development Company in Ghazipur",
+      seoDescription:
+        "Website development company serving Ghazipur — responsive business websites, clean design and enquiry forms — from EduErpee, delivered remotely from Azamgarh with visits on request.",
+      heroDescription:
+        "Website development for Ghazipur businesses, delivered remotely from Azamgarh.",
+      context: [
+        "Businesses in Ghazipur, from shops and schools to clinics and service providers, are looked up online by people deciding where to go or whom to call. A site that is out of date, slow on a phone or missing a clear contact route sends them to the next result.",
+        "EduErpee designs and builds responsive websites that open quickly on mobile, say plainly what you do and make it easy to call or send an enquiry. We work with Ghazipur businesses remotely from Azamgarh, share previews online as the site takes shape, and visit on request.",
+      ],
+      faqs: [
+        {
+          question: "What kind of websites do you build for Ghazipur businesses?",
+          answer:
+            "Company and business websites for shops, schools, clinics, service providers and similar businesses, designed around what your visitors want to do. Tell us about your business and we will propose the pages.",
+        },
+        {
+          question: "How much does a website cost?",
+          answer:
+            "We do not publish fixed prices because a simple site and a larger one are very different jobs. We give a quote after understanding your pages and requirements.",
+        },
+        {
+          question: "Do you have an office in Ghazipur?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Ghazipur remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "गाज़ीपुर",
+      seoTitle: "गाज़ीपुर में वेबसाइट डेवलपमेंट कंपनी",
+      seoDescription:
+        "गाज़ीपुर की सेवा करने वाली वेबसाइट डेवलपमेंट कंपनी — रेस्पॉन्सिव बिज़नेस वेबसाइट, साफ डिज़ाइन और इन्क्वायरी फॉर्म — EduErpee से, आज़मगढ़ से रिमोट सेवा और माँगने पर विज़िट।",
+      heroDescription:
+        "गाज़ीपुर के बिज़नेस के लिए वेबसाइट डेवलपमेंट, आज़मगढ़ से रिमोट सेवा के साथ।",
+      context: [
+        "गाज़ीपुर के बिज़नेस, चाहे दुकानें, स्कूल, क्लिनिक या सेवा प्रदाता हों, को लोग ऑनलाइन खोजते हैं यह तय करने के लिए कि कहाँ जाएँ या किसे फोन करें। पुरानी, फोन पर धीमी या संपर्क का साफ रास्ता न देने वाली साइट उन्हें अगले रिज़ल्ट पर भेज देती है।",
+        "EduErpee ऐसी रेस्पॉन्सिव वेबसाइट डिज़ाइन और डेवलप करता है जो मोबाइल पर तेज़ खुलें, साफ़ बताएँ कि आप क्या करते हैं और कॉल या इन्क्वायरी भेजना आसान बनाएँ। हम गाज़ीपुर के बिज़नेस के साथ आज़मगढ़ से रिमोट काम करते हैं, साइट बनते समय ऑनलाइन प्रिव्यू साझा करते हैं, और माँगने पर विज़िट करते हैं।",
+      ],
+      faqs: [
+        {
+          question: "आप गाज़ीपुर के बिज़नेस के लिए किस तरह की वेबसाइट बनाते हैं?",
+          answer:
+            "दुकानों, स्कूलों, क्लिनिक, सेवा प्रदाताओं और ऐसे बिज़नेस के लिए कंपनी और बिज़नेस वेबसाइट, इस आधार पर कि आपके विज़िटर क्या करना चाहते हैं। अपने बिज़नेस के बारे में बताइए, हम पेज सुझाएँगे।",
+        },
+        {
+          question: "वेबसाइट की कीमत कितनी होती है?",
+          answer:
+            "हम तय कीमतें प्रकाशित नहीं करते क्योंकि सादी साइट और बड़ी साइट बहुत अलग काम हैं। आपके पेज और ज़रूरतें समझकर हम कोटेशन देते हैं।",
+        },
+        {
+          question: "क्या गाज़ीपुर में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम गाज़ीपुर को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    service: "website",
+    slug: "jaunpur",
+    isHq: false,
+    en: {
+      cityName: "Jaunpur",
+      seoTitle: "Web Development Company in Jaunpur",
+      seoDescription:
+        "Web development company serving Jaunpur — responsive business websites, clean design and enquiry forms — from EduErpee in neighbouring Azamgarh, working remotely with visits on request.",
+      heroDescription:
+        "Web development for Jaunpur businesses, from a team in neighbouring Azamgarh.",
+      context: [
+        "Jaunpur has a large student population, so coaching centres, schools, hostels, shops and service providers here are often searched for by students and parents on their phones. A clear, fast website with your fees, timings, address and a way to enquire is what turns that search into a call.",
+        "EduErpee is a software company in neighbouring Azamgarh. We build responsive websites for Jaunpur businesses, with clean design, quick loading and simple enquiry forms, and we can add features such as an admin panel or custom forms as you grow. We work remotely and visit when it helps.",
+      ],
+      faqs: [
+        {
+          question: "Do you build websites for coaching centres and institutes in Jaunpur?",
+          answer:
+            "Yes. We design sites for coaching centres, institutes, schools and other businesses, showing courses, fees, timings and a way to enquire. We also build the management software behind them if you need it.",
+        },
+        {
+          question: "Can we update the site ourselves later?",
+          answer:
+            "Yes, we can build an admin or content panel so your team can update pages. Tell us what you want to change yourselves.",
+        },
+        {
+          question: "Do you have an office in Jaunpur?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Jaunpur remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "जौनपुर",
+      seoTitle: "जौनपुर में वेब डेवलपमेंट कंपनी",
+      seoDescription:
+        "जौनपुर की सेवा करने वाली वेब डेवलपमेंट कंपनी — रेस्पॉन्सिव बिज़नेस वेबसाइट, साफ डिज़ाइन और इन्क्वायरी फॉर्म — पड़ोसी आज़मगढ़ से EduErpee, रिमोट काम और माँगने पर विज़िट।",
+      heroDescription:
+        "जौनपुर के बिज़नेस के लिए वेब डेवलपमेंट, पड़ोसी आज़मगढ़ में बैठी टीम से।",
+      context: [
+        "जौनपुर में छात्रों की बड़ी संख्या है, इसलिए यहाँ के कोचिंग सेंटर, स्कूल, हॉस्टल, दुकानें और सेवा प्रदाता अक्सर छात्र और पैरेंट फोन पर खोजते हैं। आपकी फीस, समय, पते और पूछताछ के तरीके वाली साफ, तेज़ वेबसाइट उस खोज को कॉल में बदलती है।",
+        "EduErpee पड़ोसी आज़मगढ़ की सॉफ्टवेयर कंपनी है। हम जौनपुर के बिज़नेस के लिए साफ डिज़ाइन, तेज़ लोडिंग और सरल इन्क्वायरी फॉर्म वाली रेस्पॉन्सिव वेबसाइट बनाते हैं, और आपके बढ़ने पर एडमिन पैनल या कस्टम फॉर्म जैसे फीचर जोड़ सकते हैं। हम रिमोट काम करते हैं और काम का हो तो विज़िट भी।",
+      ],
+      faqs: [
+        {
+          question: "क्या आप जौनपुर के कोचिंग सेंटर और इंस्टीट्यूट के लिए वेबसाइट बनाते हैं?",
+          answer:
+            "जी हाँ। हम कोचिंग सेंटर, इंस्टीट्यूट, स्कूल और दूसरे बिज़नेस के लिए ऐसी साइट डिज़ाइन करते हैं जिसमें कोर्स, फीस, समय और पूछताछ का तरीका दिखे। ज़रूरत हो तो उनके पीछे का मैनेजमेंट सॉफ्टवेयर भी बनाते हैं।",
+        },
+        {
+          question: "क्या हम बाद में साइट खुद अपडेट कर सकते हैं?",
+          answer:
+            "जी हाँ, हम एडमिन या कंटेंट पैनल बना सकते हैं ताकि आपकी टीम पेज अपडेट कर सके। बताइए आप खुद क्या बदलना चाहते हैं।",
+        },
+        {
+          question: "क्या जौनपुर में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम जौनपुर को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    service: "website",
+    slug: "deoria",
+    isHq: false,
+    en: {
+      cityName: "Deoria",
+      seoTitle: "Website Development Company in Deoria",
+      seoDescription:
+        "Website development company serving Deoria — responsive business websites in Hindi or English, clean design and enquiry forms — from EduErpee, delivered remotely with visits on request.",
+      heroDescription:
+        "Website development for Deoria businesses, delivered remotely from Azamgarh.",
+      context: [
+        "Many businesses in Deoria are known by word of mouth, but a new customer will usually check online before visiting or calling. If they find no site, or one that is hard to read on a phone, the word of mouth does not get a chance to turn into a customer.",
+        "EduErpee builds responsive websites in English, Hindi or both, light enough to open on a mobile connection and clear about what you offer and where to find you. We work with Deoria businesses remotely from Azamgarh, with online previews, and visit on request.",
+      ],
+      faqs: [
+        {
+          question: "Can the site be in Hindi?",
+          answer:
+            "Yes. We can build it in Hindi, English or both, depending on who your customers are.",
+        },
+        {
+          question: "What do you need from us to start?",
+          answer:
+            "A short description of your business, your services, contact details and any logo or photos you have. We help with the rest.",
+        },
+        {
+          question: "Do you have an office in Deoria?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Deoria remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "देवरिया",
+      seoTitle: "देवरिया में वेबसाइट डेवलपमेंट कंपनी",
+      seoDescription:
+        "देवरिया की सेवा करने वाली वेबसाइट डेवलपमेंट कंपनी — हिंदी या अंग्रेज़ी में रेस्पॉन्सिव बिज़नेस वेबसाइट, साफ डिज़ाइन और इन्क्वायरी फॉर्म — EduErpee से, रिमोट सेवा और माँगने पर विज़िट।",
+      heroDescription:
+        "देवरिया के बिज़नेस के लिए वेबसाइट डेवलपमेंट, आज़मगढ़ से रिमोट सेवा के साथ।",
+      context: [
+        "देवरिया के कई बिज़नेस मुँहज़ुबानी जाने जाते हैं, पर नया ग्राहक आमतौर पर आने या फोन करने से पहले ऑनलाइन देखता है। अगर उसे साइट न मिले, या फोन पर पढ़ने में कठिन साइट मिले, तो मुँहज़ुबानी का असर ग्राहक में नहीं बदल पाता।",
+        "EduErpee अंग्रेज़ी, हिंदी या दोनों में रेस्पॉन्सिव वेबसाइट बनाता है, जो मोबाइल कनेक्शन पर खुलने जितनी हल्की हों और साफ़ बताएँ कि आप क्या देते हैं और कहाँ मिलेंगे। हम देवरिया के बिज़नेस के साथ आज़मगढ़ से रिमोट काम करते हैं, ऑनलाइन प्रिव्यू के साथ, और माँगने पर विज़िट।",
+      ],
+      faqs: [
+        {
+          question: "क्या साइट हिंदी में हो सकती है?",
+          answer:
+            "जी हाँ। आपके ग्राहक कौन हैं, इसके हिसाब से हम हिंदी, अंग्रेज़ी या दोनों में बना सकते हैं।",
+        },
+        {
+          question: "शुरू करने के लिए आपको हमसे क्या चाहिए?",
+          answer:
+            "आपके बिज़नेस का छोटा विवरण, सेवाएँ, संपर्क जानकारी और अगर कोई लोगो या फ़ोटो हैं तो वे। बाकी में हम मदद करते हैं।",
+        },
+        {
+          question: "क्या देवरिया में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम देवरिया को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    service: "website",
+    slug: "mirzapur",
+    isHq: false,
+    en: {
+      cityName: "Mirzapur",
+      seoTitle: "Website Designing Company in Mirzapur",
+      seoDescription:
+        "Website designing company serving Mirzapur — clean design, fast mobile websites and enquiry forms — from EduErpee, delivered remotely from Azamgarh with on-site visits on request.",
+      heroDescription:
+        "Website design and development for Mirzapur businesses, delivered remotely from Azamgarh.",
+      context: [
+        "Mirzapur sits between Varanasi and Prayagraj, so a business here competes for attention with others in both cities. A good website with a clear layout, your address, a map link and a way to enquire helps customers choose you rather than travel on.",
+        "EduErpee designs and develops websites with a focus on clean layout, fast loading on phones and a visible contact route. We plan the design around what your visitors are trying to do, and work with Mirzapur businesses remotely from Azamgarh, with online previews and visits on request.",
+      ],
+      faqs: [
+        {
+          question: "Do you handle both design and development?",
+          answer:
+            "Yes. We handle UI/UX design and development, so the site is planned around your visitors before it is built.",
+        },
+        {
+          question: "Do you also help after the website is live?",
+          answer:
+            "Yes. We offer hosting help, maintenance and ongoing support after launch.",
+        },
+        {
+          question: "Do you have an office in Mirzapur?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Mirzapur remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "मिर्ज़ापुर",
+      seoTitle: "मिर्ज़ापुर में वेबसाइट डिज़ाइनिंग कंपनी",
+      seoDescription:
+        "मिर्ज़ापुर की सेवा करने वाली वेबसाइट डिज़ाइनिंग कंपनी — साफ डिज़ाइन, तेज़ मोबाइल वेबसाइट और इन्क्वायरी फॉर्म — EduErpee से, आज़मगढ़ से रिमोट सेवा और माँगने पर विज़िट।",
+      heroDescription:
+        "मिर्ज़ापुर के बिज़नेस के लिए वेबसाइट डिज़ाइन और डेवलपमेंट, आज़मगढ़ से रिमोट सेवा के साथ।",
+      context: [
+        "मिर्ज़ापुर वाराणसी और प्रयागराज के बीच है, इसलिए यहाँ का बिज़नेस दोनों शहरों के दूसरे बिज़नेस से ध्यान के लिए मुकाबला करता है। साफ लेआउट, आपके पते, मैप लिंक और पूछताछ के तरीके वाली अच्छी वेबसाइट ग्राहकों को आगे जाने की बजाय आपको चुनने में मदद करती है।",
+        "EduErpee साफ लेआउट, फोन पर तेज़ लोडिंग और दिखने वाले संपर्क रास्ते पर ज़ोर देकर वेबसाइट डिज़ाइन और डेवलप करता है। हम डिज़ाइन इस हिसाब से बनाते हैं कि आपके विज़िटर क्या करना चाहते हैं, और मिर्ज़ापुर के बिज़नेस के साथ आज़मगढ़ से रिमोट काम करते हैं, ऑनलाइन प्रिव्यू और माँगने पर विज़िट के साथ।",
+      ],
+      faqs: [
+        {
+          question: "क्या आप डिज़ाइन और डेवलपमेंट दोनों करते हैं?",
+          answer:
+            "जी हाँ। हम UI/UX डिज़ाइन और डेवलपमेंट दोनों करते हैं, इसलिए बनाने से पहले साइट आपके विज़िटर को ध्यान में रखकर प्लान होती है।",
+        },
+        {
+          question: "क्या वेबसाइट लाइव होने के बाद भी आप मदद करते हैं?",
+          answer:
+            "जी हाँ। लॉन्च के बाद हम होस्टिंग में मदद, मेंटेनेंस और लगातार सपोर्ट देते हैं।",
+        },
+        {
+          question: "क्या मिर्ज़ापुर में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम मिर्ज़ापुर को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
 ];

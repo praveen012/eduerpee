@@ -320,4 +320,319 @@ export const hospitalCityPages: ServiceCityPage[] = [
       ],
     },
   },
+  {
+    service: "hospital",
+    slug: "gorakhpur",
+    isHq: false,
+    en: {
+      cityName: "Gorakhpur",
+      seoTitle: "Hospital Management Software in Gorakhpur",
+      seoDescription:
+        "Hospital management software for Gorakhpur hospitals and nursing homes — OPD, IPD, beds, pharmacy, billing and department records — from EduErpee, delivered remotely with visits on request.",
+      heroDescription:
+        "Hospital software for Gorakhpur, delivered remotely from Azamgarh with on-site visits on request.",
+      context: [
+        "Gorakhpur is one of the larger cities of eastern Uttar Pradesh, and its hospitals and nursing homes often see patients from a wide area around it. With several departments, a busy OPD and a pharmacy running side by side, a hospital that still copies details between registers loses time at every counter.",
+        "EduErpee's Hospital Management System puts OPD and IPD visits, bed allocation, pharmacy and billing on one patient record, with each department's records kept inside the same system. We work with Gorakhpur hospitals remotely from our Azamgarh office: the demo, setup and training are done online, and we visit on request.",
+      ],
+      faqs: [
+        {
+          question: "Is the software suitable for a multi-department hospital in Gorakhpur?",
+          answer:
+            "Yes. It is built for multi-department hospitals and nursing homes, with OPD, IPD, bed allocation, pharmacy, billing and department-wise records. We scope it after understanding your departments and users.",
+        },
+        {
+          question: "How is the price decided?",
+          answer:
+            "We do not publish fixed prices. The quote depends on your departments, number of users and requirements, and we give it after understanding your setup, usually together with a free demo.",
+        },
+        {
+          question: "Do you have an office in Gorakhpur?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Gorakhpur remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "गोरखपुर",
+      seoTitle: "गोरखपुर में हॉस्पिटल मैनेजमेंट सॉफ्टवेयर",
+      seoDescription:
+        "गोरखपुर के अस्पतालों और नर्सिंग होम के लिए हॉस्पिटल मैनेजमेंट सॉफ्टवेयर — OPD, IPD, बेड, फार्मेसी, बिलिंग और विभाग रिकॉर्ड — EduErpee से, रिमोट सेवा और माँगने पर विज़िट।",
+      heroDescription:
+        "गोरखपुर के लिए हॉस्पिटल सॉफ्टवेयर, आज़मगढ़ से रिमोट सेवा और माँगने पर ऑन-साइट विज़िट के साथ।",
+      context: [
+        "गोरखपुर पूर्वी उत्तर प्रदेश के बड़े शहरों में है, और यहाँ के अस्पतालों और नर्सिंग होम में आसपास के बड़े इलाके से मरीज़ आते हैं। जब कई विभाग, व्यस्त OPD और फार्मेसी साथ चलते हैं, तो जो अस्पताल अब भी रजिस्टरों के बीच जानकारी उतारता है वह हर काउंटर पर समय गँवाता है।",
+        "EduErpee का हॉस्पिटल मैनेजमेंट सिस्टम OPD और IPD विज़िट, बेड आवंटन, फार्मेसी और बिलिंग को एक पेशेंट रिकॉर्ड पर लाता है, और हर विभाग के रिकॉर्ड उसी सिस्टम में रहते हैं। हम गोरखपुर के अस्पतालों के साथ आज़मगढ़ ऑफिस से रिमोट काम करते हैं: डेमो, सेटअप और ट्रेनिंग ऑनलाइन, और माँगने पर विज़िट।",
+      ],
+      faqs: [
+        {
+          question: "क्या यह सॉफ्टवेयर गोरखपुर के मल्टी-डिपार्टमेंट अस्पताल के लिए ठीक है?",
+          answer:
+            "जी हाँ। यह कई विभागों वाले अस्पतालों और नर्सिंग होम के लिए बना है, जिसमें OPD, IPD, बेड आवंटन, फार्मेसी, बिलिंग और विभाग-वार रिकॉर्ड हैं। आपके विभाग और यूज़र समझकर हम स्कोप तय करते हैं।",
+        },
+        {
+          question: "कीमत कैसे तय होती है?",
+          answer:
+            "हम तय कीमतें प्रकाशित नहीं करते। कोटेशन आपके विभागों, यूज़र की संख्या और ज़रूरतों पर निर्भर करता है, और आपका सेटअप समझने के बाद, आमतौर पर फ्री डेमो के साथ दिया जाता है।",
+        },
+        {
+          question: "क्या गोरखपुर में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम गोरखपुर को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    service: "hospital",
+    slug: "jaunpur",
+    isHq: false,
+    en: {
+      cityName: "Jaunpur",
+      seoTitle: "Hospital Management Software in Jaunpur",
+      seoDescription:
+        "Hospital software for Jaunpur hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee in neighbouring Azamgarh, remote setup with visits on request.",
+      heroDescription:
+        "Hospital management software for Jaunpur, supported by a team based in neighbouring Azamgarh.",
+      context: [
+        "Jaunpur is the district next to Azamgarh, and a nursing home or private hospital here usually starts out running reception, pharmacy and billing from separate books. As admissions grow, finding a patient's earlier visit or matching a pharmacy bill to the right person takes longer than it should.",
+        "EduErpee's Hospital Management System connects OPD and IPD, bed allocation, pharmacy and billing around one patient record. Our office is in neighbouring Azamgarh, so Jaunpur hospitals get remote setup and support, with a visit for training or go-live whenever you ask.",
+      ],
+      faqs: [
+        {
+          question: "Can a small nursing home in Jaunpur use this?",
+          answer:
+            "Yes. It is set up around your departments and workflow, so a nursing home with OPD, a few beds, a pharmacy and billing can use it. If you only run a single-doctor clinic, our Clinic Software is the simpler fit.",
+        },
+        {
+          question: "Can existing patient records be brought in?",
+          answer:
+            "We help bring existing records in. How long that takes depends on how organised your current registers or spreadsheets are, and we can estimate once we have seen them.",
+        },
+        {
+          question: "Do you have an office in Jaunpur?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Jaunpur remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "जौनपुर",
+      seoTitle: "जौनपुर में हॉस्पिटल मैनेजमेंट सॉफ्टवेयर",
+      seoDescription:
+        "जौनपुर के अस्पतालों और नर्सिंग होम के लिए हॉस्पिटल सॉफ्टवेयर — OPD, IPD, बेड, फार्मेसी और बिलिंग एक सिस्टम में — पड़ोसी आज़मगढ़ से EduErpee, रिमोट सेटअप और माँगने पर विज़िट।",
+      heroDescription:
+        "जौनपुर के लिए हॉस्पिटल मैनेजमेंट सॉफ्टवेयर, पड़ोसी आज़मगढ़ में बैठी टीम के सपोर्ट के साथ।",
+      context: [
+        "जौनपुर आज़मगढ़ के बगल का ज़िला है, और यहाँ का नर्सिंग होम या प्राइवेट अस्पताल आमतौर पर रिसेप्शन, फार्मेसी और बिलिंग अलग-अलग बहियों से चलाना शुरू करता है। एडमिशन बढ़ने पर मरीज़ की पुरानी विज़िट ढूँढने या फार्मेसी बिल सही व्यक्ति से मिलाने में ज़रूरत से ज़्यादा समय लगता है।",
+        "EduErpee का हॉस्पिटल मैनेजमेंट सिस्टम OPD और IPD, बेड आवंटन, फार्मेसी और बिलिंग को एक पेशेंट रिकॉर्ड से जोड़ता है। हमारा ऑफिस पड़ोसी आज़मगढ़ में है, इसलिए जौनपुर के अस्पतालों को रिमोट सेटअप और सपोर्ट मिलता है, और आप जब कहें ट्रेनिंग या गो-लाइव के लिए विज़िट।",
+      ],
+      faqs: [
+        {
+          question: "क्या जौनपुर का छोटा नर्सिंग होम इसे इस्तेमाल कर सकता है?",
+          answer:
+            "जी हाँ। यह आपके विभागों और वर्कफ़्लो के हिसाब से सेट होता है, इसलिए OPD, कुछ बेड, फार्मेसी और बिलिंग वाला नर्सिंग होम इसे चला सकता है। अगर आप सिर्फ एक डॉक्टर का क्लिनिक चलाते हैं तो हमारा क्लिनिक सॉफ्टवेयर ज़्यादा सरल रहेगा।",
+        },
+        {
+          question: "क्या मौजूदा मरीज़ों के रिकॉर्ड लाए जा सकते हैं?",
+          answer:
+            "हम मौजूदा रिकॉर्ड लाने में मदद करते हैं। कितना समय लगेगा यह इस पर निर्भर है कि आपके रजिस्टर या स्प्रेडशीट कितने व्यवस्थित हैं, और उन्हें देखकर हम अनुमान दे सकते हैं।",
+        },
+        {
+          question: "क्या जौनपुर में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम जौनपुर को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    service: "hospital",
+    slug: "deoria",
+    isHq: false,
+    en: {
+      cityName: "Deoria",
+      seoTitle: "Hospital Management Software in Deoria",
+      seoDescription:
+        "Hospital management software for Deoria hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee, delivered remotely with on-site visits on request.",
+      heroDescription:
+        "Hospital software for Deoria, delivered remotely from Azamgarh, with a visit whenever you ask.",
+      context: [
+        "A hospital or nursing home in Deoria serves a district in eastern Uttar Pradesh, and for many of them the registration desk, the pharmacy and the billing counter each keep their own paper. That works until the OPD gets busy, when patients wait while someone finds an earlier record or totals a bill by hand.",
+        "EduErpee's hospital software keeps OPD and IPD, beds, pharmacy and billing in one patient record, so details are entered once. We work with Deoria hospitals remotely from Azamgarh, train your staff online, and come to Deoria on request. You do not need an IT team to begin.",
+      ],
+      faqs: [
+        {
+          question: "Do we need an IT team to run this in Deoria?",
+          answer:
+            "No. We handle setup and train your reception, pharmacy and billing staff. After go-live, support is available by phone, email and WhatsApp.",
+        },
+        {
+          question: "Can we start with just billing and pharmacy?",
+          answer:
+            "Tell us what you need first. The system is configured for the departments you actually run, so you can begin with the parts that cause the most delay.",
+        },
+        {
+          question: "Do you have an office in Deoria?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Deoria remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "देवरिया",
+      seoTitle: "देवरिया में हॉस्पिटल मैनेजमेंट सॉफ्टवेयर",
+      seoDescription:
+        "देवरिया के अस्पतालों और नर्सिंग होम के लिए हॉस्पिटल मैनेजमेंट सॉफ्टवेयर — OPD, IPD, बेड, फार्मेसी और बिलिंग एक सिस्टम में — EduErpee से, रिमोट सेवा और माँगने पर विज़िट।",
+      heroDescription:
+        "देवरिया के लिए हॉस्पिटल सॉफ्टवेयर, आज़मगढ़ से रिमोट सेवा के साथ, और आप जब कहें तब विज़िट।",
+      context: [
+        "देवरिया के अस्पताल या नर्सिंग होम पूर्वी उत्तर प्रदेश के एक ज़िले को सेवा देते हैं, और कइयों में रजिस्ट्रेशन डेस्क, फार्मेसी और बिलिंग काउंटर अपना-अपना कागज़ रखते हैं। यह तब तक चलता है जब तक OPD व्यस्त न हो, फिर मरीज़ इंतज़ार करते हैं जबकि कोई पुराना रिकॉर्ड ढूँढता या बिल हाथ से जोड़ता है।",
+        "EduErpee का हॉस्पिटल सॉफ्टवेयर OPD और IPD, बेड, फार्मेसी और बिलिंग को एक पेशेंट रिकॉर्ड में रखता है, इसलिए जानकारी एक ही बार भरी जाती है। हम देवरिया के अस्पतालों के साथ आज़मगढ़ से रिमोट काम करते हैं, आपके स्टाफ को ऑनलाइन ट्रेनिंग देते हैं, और माँगने पर देवरिया आते हैं। शुरू करने के लिए आपको IT टीम की ज़रूरत नहीं।",
+      ],
+      faqs: [
+        {
+          question: "क्या देवरिया में इसे चलाने के लिए IT टीम चाहिए?",
+          answer:
+            "नहीं। सेटअप हम करते हैं और आपके रिसेप्शन, फार्मेसी व बिलिंग स्टाफ को ट्रेनिंग देते हैं। गो-लाइव के बाद सपोर्ट फोन, ईमेल और WhatsApp पर मिलता है।",
+        },
+        {
+          question: "क्या हम सिर्फ बिलिंग और फार्मेसी से शुरू कर सकते हैं?",
+          answer:
+            "पहले बताइए आपको क्या चाहिए। सिस्टम उन्हीं विभागों के लिए सेट होता है जो आप सच में चलाते हैं, इसलिए आप उन हिस्सों से शुरू कर सकते हैं जिनमें सबसे ज़्यादा देरी होती है।",
+        },
+        {
+          question: "क्या देवरिया में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम देवरिया को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    service: "hospital",
+    slug: "mirzapur",
+    isHq: false,
+    en: {
+      cityName: "Mirzapur",
+      seoTitle: "Hospital Management Software in Mirzapur",
+      seoDescription:
+        "Hospital software for Mirzapur hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee, delivered remotely with on-site visits on request.",
+      heroDescription:
+        "Hospital management software for Mirzapur, delivered remotely from Azamgarh with a visit on request.",
+      context: [
+        "Mirzapur lies between Varanasi and Prayagraj, and patients there often choose between local hospitals and travelling to a bigger city. A hospital or nursing home that wants to keep those patients needs short waits at OPD, accurate bills and records it can find quickly.",
+        "EduErpee's Hospital Management System ties OPD and IPD, bed allocation, pharmacy and billing to one patient record, which shortens each of those steps. We set it up for Mirzapur hospitals remotely from Azamgarh and train your staff online, and we visit when you ask us to.",
+      ],
+      faqs: [
+        {
+          question: "Will this shorten waiting time at the counters?",
+          answer:
+            "It removes repeated data entry, since a patient's details are entered once and shared across OPD, pharmacy and billing. We cannot promise a specific time saving, because it depends on how your hospital works today.",
+        },
+        {
+          question: "How does support work from Azamgarh?",
+          answer:
+            "Support is by phone, email and WhatsApp, Monday to Saturday, 10:00 to 19:00, with visits on request.",
+        },
+        {
+          question: "Do you have an office in Mirzapur?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Mirzapur remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "मिर्ज़ापुर",
+      seoTitle: "मिर्ज़ापुर में हॉस्पिटल मैनेजमेंट सॉफ्टवेयर",
+      seoDescription:
+        "मिर्ज़ापुर के अस्पतालों और नर्सिंग होम के लिए हॉस्पिटल सॉफ्टवेयर — OPD, IPD, बेड, फार्मेसी और बिलिंग एक सिस्टम में — EduErpee से, रिमोट सेवा और माँगने पर विज़िट।",
+      heroDescription:
+        "मिर्ज़ापुर के लिए हॉस्पिटल मैनेजमेंट सॉफ्टवेयर, आज़मगढ़ से रिमोट सेवा और माँगने पर विज़िट के साथ।",
+      context: [
+        "मिर्ज़ापुर वाराणसी और प्रयागराज के बीच है, और यहाँ के मरीज़ अक्सर स्थानीय अस्पताल और किसी बड़े शहर जाने के बीच चुनाव करते हैं। जो अस्पताल या नर्सिंग होम उन मरीज़ों को रोकना चाहता है, उसे OPD में कम इंतज़ार, सही बिल और जल्दी मिलने वाले रिकॉर्ड चाहिए।",
+        "EduErpee का हॉस्पिटल मैनेजमेंट सिस्टम OPD और IPD, बेड आवंटन, फार्मेसी और बिलिंग को एक पेशेंट रिकॉर्ड से जोड़ता है, जिससे इनमें से हर कदम छोटा होता है। हम मिर्ज़ापुर के अस्पतालों के लिए इसे आज़मगढ़ से रिमोट सेट करते हैं और स्टाफ को ऑनलाइन ट्रेनिंग देते हैं, और आप कहें तब विज़िट करते हैं।",
+      ],
+      faqs: [
+        {
+          question: "क्या इससे काउंटर पर इंतज़ार कम होगा?",
+          answer:
+            "यह दोहराई जाने वाली एंट्री हटाता है, क्योंकि मरीज़ की जानकारी एक बार भरी जाती है और OPD, फार्मेसी व बिलिंग में साझा होती है। हम कोई तय समय बचत का वादा नहीं कर सकते, क्योंकि यह इस पर निर्भर है कि आपका अस्पताल आज कैसे चलता है।",
+        },
+        {
+          question: "आज़मगढ़ से सपोर्ट कैसे मिलता है?",
+          answer:
+            "सपोर्ट फोन, ईमेल और WhatsApp पर, सोमवार से शनिवार सुबह 10:00 से शाम 19:00 तक मिलता है, और माँगने पर विज़िट।",
+        },
+        {
+          question: "क्या मिर्ज़ापुर में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम मिर्ज़ापुर को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
+  {
+    service: "hospital",
+    slug: "kushinagar",
+    isHq: false,
+    en: {
+      cityName: "Kushinagar",
+      seoTitle: "Hospital Management Software in Kushinagar",
+      seoDescription:
+        "Hospital software for Kushinagar hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee, delivered remotely with on-site visits on request.",
+      heroDescription:
+        "Hospital management software for Kushinagar, delivered remotely from Azamgarh with visits on request.",
+      context: [
+        "Kushinagar is a district in eastern Uttar Pradesh that is also known for its Buddhist pilgrimage sites, so a local hospital or nursing home may see visitors and travellers as well as residents. Registering a new patient quickly, and finding a record or a bill later, matters when many of them will not come back soon.",
+        "EduErpee's Hospital Management System keeps OPD and IPD, bed allocation, pharmacy and billing connected to one patient record. We work with Kushinagar hospitals remotely from Azamgarh, with online setup and training and a visit to your hospital on request.",
+      ],
+      faqs: [
+        {
+          question: "Can the software handle patients who visit only once?",
+          answer:
+            "Yes. Every visit is recorded against a patient, with the bill and pharmacy details, so a record can be found later even if the patient does not return for a long time.",
+        },
+        {
+          question: "Do you provide support in Hindi?",
+          answer:
+            "Yes. Our team supports you in Hindi and English by phone, email and WhatsApp.",
+        },
+        {
+          question: "Do you have an office in Kushinagar?",
+          answer:
+            "No. Our only office is in Azamgarh. We serve Kushinagar remotely and visit on request.",
+        },
+      ],
+    },
+    hi: {
+      cityName: "कुशीनगर",
+      seoTitle: "कुशीनगर में हॉस्पिटल मैनेजमेंट सॉफ्टवेयर",
+      seoDescription:
+        "कुशीनगर के अस्पतालों और नर्सिंग होम के लिए हॉस्पिटल सॉफ्टवेयर — OPD, IPD, बेड, फार्मेसी और बिलिंग एक सिस्टम में — EduErpee से, रिमोट सेवा और माँगने पर विज़िट।",
+      heroDescription:
+        "कुशीनगर के लिए हॉस्पिटल मैनेजमेंट सॉफ्टवेयर, आज़मगढ़ से रिमोट सेवा और माँगने पर विज़िट के साथ।",
+      context: [
+        "कुशीनगर पूर्वी उत्तर प्रदेश का ज़िला है जो अपने बौद्ध तीर्थस्थलों के लिए भी जाना जाता है, इसलिए यहाँ के अस्पताल या नर्सिंग होम में स्थानीय निवासियों के साथ आगंतुक और यात्री भी आ सकते हैं। नए मरीज़ का जल्दी रजिस्ट्रेशन, और बाद में रिकॉर्ड या बिल ढूँढना तब मायने रखता है जब उनमें से कई जल्दी लौटकर नहीं आएँगे।",
+        "EduErpee का हॉस्पिटल मैनेजमेंट सिस्टम OPD और IPD, बेड आवंटन, फार्मेसी और बिलिंग को एक पेशेंट रिकॉर्ड से जोड़े रखता है। हम कुशीनगर के अस्पतालों के साथ आज़मगढ़ से रिमोट काम करते हैं, ऑनलाइन सेटअप और ट्रेनिंग के साथ, और माँगने पर आपके अस्पताल में विज़िट।",
+      ],
+      faqs: [
+        {
+          question: "क्या सॉफ्टवेयर उन मरीज़ों को भी संभालता है जो सिर्फ एक बार आते हैं?",
+          answer:
+            "जी हाँ। हर विज़िट मरीज़ के नाम बिल और फार्मेसी विवरण के साथ दर्ज होती है, इसलिए मरीज़ के लंबे समय तक न लौटने पर भी रिकॉर्ड बाद में मिल सकता है।",
+        },
+        {
+          question: "क्या आप हिंदी में सपोर्ट देते हैं?",
+          answer:
+            "जी हाँ। हमारी टीम फोन, ईमेल और WhatsApp पर हिंदी और अंग्रेज़ी में सपोर्ट देती है।",
+        },
+        {
+          question: "क्या कुशीनगर में आपका ऑफिस है?",
+          answer:
+            "नहीं। हमारा एकमात्र ऑफिस आज़मगढ़ में है। हम कुशीनगर को रिमोट सेवा देते हैं और माँगने पर विज़िट करते हैं।",
+        },
+      ],
+    },
+  },
 ];
