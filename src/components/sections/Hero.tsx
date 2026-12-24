@@ -1,9 +1,11 @@
+import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Play, Brain, LayoutGrid, MapPin, Cloud, Users, Globe2, Rocket, Gem } from "lucide-react";
 import type { ReactNode } from "react";
 import { CTAButton } from "@/components/common/CTAButton";
 import { Container } from "@/components/common/Container";
 import { HeroBackdrop } from "@/components/common/HeroBackdrop";
+import { RotatingGlobe } from "@/components/common/RotatingGlobe";
 import { useI18n } from "@/i18n/I18nProvider";
 import { trackEvent } from "@/utils/analytics";
 
@@ -45,6 +47,7 @@ const chips: Chip[] = [
 export function Hero() {
   const { t, lang } = useI18n();
   const reducedMotion = useReducedMotion();
+  const [globeLive, setGlobeLive] = useState(false);
   const labels = statLabels[lang] ?? statLabels.en;
 
   return (
@@ -112,8 +115,12 @@ export function Hero() {
               alt=""
               fetchPriority="high"
               decoding="async"
-              className="relative z-0 h-auto w-full select-none"
+              className={`relative z-0 h-auto w-full select-none transition-opacity duration-500 ${globeLive ? "opacity-0" : "opacity-100"}`}
               draggable={false}
+            />
+            <RotatingGlobe
+              onReady={() => setGlobeLive(true)}
+              className={`pointer-events-none absolute inset-0 z-0 h-full w-full transition-opacity duration-500 ${globeLive ? "opacity-100" : "opacity-0"}`}
             />
             {chips.map((c) => (
               <motion.span
