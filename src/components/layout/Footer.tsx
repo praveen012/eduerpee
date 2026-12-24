@@ -4,6 +4,7 @@ import { Container } from "@/components/common/Container";
 import { useI18n } from "@/i18n/I18nProvider";
 import { contactInfo } from "@/data/content";
 import { primaryNav } from "@/data/nav";
+import { schoolErpCityPages } from "@/data/schoolErpCityPages";
 import { FacebookIcon, InstagramIcon, LinkedinIcon, YoutubeIcon, WhatsappIcon } from "@/components/common/SocialIcons";
 
 export function Footer() {
@@ -112,6 +113,24 @@ export function Footer() {
               </li>
             </ul>
           </div>
+        </div>
+
+        <div className="mt-12 border-t border-white/10 pt-8">
+          <h3 className="font-mono text-[11px] uppercase tracking-[0.16em] text-mist-200/40">
+            {lang === "hi" ? "पूर्वांचल में स्कूल ERP" : "School ERP in Purvanchal"}
+          </h3>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+            {schoolErpCityPages.map((page) => (
+              <li key={page.slug}>
+                <Link
+                  to={withLang(`/school-erp-software/${page.slug}`)}
+                  className="text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors"
+                >
+                  {lang === "hi" ? `${page.hi.cityName} में स्कूल ERP` : `School ERP in ${page.en.cityName}`}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         <div className="mt-14 border-t border-white/10 pt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">

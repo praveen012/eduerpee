@@ -5,6 +5,7 @@ import { Hero } from "@/components/sections/Hero";
 import { ClientShowcase3D } from "@/components/sections/ClientShowcase3D";
 import { About } from "@/components/sections/About";
 import { SolutionsSection } from "@/components/sections/SolutionsSection";
+import { PurvanchalSection } from "@/components/sections/PurvanchalSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
 import { TechStackSection } from "@/components/sections/TechStackSection";
 import { IndustriesSection } from "@/components/sections/IndustriesSection";
@@ -95,6 +96,7 @@ export default function HomePage() {
       <ClientShowcase3D />
       <About />
       <SolutionsSection />
+      <PurvanchalSection />
       <ServicesSection />
       <TechStackSection />
       <IndustriesSection />
