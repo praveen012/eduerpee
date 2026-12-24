@@ -72,6 +72,7 @@ export default function CityLandingPage() {
         title={city.seoTitle}
         description={city.seoDescription}
         path={`/locations/${city.slug}`}
+        localizedIn={["en", "hi"]}
         jsonLd={jsonLd}
       />
       <PageHero

@@ -60,6 +60,7 @@ export default function SchoolErpCityPage() {
         title={copy.seoTitle}
         description={copy.seoDescription}
         path={`/school-erp-software/${page.slug}`}
+        localizedIn={["en", "hi"]}
         jsonLd={jsonLd}
       />
       <PageHero

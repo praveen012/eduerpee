@@ -1,3 +1,4 @@
+import { blogPostTranslations } from "@/data/blogPostTranslations";
 import { useParams, Navigate, Link } from "react-router-dom";
 import { SEO } from "@/components/common/SEO";
 import { PageHero } from "@/components/common/PageHero";
@@ -93,6 +94,7 @@ export default function BlogPostPage() {
         title={post.title}
         description={post.description}
         path={`/blog/${post.slug}`}
+        localizedIn={["en", ...Object.keys(blogPostTranslations[post.slug] ?? {})]}
         jsonLd={{
           "@context": "https://schema.org",
           "@type": "BlogPosting",

@@ -15,11 +15,18 @@ interface SEOProps {
   image?: string;
   /** Set for content pages that shouldn't be indexed (e.g. internal/empty states). Defaults to indexable. */
   noindex?: boolean;
+  /**
+   * Languages that have genuinely translated copy for this page. When the current
+   * language is not in the list, the page is an English fallback: its canonical
+   * points to /en and hreflang lists only the translated languages.
+   */
+  localizedIn?: string[];
 }
 
-export function SEO({ title, description, path = "/", jsonLd, image, noindex = false }: SEOProps) {
+export function SEO({ title, description, path = "/", jsonLd, image, noindex = false, localizedIn }: SEOProps) {
   const { lang, dir } = useI18n();
-  const canonical = `${SITE_URL}/${lang}${path === "/" ? "" : path}`;
+  const canonicalLang = localizedIn && !localizedIn.includes(lang) ? "en" : lang;
+  const canonical = `${SITE_URL}/${canonicalLang}${path === "/" ? "" : path}`;
   const ogImage = image ?? DEFAULT_OG_IMAGE;
   const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
@@ -31,7 +38,7 @@ export function SEO({ title, description, path = "/", jsonLd, image, noindex = f
       <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
       <link rel="canonical" href={canonical} />
       {languages
-        .filter((l) => l.implemented)
+        .filter((l) => l.implemented && (!localizedIn || localizedIn.includes(l.code)))
         .map((l) => (
           <link
             key={l.code}
