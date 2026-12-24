@@ -1,7 +1,7 @@
 import { Outlet } from "react-router-dom";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/common/WhatsAppButton";
+import { ChatWidget } from "@/components/chatbot/ChatWidget";
 import { BackToTop } from "@/components/common/BackToTop";
 import { CookieBanner } from "@/components/common/CookieBanner";
 import { I18nProvider } from "@/i18n/I18nProvider";
@@ -25,7 +25,7 @@ export default function RootLayout() {
           <Outlet />
         </main>
         <Footer />
-        <WhatsAppButton />
+        <ChatWidget />
         <BackToTop />
         <CookieBanner />
       </div>
