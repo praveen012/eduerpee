@@ -21,8 +21,24 @@ const pillars = [
   },
 ];
 
+const pillarsHi = [
+  {
+    title: "हमारा मिशन",
+    body: "किफ़ायती और स्केलेबल तकनीकी समाधानों से व्यवसायों को सशक्त बनाना, जो कामकाज को आसान करें, वर्कफ़्लो को ऑटोमेट करें और मापने योग्य विकास दें।",
+  },
+  {
+    title: "हमारा विज़न",
+    body: "दुनिया भर के छोटे और मध्यम व्यवसायों के लिए सबसे भरोसेमंद आईटी पार्टनर बनना — सुलभ कीमत पर एंटरप्राइज़-स्तर के समाधान और बेहतरीन सपोर्ट के लिए जाना जाना।",
+  },
+  {
+    title: "हमारे मूल्य",
+    body: "ग्राहक सबसे पहले, पारदर्शी कीमत, शॉर्टकट के बजाय गुणवत्ता, लगातार नवाचार और क्लाइंट की सफलता के प्रति अटूट प्रतिबद्धता।",
+  },
+];
+
 export function About() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
+  const localized = lang === "hi" ? pillars.map((p, i) => ({ ...p, ...pillarsHi[i] })) : pillars;
 
   return (
     <section id="about" className="py-20 sm:py-28">
@@ -34,8 +50,8 @@ export function About() {
         />
 
         <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-3">
-          {pillars.map((p) => (
-            <div key={p.title} className="rounded-lg border border-ink-900/10 dark:border-white/10 p-6">
+          {localized.map((p, i) => (
+            <div key={pillars[i].title} className="rounded-lg border border-ink-900/10 dark:border-white/10 p-6">
               <p.icon className="h-5 w-5 text-brand-orange" />
               <h3 className="mt-4 font-display text-[15px] font-semibold text-ink-900 dark:text-mist-100">
                 {p.title}

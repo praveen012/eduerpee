@@ -33,8 +33,8 @@ export function ClientCard3D({
       style={{
         padding: `${8 * fontScale}px`,
         background:
-          "linear-gradient(160deg, rgba(249,115,22,0.20) 0%, rgba(124,45,18,0.32) 55%, rgba(20,10,5,0.55) 100%)",
-        boxShadow: "0 8px 30px rgba(249,115,22,0.12), inset 0 1px 0 rgba(255,255,255,0.10)",
+          "linear-gradient(160deg, #FFFFFF 0%, #FFF3E8 100%)",
+        boxShadow: "0 8px 24px rgba(14,42,75,0.10), inset 0 1px 0 rgba(255,255,255,0.9)",
       }}
     >
       {client.logoUrl ? (
@@ -44,7 +44,7 @@ export function ClientCard3D({
         // size. A light backdrop keeps any logo (dark, light, colorful)
         // readable against the dark glass card without recoloring it.
         <div
-          className="flex shrink-0 items-center justify-center overflow-hidden rounded-md bg-white/92 p-1.5 shadow-sm"
+          className="flex shrink-0 items-center justify-center overflow-hidden rounded-md bg-white p-1.5 shadow-sm ring-1 ring-navy-900/10"
           style={{ width: logoAreaWidth, height: logoAreaHeight }}
         >
           <img
@@ -61,18 +61,18 @@ export function ClientCard3D({
       ) : (
         <>
           <span
-            className="flex items-center justify-center rounded-full bg-white/10 font-display font-bold text-white transition-colors duration-300 group-hover/card:bg-brand-orange/30"
+            className="flex items-center justify-center rounded-full bg-brand-orange/10 font-display font-bold text-brand-orange transition-colors duration-300 group-hover/card:bg-brand-orange/25"
             style={{ width: 26 * fontScale + 8, height: 26 * fontScale + 8, fontSize: 11 * fontScale }}
           >
             {initials}
           </span>
-          <span className="font-display font-semibold text-white" style={{ fontSize: Math.max(10, 12 * fontScale) }}>
+          <span className="font-display font-semibold text-navy-950" style={{ fontSize: Math.max(10, 12 * fontScale) }}>
             {client.name}
           </span>
         </>
       )}
       <span
-        className="text-mist-200/55 opacity-0 transition-opacity duration-300 group-hover/card:opacity-100"
+        className="text-navy-700/70 opacity-0 transition-opacity duration-300 group-hover/card:opacity-100"
         style={{ fontSize: Math.max(9, 10 * fontScale) }}
       >
         {client.industry}

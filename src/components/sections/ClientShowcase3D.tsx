@@ -56,12 +56,12 @@ export function ClientShowcase3D() {
   const activeQuote = testimonials[quoteIndex];
 
   return (
-    <section className="relative overflow-hidden bg-navy-950 py-20 sm:py-28">
+    <section className="relative overflow-hidden bg-gradient-to-b from-white via-[#F1F6FC] to-white py-20 sm:py-28">
       <div
         className="pointer-events-none absolute inset-0 opacity-[0.05]"
         style={{
           backgroundImage:
-            "linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)",
+            "linear-gradient(#0E2A4B 1px, transparent 1px), linear-gradient(90deg, #0E2A4B 1px, transparent 1px)",
           backgroundSize: "44px 44px",
         }}
       />
@@ -73,7 +73,6 @@ export function ClientShowcase3D() {
           heading={t.clientShowcase.heading}
           description={t.clientShowcase.description}
           align="center"
-          light
         />
       </Container>
 
@@ -140,7 +139,7 @@ export function ClientShowcase3D() {
                   exit={reducedMotion ? { opacity: 0 } : { opacity: 0, y: -14 }}
                   transition={{ duration: 0.45, ease: "easeOut" }}
                 >
-                  <p className="font-display text-[19px] font-semibold leading-[1.45] tracking-tight text-mist-100 sm:text-[21px]">
+                  <p className="font-display text-[19px] font-semibold leading-[1.45] tracking-tight text-navy-950 sm:text-[21px]">
                     "{activeQuote.quote}"
                   </p>
                   <div className="mt-5 flex items-center gap-3">
@@ -153,8 +152,8 @@ export function ClientShowcase3D() {
                         .toUpperCase()}
                     </span>
                     <span>
-                      <span className="block font-display text-[14px] font-semibold text-mist-100">{activeQuote.company}</span>
-                      <span className="block text-[12px] text-mist-200/55">{activeQuote.industry}</span>
+                      <span className="block font-display text-[14px] font-semibold text-navy-950">{activeQuote.company}</span>
+                      <span className="block text-[12px] text-navy-700/70">{activeQuote.industry}</span>
                     </span>
                   </div>
                 </motion.div>
@@ -174,18 +173,18 @@ export function ClientShowcase3D() {
                 >
                   <span
                     className={`block h-[3px] rounded-full transition-all duration-300 ${
-                      i === quoteIndex ? "w-7 bg-brand-orange" : "w-3.5 bg-white/15 group-hover/dot:bg-white/30"
+                      i === quoteIndex ? "w-7 bg-brand-orange" : "w-3.5 bg-navy-900/15 group-hover/dot:bg-navy-900/30"
                     }`}
                   />
                 </button>
               ))}
             </div>
 
-            <div className="mt-6 grid grid-cols-3 gap-3 border-t border-white/8 pt-6">
+            <div className="mt-6 grid grid-cols-3 gap-3 border-t border-navy-900/10 pt-6">
               {trustStats.slice(0, 3).map((s) => (
                 <div key={s.label}>
-                  <div className="font-display text-[20px] font-bold text-mist-100">{s.value}</div>
-                  <div className="mt-0.5 text-[11px] leading-tight text-mist-200/55">{s.label}</div>
+                  <div className="font-display text-[20px] font-bold text-navy-950">{s.value}</div>
+                  <div className="mt-0.5 text-[11px] leading-tight text-navy-700/70">{s.label}</div>
                 </div>
               ))}
             </div>
