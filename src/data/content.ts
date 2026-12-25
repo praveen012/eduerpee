@@ -249,12 +249,12 @@ export const techStack: TechCategory[] = [
 ];
 
 export const clients: Client[] = [
-  { id: "silos", name: "Silos", industry: "E-Commerce Platform", url: "https://silos.in", logoUrl: "/clients/silos.png" },
-  { id: "buildtone", name: "BuildTone", industry: "Real Estate", url: "https://www.buildtone.in", logoUrl: "/clients/buildtone.png" },
-  { id: "limitless-hunch", name: "Limitless Hunch", industry: "Wholesale", url: "https://www.limitlesshunch.co.in", logoUrl: "/clients/limitless-hunch.jpg" },
-  { id: "limitless-interior", name: "Limitless Interior", industry: "Interior Design", url: "https://limitless-interior.vercel.app/", logoUrl: "/clients/limitless-interior.png" },
-  { id: "vsd-college", name: "VSD College", industry: "Education ERP", logoUrl: "/clients/vsd-college.jpg" },
-  { id: "future-group", name: "Future Group", industry: "Coaching ERP", logoUrl: "/clients/future-group.png" },
+  { id: "silos", name: "Silos", industry: "E-Commerce Platform", url: "https://silos.in", logoUrl: "/clients/silos.webp" },
+  { id: "buildtone", name: "BuildTone", industry: "Real Estate", url: "https://www.buildtone.in", logoUrl: "/clients/buildtone.webp" },
+  { id: "limitless-hunch", name: "Limitless Hunch", industry: "Wholesale", url: "https://www.limitlesshunch.co.in", logoUrl: "/clients/limitless-hunch.webp" },
+  { id: "limitless-interior", name: "Limitless Interior", industry: "Interior Design", url: "https://limitless-interior.vercel.app/", logoUrl: "/clients/limitless-interior.webp" },
+  { id: "vsd-college", name: "VSD College", industry: "Education ERP", logoUrl: "/clients/vsd-college.webp" },
+  { id: "future-group", name: "Future Group", industry: "Coaching ERP", logoUrl: "/clients/future-group.webp" },
 ];
 
 export const testimonials: Testimonial[] = [
@@ -376,9 +376,9 @@ export const team: TeamMember[] = [
 ];
 
 export const trustStats = [
-  { label: "Happy Clients", value: "100+" },
-  { label: "Years Building", value: "10+" },
-  { label: "Ready Products", value: "6+" },
+  { label: "Featured Clients", value: String(clients.length) },
+  { label: "Offices", value: "2" }, // Azamgarh (registered office) + Greater Noida branch
+  { label: "Ready Products", value: String(solutions.filter((s) => s.id !== "custom-erp").length) },
   { label: "Support", value: "24/7" },
   { label: "Across Time Zones", value: "Global" },
 ];

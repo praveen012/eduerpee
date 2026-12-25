@@ -33,7 +33,7 @@ const de: Dictionary = {
     eyebrow: "Über EduErpee",
     heading: "Technologie, Die Echte Geschäftsprobleme Löst",
     description:
-      "EduErpee Technology Private Limited ist ein Full-Service-IT-Anbieter, spezialisiert auf KI-Entwicklung, Microsoft-Azure-Cloud-Lösungen, individuelle ERP-Systeme und IT-Personalaufstockung — mittlerweile ein vertrauenswürdiger Partner für über 100 Organisationen in Bildung, Gesundheitswesen, Einzelhandel und Unternehmenssektor.",
+      "EduErpee Technology Private Limited ist ein Full-Service-IT-Anbieter, spezialisiert auf KI-Entwicklung, Microsoft-Azure-Cloud-Lösungen, individuelle ERP-Systeme und IT-Personalaufstockung — im Dienst von Organisationen in Bildung, Gesundheitswesen, Einzelhandel und Unternehmenssektor.",
   },
   solutions: {
     eyebrow: "Einsatzbereite Produkte",

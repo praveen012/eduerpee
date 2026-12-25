@@ -45,7 +45,7 @@ export function Header() {
       <Container className="flex min-h-[76px] items-center justify-between gap-4 py-1">
         <Link to={withLang("/")} className="flex shrink-0 items-center">
           <img
-            src="/logo-lockup.png"
+            src="/logo-lockup.webp"
             width={594}
             height={192}
             alt="EduErpee Technology"

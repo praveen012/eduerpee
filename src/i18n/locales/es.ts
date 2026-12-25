@@ -31,7 +31,7 @@ const es: Dictionary = {
     eyebrow: "Sobre EduErpee",
     heading: "Tecnología que resuelve problemas reales de negocio",
     description:
-      "EduErpee Technology Private Limited es un proveedor integral de soluciones de TI especializado en desarrollo de IA, soluciones en la nube de Microsoft Azure, sistemas ERP a medida y aumento de personal de TI — un socio de confianza para más de 100 organizaciones en educación, salud, retail y sectores empresariales.",
+      "EduErpee Technology Private Limited es un proveedor integral de soluciones de TI especializado en desarrollo de IA, soluciones en la nube de Microsoft Azure, sistemas ERP a medida y aumento de personal de TI — al servicio de organizaciones de educación, salud, retail y sectores empresariales.",
   },
   solutions: {
     eyebrow: "Productos listos para implementar",

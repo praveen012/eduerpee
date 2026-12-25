@@ -33,7 +33,7 @@ const ar: Dictionary = {
     eyebrow: "عن EduErpee",
     heading: "تقنية تحل مشكلات الأعمال الحقيقية",
     description:
-      "شركة EduErpee Technology Private Limited مزوّد متكامل لحلول تقنية المعلومات، متخصصة في تطوير الذكاء الاصطناعي وحلول Microsoft Azure السحابية وأنظمة ERP المخصصة وتعزيز فرق تقنية المعلومات (IT Staff Augmentation) — شريك موثوق لأكثر من 100 مؤسسة في قطاعات التعليم والرعاية الصحية والتجزئة والشركات.",
+      "شركة EduErpee Technology Private Limited مزوّد متكامل لحلول تقنية المعلومات، متخصصة في تطوير الذكاء الاصطناعي وحلول Microsoft Azure السحابية وأنظمة ERP المخصصة وتعزيز فرق تقنية المعلومات (IT Staff Augmentation) — نخدم مؤسسات في قطاعات التعليم والرعاية الصحية والتجزئة والشركات.",
   },
   solutions: {
     eyebrow: "منتجات جاهزة للتشغيل",

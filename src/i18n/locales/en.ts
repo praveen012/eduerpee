@@ -98,7 +98,7 @@ const en: Dictionary = {
     eyebrow: "About EduErpee",
     heading: "Technology That Solves Real Business Problems",
     description:
-      "EduErpee Technology Private Limited is a full-service IT solutions provider specialising in AI development, Microsoft Azure cloud solutions, custom ERP systems and IT staff augmentation — grown into a trusted partner for 100+ organisations across education, healthcare, retail and enterprise sectors.",
+      "EduErpee Technology Private Limited is a full-service IT solutions provider specialising in AI development, Microsoft Azure cloud solutions, custom ERP systems and IT staff augmentation — serving education, healthcare, retail and enterprise organisations.",
   },
   solutions: {
     eyebrow: "Ready-to-Deploy Products",

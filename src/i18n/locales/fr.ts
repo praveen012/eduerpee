@@ -33,7 +33,7 @@ const fr: Dictionary = {
     eyebrow: "À Propos d'EduErpee",
     heading: "Une Technologie Qui Résout de Vrais Problèmes d'Entreprise",
     description:
-      "EduErpee Technology Private Limited est un prestataire de services informatiques complets, spécialisé dans le développement IA, les solutions cloud Microsoft Azure, les systèmes ERP sur mesure et l'augmentation des effectifs IT — devenu un partenaire de confiance pour plus de 100 organisations dans l'éducation, la santé, le commerce de détail et l'entreprise.",
+      "EduErpee Technology Private Limited est un prestataire de services informatiques complets, spécialisé dans le développement IA, les solutions cloud Microsoft Azure, les systèmes ERP sur mesure et l'augmentation des effectifs IT — au service d'organisations dans l'éducation, la santé, le commerce de détail et l'entreprise.",
   },
   solutions: {
     eyebrow: "Produits Prêts à Déployer",

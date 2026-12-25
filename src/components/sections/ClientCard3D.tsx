@@ -50,6 +50,10 @@ export function ClientCard3D({
           <img
             src={client.logoUrl}
             alt={client.name}
+            loading="lazy"
+            decoding="async"
+            width={Math.round(logoAreaWidth)}
+            height={Math.round(logoAreaHeight)}
             className="h-full w-full opacity-90 transition-opacity duration-300 group-hover/card:opacity-100"
             style={{
               objectFit: "contain",

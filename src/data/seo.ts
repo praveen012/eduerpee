@@ -18,7 +18,7 @@ export const seoBase = {
   about: {
     title: "About Us",
     description:
-      "EduErpee Technology Private Limited — a decade-old IT partner delivering ERP, software, cloud and AI solutions for 100+ businesses across USA, EU and India.",
+      "EduErpee Technology Private Limited — an IT company based in Azamgarh, India, delivering ERP, software, cloud and AI solutions for schools, healthcare, retail and enterprises.",
   },
   solutions: {
     title: "ERP & Software Solutions",

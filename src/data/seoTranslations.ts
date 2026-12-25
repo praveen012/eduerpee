@@ -14,7 +14,7 @@ export const seoTranslations: Partial<Record<string, Partial<Record<SeoPageKey, 
     about: {
       title: "हमारे बारे में",
       description:
-        "EduErpee Technology Private Limited — एक दशक पुराना IT पार्टनर, USA, EU और भारत में 100+ बिज़नेस के लिए ERP, सॉफ्टवेयर, क्लाउड और AI सॉल्यूशंस देता है।",
+        "EduErpee Technology Private Limited — आज़मगढ़, भारत स्थित IT कंपनी, जो स्कूल, हेल्थकेयर, रिटेल और एंटरप्राइज़ के लिए ERP, सॉफ्टवेयर, क्लाउड और AI सॉल्यूशंस देती है।",
     },
     solutions: {
       title: "ERP और सॉफ्टवेयर सॉल्यूशंस",
@@ -76,7 +76,7 @@ export const seoTranslations: Partial<Record<string, Partial<Record<SeoPageKey, 
     about: {
       title: "Sobre Nosotros",
       description:
-        "EduErpee Technology Private Limited — un socio tecnológico con una década de experiencia, entregando ERP, software, nube e IA a más de 100 empresas en EE. UU., la UE e India.",
+        "EduErpee Technology Private Limited — empresa de TI con sede en Azamgarh, India, que ofrece ERP, software, nube e IA para escuelas, salud, comercio y empresas.",
     },
     solutions: {
       title: "Soluciones ERP y de Software",
@@ -138,7 +138,7 @@ export const seoTranslations: Partial<Record<string, Partial<Record<SeoPageKey, 
     about: {
       title: "من نحن",
       description:
-        "EduErpee Technology Private Limited — شريك تقني منذ عقد من الزمن، يقدم حلول ERP والبرمجيات والسحابة والذكاء الاصطناعي لأكثر من 100 شركة في الولايات المتحدة والاتحاد الأوروبي والهند.",
+        "EduErpee Technology Private Limited — شركة تقنية مقرها أزمغار بالهند، تقدم حلول ERP والبرمجيات والسحابة والذكاء الاصطناعي للمدارس والرعاية الصحية والتجزئة والشركات.",
     },
     solutions: {
       title: "حلول ERP والبرمجيات",
@@ -199,7 +199,7 @@ export const seoTranslations: Partial<Record<string, Partial<Record<SeoPageKey, 
     about: {
       title: "À Propos de Nous",
       description:
-        "EduErpee Technology Private Limited — un partenaire IT depuis une décennie, livrant ERP, logiciels, cloud et solutions IA à plus de 100 entreprises aux États-Unis, dans l'UE et en Inde.",
+        "EduErpee Technology Private Limited — société IT basée à Azamgarh (Inde), proposant ERP, logiciels, cloud et IA pour les écoles, la santé, le commerce et les entreprises.",
     },
     solutions: {
       title: "Solutions ERP et Logicielles",
@@ -261,7 +261,7 @@ export const seoTranslations: Partial<Record<string, Partial<Record<SeoPageKey, 
     about: {
       title: "Über Uns",
       description:
-        "EduErpee Technology Private Limited — ein seit einem Jahrzehnt bestehender IT-Partner, der ERP-, Software-, Cloud- und KI-Lösungen für über 100 Unternehmen in den USA, der EU und Indien liefert.",
+        "EduErpee Technology Private Limited — IT-Unternehmen mit Sitz in Azamgarh, Indien, das ERP-, Software-, Cloud- und KI-Lösungen für Schulen, Gesundheitswesen, Handel und Unternehmen liefert.",
     },
     solutions: {
       title: "ERP- und Softwarelösungen",
@@ -323,7 +323,7 @@ export const seoTranslations: Partial<Record<string, Partial<Record<SeoPageKey, 
     about: {
       title: "Sobre Nós",
       description:
-        "EduErpee Technology Private Limited — um parceiro de TI com uma década de experiência, entregando ERP, software, nuvem e soluções de IA para mais de 100 empresas nos EUA, UE e Índia.",
+        "EduErpee Technology Private Limited — empresa de TI sediada em Azamgarh, Índia, que entrega ERP, software, nuvem e IA para escolas, saúde, varejo e empresas.",
     },
     solutions: {
       title: "Soluções ERP e de Software",

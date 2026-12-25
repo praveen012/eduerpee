@@ -8,21 +8,28 @@ import { HeroBackdrop } from "@/components/common/HeroBackdrop";
 import { RotatingGlobe } from "@/components/common/RotatingGlobe";
 import { useI18n } from "@/i18n/I18nProvider";
 import { trackEvent } from "@/utils/analytics";
+import { clients, contactInfo, solutions } from "@/data/content";
 
-// Labels for the four headline numbers in the hero card. The numbers
-// themselves are fixed (confirmed by the business); only the labels vary
-// by language. Languages not listed fall back to English.
+// Labels for the four headline figures in the hero card (languages not listed fall back to
+// English). The figures come from site data so they always match what the site shows:
+// featured clients, offices (Azamgarh + Greater Noida) and ready-made products. Only the
+// satisfaction figure is a stated claim; the rest are countable facts.
 const statLabels: Record<string, [string, string, string, string]> = {
-  en: ["Happy Clients", "Countries Served", "Projects Delivered", "Client Satisfaction"],
-  hi: ["संतुष्ट क्लाइंट्स", "देशों में सेवा", "प्रोजेक्ट्स पूरे किए", "क्लाइंट संतुष्टि"],
-  es: ["Clientes Satisfechos", "Países Atendidos", "Proyectos Entregados", "Satisfacción del Cliente"],
-  ar: ["عملاء راضون", "دولة نخدمها", "مشروع تم تسليمه", "رضا العملاء"],
-  fr: ["Clients Satisfaits", "Pays Desservis", "Projets Livrés", "Satisfaction Client"],
-  de: ["Zufriedene Kunden", "Länder Betreut", "Projekte Geliefert", "Kundenzufriedenheit"],
-  pt: ["Clientes Satisfeitos", "Países Atendidos", "Projetos Entregues", "Satisfação do Cliente"],
+  en: ["Featured Clients", "Offices", "Ready Products", "Client Satisfaction"],
+  hi: ["प्रदर्शित क्लाइंट्स", "कार्यालय", "रेडी प्रोडक्ट्स", "क्लाइंट संतुष्टि"],
+  es: ["Clientes Destacados", "Oficinas", "Productos Listos", "Satisfacción del Cliente"],
+  ar: ["عملاء مميزون", "مكاتب", "منتجات جاهزة", "رضا العملاء"],
+  fr: ["Clients Présentés", "Bureaux", "Produits Prêts", "Satisfaction Client"],
+  de: ["Vorgestellte Kunden", "Standorte", "Fertige Produkte", "Kundenzufriedenheit"],
+  pt: ["Clientes em Destaque", "Escritórios", "Produtos Prontos", "Satisfação do Cliente"],
 };
 
-const statValues = ["100+", "20+", "500+", "99.9%"];
+const statValues = [
+  String(clients.length),
+  String(contactInfo.offices.length),
+  String(solutions.filter((s) => s.id !== "custom-erp").length),
+  "99.9%",
+];
 const statIcons = [Users, Globe2, Rocket, Gem];
 
 interface Chip {
@@ -110,7 +117,7 @@ export function Hero() {
                 headline and copy stay real text beside it. */}
             <img
               src="/hero-globe-1000.webp"
-              srcSet="/hero-globe-600.webp 600w, /hero-globe-1000.webp 1000w"
+              srcSet="/hero-globe-600.webp 600w, /hero-globe-800.webp 800w, /hero-globe-1000.webp 1000w"
               sizes="(min-width: 1024px) 560px, 90vw"
               width={1000}
               height={917}

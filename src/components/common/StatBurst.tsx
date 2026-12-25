@@ -13,9 +13,9 @@ export interface BurstBadge {
 // orange "sunburst" instead of the flat globe, per the reference layout's
 // energetic hero treatment.
 const DEFAULT_BADGES: BurstBadge[] = [
-  { value: "100+", label: "Happy Clients", top: "10%", side: "left", delay: 0 },
-  { value: "10+", label: "Years Building", top: "46%", side: "right", delay: 0.5 },
-  { value: "6+", label: "Ready Products", top: "80%", side: "left", delay: 1 },
+  { value: "6", label: "Featured Clients", top: "10%", side: "left", delay: 0 },
+  { value: "2", label: "Offices", top: "46%", side: "right", delay: 0.5 },
+  { value: "10", label: "Ready Products", top: "80%", side: "left", delay: 1 },
 ];
 
 export function StatBurst({ badges = DEFAULT_BADGES, className = "" }: { badges?: BurstBadge[]; className?: string }) {

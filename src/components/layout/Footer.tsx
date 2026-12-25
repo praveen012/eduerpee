@@ -23,7 +23,7 @@ export function Footer() {
       <Container className="py-16">
         <div className="grid grid-cols-2 gap-10 md:grid-cols-6 [&>*]:min-w-0">
           <div className="col-span-2">
-            <img src="/logo-lockup-light.png" width={594} height={192} alt="EduErpee Technology" className="h-12 w-auto" />
+            <img src="/logo-lockup-light.png" width={594} height={192} loading="lazy" decoding="async" alt="EduErpee Technology" className="h-12 w-auto" />
             <p className="mt-4 text-[13.5px] leading-relaxed text-mist-200/60 max-w-xs">
               {t.footer.tagline} EduErpee Technology Private Limited delivers ERP, software, cloud and
               AI solutions for businesses across USA, EU and India.

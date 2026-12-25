@@ -24,14 +24,14 @@ export default function AboutPage() {
             name: "EduErpee Technology Private Limited",
             url: "https://www.eduerpee.com",
             description:
-              "A trusted IT partner delivering innovative software solutions for over a decade — ERP, software, cloud and AI for businesses across USA, EU and India.",
+              "An IT company based in Azamgarh, India, delivering ERP, software, cloud and AI solutions for schools, healthcare, retail and enterprise businesses.",
           },
         }}
       />
       <PageHero
         eyebrow="About EduErpee"
         title="Technology That Solves Real Business Problems"
-        description="A trusted IT partner delivering innovative software solutions for over a decade."
+        description="An IT company in Azamgarh, India, delivering software, ERP, cloud and AI solutions."
       />
       <About />
       <WhyUsSection />

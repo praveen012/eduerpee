@@ -33,7 +33,7 @@ const pt: Dictionary = {
     eyebrow: "Sobre a EduErpee",
     heading: "Tecnologia Que Resolve Problemas Reais de Negócio",
     description:
-      "A EduErpee Technology Private Limited é uma provedora completa de soluções de TI, especializada em desenvolvimento de IA, soluções em nuvem Microsoft Azure, sistemas ERP personalizados e aumento de equipe de TI — tornando-se uma parceira de confiança para mais de 100 organizações nos setores de educação, saúde, varejo e empresarial.",
+      "A EduErpee Technology Private Limited é uma provedora completa de soluções de TI, especializada em desenvolvimento de IA, soluções em nuvem Microsoft Azure, sistemas ERP personalizados e aumento de equipe de TI — a serviço de organizações nos setores de educação, saúde, varejo e empresarial.",
   },
   solutions: {
     eyebrow: "Produtos Prontos Para Implantar",
