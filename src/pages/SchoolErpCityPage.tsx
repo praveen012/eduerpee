@@ -8,6 +8,7 @@ import { CTAButton } from "@/components/common/CTAButton";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 import { contactInfo } from "@/data/content";
 import { schoolErpCityPages, schoolErpFeatures } from "@/data/schoolErpCityPages";
+import { cityPages } from "@/data/cityPages";
 import { useI18n } from "@/i18n/I18nProvider";
 
 const SITE_URL = "https://www.eduerpee.com";
@@ -124,12 +125,14 @@ export default function SchoolErpCityPage() {
               Nearest office: Azamgarh HQ, Uttar Pradesh
             </p>
             <CTAButton href={`/${lang}/contact`}>Book a School Demo</CTAButton>
-            <Link
-              to={`/${lang}/locations/${page.slug}`}
-              className="text-[12.5px] text-ink-500 dark:text-mist-200/60 hover:text-brand-orange"
-            >
-              ← All EduErpee services in {copy.cityName}
-            </Link>
+            {cityPages.some((c) => c.slug === page.slug) && (
+              <Link
+                to={`/${lang}/locations/${page.slug}`}
+                className="text-[12.5px] text-ink-500 dark:text-mist-200/60 hover:text-brand-orange"
+              >
+                ← All EduErpee services in {copy.cityName}
+              </Link>
+            )}
           </div>
         </Container>
       </section>

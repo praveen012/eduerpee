@@ -11,6 +11,9 @@ import { FacebookIcon, InstagramIcon, LinkedinIcon, YoutubeIcon, WhatsappIcon } 
 
 export function Footer() {
   const { t, lang } = useI18n();
+  // Service + city landing pages exist only in English and Hindi, so the
+  // footer link groups for them are shown only there.
+  const hasCityPages = lang === "en" || lang === "hi";
   const withLang = (href: string) => `/${lang}${href === "/" ? "" : href}`;
   const solutions = primaryNav.find((n) => n.label === "Solutions")?.children ?? [];
   const services = primaryNav.find((n) => n.label === "Services")?.children ?? [];
@@ -117,6 +120,7 @@ export function Footer() {
           </div>
         </div>
 
+        {hasCityPages && (
         <div className="mt-12 border-t border-white/10 pt-8">
           <h3 className="font-mono text-[11px] uppercase tracking-[0.16em] text-mist-200/40">
             {lang === "hi" ? "पूर्वांचल में स्कूल ERP" : "School ERP in Purvanchal"}
@@ -134,8 +138,9 @@ export function Footer() {
             ))}
           </ul>
         </div>
+        )}
 
-        {(Object.keys(serviceFooterGroups) as ServiceKey[]).map((key) => {
+        {hasCityPages && (Object.keys(serviceFooterGroups) as ServiceKey[]).map((key) => {
           const cfg = serviceFooterGroups[key];
           const items = serviceCityLinks.filter((p) => p.service === key);
           return (
