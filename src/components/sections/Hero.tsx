@@ -76,7 +76,7 @@ export function Hero() {
               <span className="h-2 w-2 rounded-full bg-brand-orange" />
               {t.hero.eyebrow}
             </span>
-            <h1 className={`mt-6 font-display text-[38px] font-extrabold leading-[1.05] ${lang === "hi" || lang === "ar" ? "tracking-normal" : "tracking-[-0.03em]"} text-navy-950 sm:text-[54px] lg:text-[52px] xl:text-[62px]`}>
+            <h1 className={`mt-6 font-display text-[38px] font-extrabold leading-[1.05] ${lang === "hi" || lang === "ar" ? "tracking-normal" : "tracking-[-0.03em]"} text-navy-950 sm:text-[54px] lg:text-[46px] xl:text-[52px]`}>
               <span className="block">{t.hero.headlinePart1}</span>{" "}
               <span className="block">{t.hero.headlinePart2}</span>{" "}
               <span className="block text-brand-orange">{t.hero.headlinePart3}</span>
@@ -84,6 +84,15 @@ export function Hero() {
             <p className="mx-auto mt-7 max-w-[560px] text-[16px] leading-[1.65] text-ink-700 sm:text-[17px] lg:mx-0">
               {t.hero.subhead}
             </p>
+            {lang === "en" && (
+              <ul className="mt-5 flex flex-wrap justify-center gap-2 lg:justify-start" aria-label="AI capabilities">
+                {["AI agents and chatbots", "Workflow automation", "AI-ready ERP"].map((c) => (
+                  <li key={c} className="rounded-full border border-ink-900/10 bg-white/80 px-3 py-1 text-[12.5px] font-medium text-ink-700">
+                    {c}
+                  </li>
+                ))}
+              </ul>
+            )}
             <div className="mt-9 flex flex-wrap justify-center gap-3 lg:justify-start">
               <CTAButton
                 href={`/${lang}/contact`}

@@ -78,13 +78,13 @@ const en: Dictionary = {
   },
   hero: {
     eyebrow: "AI · Microsoft Azure · Custom ERP · Software",
-    headlinePart1: "Build Smarter.",
-    headlinePart2: "Automate Faster.",
-    headlinePart3: "Grow Without Limits.",
+    headlinePart1: "AI-Powered Software.",
+    headlinePart2: "Intelligent Automation.",
+    headlinePart3: "Sustainable Growth.",
     subhead:
-      "EduErpee Technology helps businesses transform ideas into secure, scalable and intelligent digital solutions — from custom software and ERP platforms to AI, cloud and automation.",
+      "AI-powered ERP, apps and workflow automation for schools, healthcare and growing businesses. Built in Azamgarh, delivered across India and beyond.",
     ctaPrimary: "Start Your Project",
-    ctaSecondary: "Explore Solutions",
+    ctaSecondary: "Explore AI Solutions",
   },
   trust: {
     heading: "Trusted by Businesses Across Industries",

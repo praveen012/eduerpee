@@ -4,6 +4,8 @@ import { Icon } from "@/utils/icon";
 import { domainStyles } from "@/utils/domain";
 import type { Solution } from "@/types/content";
 import { useI18n } from "@/i18n/I18nProvider";
+import { Sparkles } from "lucide-react";
+import { solutionAiLine } from "@/data/aiLines";
 
 export function SolutionCard({ solution }: { solution: Solution }) {
   const { t, lang } = useI18n();
@@ -23,6 +25,12 @@ export function SolutionCard({ solution }: { solution: Solution }) {
       <p className="mt-2 text-[13.5px] leading-relaxed text-ink-500 dark:text-mist-200/70">
         {solution.description}
       </p>
+      {lang === "en" && (
+        <p className="mt-3 inline-flex items-start gap-1.5 self-start rounded-md bg-brand-orange/10 px-2 py-1 text-[12px] font-medium leading-snug text-[#B54A06]">
+          <Sparkles className="mt-0.5 h-3 w-3 shrink-0" aria-hidden="true" />
+          {solutionAiLine}
+        </p>
+      )}
       <div className="mt-4 flex flex-wrap gap-1.5">
         {solution.features.map((f) => (
           <span

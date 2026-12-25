@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import { Icon } from "@/utils/icon";
 import type { Service } from "@/types/content";
 import { useI18n } from "@/i18n/I18nProvider";
+import { Sparkles } from "lucide-react";
+import { serviceAiLines } from "@/data/aiLines";
 
 const categoryColor: Record<Service["category"], string> = {
   development: "text-domain-enterprise bg-domain-enterprise/10",
@@ -31,6 +33,12 @@ export function ServiceCard({ service }: { service: Service }) {
         <p className="mt-1.5 text-[13px] leading-relaxed text-ink-500 dark:text-mist-200/70">
           {service.description}
         </p>
+        {lang === "en" && serviceAiLines[service.id] && (
+          <p className="mt-2.5 inline-flex items-start gap-1.5 rounded-md bg-brand-orange/10 px-2 py-1 text-[12px] font-medium leading-snug text-[#B54A06]">
+            <Sparkles className="mt-0.5 h-3 w-3 shrink-0" aria-hidden="true" />
+            {serviceAiLines[service.id]}
+          </p>
+        )}
       </div>
     </Link>
   );
