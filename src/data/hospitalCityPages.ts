@@ -13,7 +13,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Mau",
       seoTitle: "Hospital Management Software in Mau",
       seoDescription:
-        "Hospital management software for hospitals and nursing homes in Mau — OPD, IPD, beds, pharmacy and billing in one system, delivered remotely by EduErpee from neighbouring Azamgarh.",
+        "Hospital management software for Mau hospitals and nursing homes: OPD, IPD, beds, pharmacy and billing in one system. Remote setup by EduErpee from Azamgarh.",
       heroDescription:
         "Hospital software for Mau's hospitals and nursing homes, set up and supported by a team based in neighbouring Azamgarh.",
       context: [
@@ -76,7 +76,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Azamgarh",
       seoTitle: "Hospital Management Software in Azamgarh",
       seoDescription:
-        "Hospital management software for Azamgarh hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing — from EduErpee, headquartered in Azamgarh with in-person demos and setup.",
+        "Hospital management software for Azamgarh hospitals and nursing homes: OPD, IPD, beds, pharmacy and billing. EduErpee is based in Azamgarh.",
       heroDescription:
         "Hospital software for Azamgarh, supported by a team based in the city itself — demos, setup and staff training happen in person.",
       context: [
@@ -139,7 +139,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Ballia",
       seoTitle: "Hospital Management Software in Ballia",
       seoDescription:
-        "Hospital software for Ballia hospitals and nursing homes — OPD, IPD, bed allocation, pharmacy and billing in one system, delivered remotely by EduErpee with on-site visits on request.",
+        "Hospital software for Ballia hospitals and nursing homes: OPD, IPD, bed allocation, pharmacy and billing in one system. Remote delivery, visits on request.",
       heroDescription:
         "Hospital management software for Ballia, delivered remotely from Azamgarh, with a visit to your hospital whenever you ask for one.",
       context: [
@@ -202,7 +202,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Varanasi",
       seoTitle: "Hospital Management Software in Varanasi",
       seoDescription:
-        "Hospital management software for Varanasi hospitals and nursing homes — OPD, IPD, beds, pharmacy, billing and department records — from EduErpee, delivered remotely with visits on request.",
+        "Hospital management software for Varanasi hospitals and nursing homes: OPD, IPD, beds, pharmacy, billing and department records. Remote delivery by EduErpee.",
       heroDescription:
         "Multi-department hospital software for Varanasi's hospitals and nursing homes, delivered remotely with on-site visits on request.",
       context: [
@@ -265,7 +265,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Ghazipur",
       seoTitle: "Hospital Management Software in Ghazipur",
       seoDescription:
-        "Hospital software for Ghazipur hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee, delivered remotely with on-site visits on request.",
+        "Hospital software for Ghazipur hospitals and nursing homes: OPD, IPD, beds, pharmacy and billing. Remote delivery by EduErpee; visits on request.",
       heroDescription:
         "Hospital management software for Ghazipur, delivered remotely from Azamgarh and supported by phone, WhatsApp and visits on request.",
       context: [
@@ -328,7 +328,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Gorakhpur",
       seoTitle: "Hospital Management Software in Gorakhpur",
       seoDescription:
-        "Hospital management software for Gorakhpur hospitals and nursing homes — OPD, IPD, beds, pharmacy, billing and department records — from EduErpee, delivered remotely with visits on request.",
+        "Hospital management software for Gorakhpur hospitals and nursing homes: OPD, IPD, beds, pharmacy, billing and department records. Remote delivery by EduErpee.",
       heroDescription:
         "Hospital software for Gorakhpur, delivered remotely from Azamgarh with on-site visits on request.",
       context: [
@@ -391,7 +391,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Jaunpur",
       seoTitle: "Hospital Management Software in Jaunpur",
       seoDescription:
-        "Hospital software for Jaunpur hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee in neighbouring Azamgarh, remote setup with visits on request.",
+        "Hospital software for Jaunpur hospitals and nursing homes: OPD, IPD, beds, pharmacy and billing. Set up remotely by EduErpee from neighbouring Azamgarh.",
       heroDescription:
         "Hospital management software for Jaunpur, supported by a team based in neighbouring Azamgarh.",
       context: [
@@ -454,7 +454,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Deoria",
       seoTitle: "Hospital Management Software in Deoria",
       seoDescription:
-        "Hospital management software for Deoria hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee, delivered remotely with on-site visits on request.",
+        "Hospital software for Deoria hospitals and nursing homes: OPD, IPD, beds, pharmacy and billing. Remote delivery by EduErpee; visits on request.",
       heroDescription:
         "Hospital software for Deoria, delivered remotely from Azamgarh, with a visit whenever you ask.",
       context: [
@@ -517,7 +517,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Mirzapur",
       seoTitle: "Hospital Management Software in Mirzapur",
       seoDescription:
-        "Hospital software for Mirzapur hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee, delivered remotely with on-site visits on request.",
+        "Hospital software for Mirzapur hospitals and nursing homes: OPD, IPD, beds, pharmacy and billing. Remote delivery by EduErpee; visits on request.",
       heroDescription:
         "Hospital management software for Mirzapur, delivered remotely from Azamgarh with a visit on request.",
       context: [
@@ -580,7 +580,7 @@ export const hospitalCityPages: ServiceCityPage[] = [
       cityName: "Kushinagar",
       seoTitle: "Hospital Management Software in Kushinagar",
       seoDescription:
-        "Hospital software for Kushinagar hospitals and nursing homes — OPD, IPD, beds, pharmacy and billing in one system — from EduErpee, delivered remotely with on-site visits on request.",
+        "Hospital software for Kushinagar hospitals and nursing homes: OPD, IPD, beds, pharmacy and billing. Remote delivery by EduErpee; visits on request.",
       heroDescription:
         "Hospital management software for Kushinagar, delivered remotely from Azamgarh with visits on request.",
       context: [

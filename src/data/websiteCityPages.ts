@@ -13,7 +13,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Mau",
       seoTitle: "Website Development Company in Mau",
       seoDescription:
-        "Website development and designing company serving Mau — responsive business websites, clean design and enquiry forms — from EduErpee in neighbouring Azamgarh, working remotely with visits on request.",
+        "Website development and designing company serving Mau: responsive business websites, clean design and enquiry forms. EduErpee in neighbouring Azamgarh.",
       heroDescription:
         "Website design and development for Mau businesses, from a team based in neighbouring Azamgarh.",
       context: [
@@ -76,7 +76,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Azamgarh",
       seoTitle: "Website Designing Company in Azamgarh",
       seoDescription:
-        "Website designing and development company in Azamgarh — responsive business websites, clean design and enquiry forms — EduErpee is headquartered in Azamgarh, with in-person meetings.",
+        "Website designing and development company in Azamgarh: responsive business websites, clean design and enquiry forms. EduErpee is based in Azamgarh.",
       heroDescription:
         "Website design and development for Azamgarh businesses, from a company with its office in the city.",
       context: [
@@ -139,7 +139,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Varanasi",
       seoTitle: "Website Designing & Development Company in Varanasi",
       seoDescription:
-        "Web development and website designing company serving Varanasi — responsive business websites, UI/UX design and enquiry forms — from EduErpee, delivered remotely with visits on request.",
+        "Web development and website designing company serving Varanasi: responsive business websites, UI/UX design and enquiry forms. Remote delivery by EduErpee.",
       heroDescription:
         "Web design and development for Varanasi businesses, delivered remotely from Azamgarh.",
       context: [
@@ -202,7 +202,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Gorakhpur",
       seoTitle: "Website Development Company in Gorakhpur",
       seoDescription:
-        "Website development company serving Gorakhpur — responsive business websites, clean design and enquiry forms — from EduErpee, delivered remotely from Azamgarh with on-site visits on request.",
+        "Website development company serving Gorakhpur: responsive business websites, clean design and enquiry forms. Delivered remotely from Azamgarh by EduErpee.",
       heroDescription:
         "Website development for Gorakhpur businesses, delivered remotely from Azamgarh with a visit whenever you ask.",
       context: [
@@ -264,7 +264,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Ballia",
       seoTitle: "Web Development Company in Ballia",
       seoDescription:
-        "Web development and website design company serving Ballia — responsive business websites, clean design and enquiry forms — from EduErpee, delivered remotely with on-site visits on request.",
+        "Web development and website design company serving Ballia: responsive business websites, clean design and enquiry forms. Remote delivery by EduErpee.",
       heroDescription:
         "Web development for Ballia businesses, delivered remotely from Azamgarh, with a visit whenever you ask for one.",
       context: [
@@ -327,7 +327,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Ghazipur",
       seoTitle: "Website Development Company in Ghazipur",
       seoDescription:
-        "Website development company serving Ghazipur — responsive business websites, clean design and enquiry forms — from EduErpee, delivered remotely from Azamgarh with visits on request.",
+        "Website development company serving Ghazipur: responsive business websites, clean design and enquiry forms. Delivered remotely from Azamgarh by EduErpee.",
       heroDescription:
         "Website development for Ghazipur businesses, delivered remotely from Azamgarh.",
       context: [
@@ -390,7 +390,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Jaunpur",
       seoTitle: "Web Development Company in Jaunpur",
       seoDescription:
-        "Web development company serving Jaunpur — responsive business websites, clean design and enquiry forms — from EduErpee in neighbouring Azamgarh, working remotely with visits on request.",
+        "Web development company serving Jaunpur: responsive business websites, clean design and enquiry forms. EduErpee in neighbouring Azamgarh, working remotely.",
       heroDescription:
         "Web development for Jaunpur businesses, from a team in neighbouring Azamgarh.",
       context: [
@@ -453,7 +453,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Deoria",
       seoTitle: "Website Development Company in Deoria",
       seoDescription:
-        "Website development company serving Deoria — responsive business websites in Hindi or English, clean design and enquiry forms — from EduErpee, delivered remotely with visits on request.",
+        "Website development company serving Deoria: responsive business websites in Hindi or English, clean design and enquiry forms. Remote delivery by EduErpee.",
       heroDescription:
         "Website development for Deoria businesses, delivered remotely from Azamgarh.",
       context: [
@@ -516,7 +516,7 @@ export const websiteCityPages: ServiceCityPage[] = [
       cityName: "Mirzapur",
       seoTitle: "Website Designing Company in Mirzapur",
       seoDescription:
-        "Website designing company serving Mirzapur — clean design, fast mobile websites and enquiry forms — from EduErpee, delivered remotely from Azamgarh with on-site visits on request.",
+        "Website designing company serving Mirzapur: clean design, fast mobile websites and enquiry forms. Delivered remotely from Azamgarh by EduErpee.",
       heroDescription:
         "Website design and development for Mirzapur businesses, delivered remotely from Azamgarh.",
       context: [

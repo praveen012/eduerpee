@@ -17,6 +17,8 @@ export type BlogBlock =
 export interface BlogPost {
   slug: string;
   title: string;
+  /** Shorter English <title> for search results, used when the H1 title is too long. */
+  seoTitle?: string;
   description: string;
   category: string;
   date: string; // ISO date
@@ -28,9 +30,10 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: "ai-powered-business-automation-2026",
+    seoTitle: "How AI Automation Helps Small and Medium Businesses in 2026",
     title: "How AI-Powered Business Automation Can Transform Small and Medium Businesses in 2026",
     description:
-      "From CRM and inventory to HR, reporting and chatbots — how small and medium businesses can use AI and automation in 2026 to cut manual work and make faster decisions.",
+      "From CRM and inventory to HR, reporting and chatbots: how small and medium businesses can use AI and automation in 2026 to cut manual work.",
     category: "AI & Automation",
     date: "2026-01-15",
     readTime: "7 min read",
@@ -231,7 +234,7 @@ export const blogPosts: BlogPost[] = [
     slug: "how-to-choose-right-erp-software",
     title: "How to Choose the Right ERP Software for Your Business",
     description:
-      "What ERP software actually includes, why growing businesses need it, and a practical checklist — workflows, customization, integrations and security — for choosing the right ERP solution.",
+      "What ERP software includes, why growing businesses need it, and a practical checklist covering workflows, customization, integrations and security.",
     category: "ERP",
     date: "2026-02-05",
     readTime: "6 min read",
@@ -295,9 +298,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "custom-software-development-vs-ready-made-software",
+    seoTitle: "Custom vs Ready-Made Software: Which Is Right for You?",
     title: "Custom Software Development vs Ready-Made Software: Which Is Right for Your Business?",
     description:
-      "Custom vs off-the-shelf software compared on flexibility, integration, scalability and user experience — plus when custom development makes sense and what it typically costs to get right.",
+      "Custom vs off-the-shelf software compared on flexibility, integration, scalability and user experience, and when custom development makes sense.",
     category: "Software Development",
     date: "2026-02-19",
     readTime: "6 min read",
@@ -353,9 +357,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "cloud-migration-business-scalability-it-operations",
+    seoTitle: "Cloud Migration for Business Scalability and IT Operations",
     title: "How Cloud Migration Can Improve Business Scalability and IT Operations",
     description:
-      "What cloud migration involves, why businesses move to Azure, AWS or Google Cloud, and a 5-step migration strategy covering assessment, security, testing and deployment.",
+      "What cloud migration involves, why businesses move to Azure, AWS or Google Cloud, and a 5-step strategy covering assessment, security, testing and deployment.",
     category: "Cloud & DevOps",
     date: "2026-03-05",
     readTime: "7 min read",
@@ -413,7 +418,7 @@ export const blogPosts: BlogPost[] = [
     slug: "data-analytics-power-bi-dashboards-business",
     title: "Why Businesses Need Data Analytics and Power BI Dashboards",
     description:
-      "How business intelligence and Power BI turn sales, inventory, finance and ERP/CRM data into interactive dashboards — plus the access-control basics every multi-branch business should plan for.",
+      "How Power BI and business intelligence turn sales, inventory, finance and ERP/CRM data into interactive dashboards, plus access-control basics for branches.",
     category: "Business Technology",
     date: "2026-03-19",
     readTime: "7 min read",
@@ -469,9 +474,10 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-choose-school-erp-azamgarh",
+    seoTitle: "How to Choose School ERP Software: A Purvanchal Checklist",
     title: "How to Choose the Right School ERP Software: A Checklist for Azamgarh and Purvanchal Schools",
     description:
-      "Ten questions to ask before buying school ERP software, plus red flags and a sensible way to decide. Written for schools in Azamgarh, Mau, Jaunpur, Varanasi and Gorakhpur.",
+      "Ten questions to ask before buying school ERP software, plus red flags and how to decide. For schools in Azamgarh, Mau, Jaunpur, Varanasi and Gorakhpur.",
     category: "School ERP",
     date: "2026-12-23",
     readTime: "6 min read",

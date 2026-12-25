@@ -33,7 +33,7 @@ export const cityPages: CityPage[] = [
     isHq: true,
     seoTitle: "IT Services, ERP & AI Development in Azamgarh",
     seoDescription:
-      "EduErpee Technology Private Limited is headquartered in Azamgarh, Uttar Pradesh, delivering ERP software, custom development, AI solutions and IT staff augmentation on-site and remotely across Purvanchal.",
+      "EduErpee Technology is headquartered in Azamgarh, Uttar Pradesh, delivering ERP software, custom development, AI solutions and IT staffing across Purvanchal.",
     heroDescription:
       "Our registered office and the base for everything EduErpee does across Purvanchal — on-site visits, demos and support are easiest to arrange right here in Azamgarh.",
     localContext: [
@@ -60,7 +60,7 @@ export const cityPages: CityPage[] = [
     isHq: false,
     seoTitle: "ERP Software & IT Services for Varanasi Businesses",
     seoDescription:
-      "EduErpee Technology supports schools, clinics, retailers and export/handicraft businesses in Varanasi with ERP software, custom development and IT support — delivered remotely from Azamgarh, with on-site visits on request.",
+      "EduErpee supports schools, clinics, retailers and export/handicraft businesses in Varanasi with ERP software and IT support, delivered remotely from Azamgarh.",
     heroDescription:
       "Remote delivery for Varanasi businesses, with on-site visits from the Azamgarh team available on request — no local office yet, but the same setup, training and support either way.",
     localContext: [
@@ -87,7 +87,7 @@ export const cityPages: CityPage[] = [
     isHq: false,
     seoTitle: "ERP Software & IT Services for Gorakhpur Businesses",
     seoDescription:
-      "EduErpee Technology supports schools, hospitals, retailers and growing SMEs in Gorakhpur with ERP software, custom development and IT staff augmentation — delivered remotely from Azamgarh, with on-site visits on request.",
+      "EduErpee supports schools, hospitals, retailers and SMEs in Gorakhpur with ERP software, custom development and IT staffing, delivered remotely from Azamgarh.",
     heroDescription:
       "Remote delivery for Gorakhpur businesses, with on-site visits from the Azamgarh team available on request — no local office yet, but the same setup, training and support either way.",
     localContext: [
@@ -114,7 +114,7 @@ export const cityPages: CityPage[] = [
     isHq: false,
     seoTitle: "ERP Software & IT Services for Lucknow Businesses",
     seoDescription:
-      "EduErpee Technology supports schools, enterprises and growing businesses in Lucknow with ERP software, custom development, AI solutions and IT staff augmentation — delivered remotely from Azamgarh, with on-site visits on request.",
+      "EduErpee supports schools, enterprises and growing businesses in Lucknow with ERP software, custom development and AI solutions, remotely from Azamgarh.",
     heroDescription:
       "Remote delivery for Lucknow businesses, with on-site visits from the Azamgarh team available on request — no local office yet, but the same setup, training and support either way.",
     localContext: [
@@ -141,7 +141,7 @@ export const cityPages: CityPage[] = [
     isHq: false,
     seoTitle: "ERP Software & IT Services for Jaunpur Businesses",
     seoDescription:
-      "EduErpee Technology supports schools, retailers and small businesses in Jaunpur with affordable ERP software, custom development and IT support — delivered remotely from Azamgarh, with on-site visits on request.",
+      "EduErpee supports schools, retailers and small businesses in Jaunpur with affordable ERP software, custom development and IT support, remotely from Azamgarh.",
     heroDescription:
       "Remote delivery for Jaunpur businesses, with on-site visits from the Azamgarh team available on request — no local office yet, but the same setup, training and support either way.",
     localContext: [
@@ -168,7 +168,7 @@ export const cityPages: CityPage[] = [
     isHq: false,
     seoTitle: "ERP Software & IT Services for Mau Businesses",
     seoDescription:
-      "EduErpee Technology supports the powerloom/textile trade, schools and retailers in Mau with ERP software, inventory systems and IT support — delivered remotely from Azamgarh, with on-site visits on request.",
+      "EduErpee supports Mau's powerloom/textile trade, schools and retailers with ERP software, inventory systems and IT support, delivered remotely from Azamgarh.",
     heroDescription:
       "Remote delivery for Mau businesses, with on-site visits from the Azamgarh team available on request — no local office yet, but the same setup, training and support either way.",
     localContext: [

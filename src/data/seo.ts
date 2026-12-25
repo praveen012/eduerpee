@@ -13,7 +13,7 @@ export const seoBase = {
   home: {
     title: "AI Development, Azure Cloud & IT Staff Augmentation",
     description:
-      "EduErpee Technology Private Limited, headquartered in Azamgarh (Purvanchal, Uttar Pradesh), delivers AI development, Microsoft Azure cloud solutions, custom ERP systems and IT staff augmentation for schools, healthcare, retail and enterprise businesses across India, USA and the EU.",
+      "EduErpee Technology, based in Azamgarh (UP): AI development, Azure cloud, custom ERP and IT staff augmentation for schools, healthcare, retail and enterprises.",
   },
   about: {
     title: "About Us",
@@ -23,7 +23,7 @@ export const seoBase = {
   solutions: {
     title: "ERP & Software Solutions",
     description:
-      "Ready-to-deploy software from EduErpee: school, institute, HRMS, CMS, inventory, library, transport, pathology lab, hospital & clinic systems, plus custom ERP/CRM.",
+      "Ready-to-use software from EduErpee: school, institute, HRMS, CMS, inventory, library, transport, pathology lab, hospital and clinic, plus custom ERP/CRM.",
   },
   services: {
     title: "IT Services",
@@ -60,7 +60,7 @@ export const seoBase = {
   locations: {
     title: "Areas We Serve: Purvanchal, Delhi NCR & International Clients",
     description:
-      "EduErpee Technology serves Azamgarh, Varanasi, Gorakhpur, Lucknow, Jaunpur, Mau and Delhi NCR with on-site support, plus remote delivery for clients across the USA, EU, UAE and the Gulf.",
+      "EduErpee serves Azamgarh, Varanasi, Gorakhpur, Lucknow, Jaunpur, Mau and Delhi NCR on-site, with remote delivery for clients in the USA, EU, UAE and Gulf.",
   },
   blog: {
     title: "Blog",

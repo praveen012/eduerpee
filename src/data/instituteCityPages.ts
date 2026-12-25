@@ -15,7 +15,7 @@ export const instituteCityPages: ServiceCityPage[] = [
       cityName: "Azamgarh",
       seoTitle: "Institute & Coaching Management Software in Azamgarh",
       seoDescription:
-        "Coaching and institute management software for Azamgarh — batches, fee instalments, attendance, test results and parent updates — from EduErpee, headquartered in Azamgarh with in-person demos.",
+        "Coaching and institute management software for Azamgarh: batches, fee instalments, attendance, test results and parent updates. EduErpee, based in Azamgarh.",
       heroDescription:
         "Software for Azamgarh's coaching centres and institutes, backed by a team based in the city — demos and training in person.",
       context: [
@@ -78,7 +78,7 @@ export const instituteCityPages: ServiceCityPage[] = [
       cityName: "Varanasi",
       seoTitle: "Coaching & Institute Management Software in Varanasi",
       seoDescription:
-        "Coaching management software for Varanasi coaching centres and institutes — batches, fees, attendance, tests and parent updates — from EduErpee, delivered remotely with visits on request.",
+        "Coaching management software for Varanasi coaching centres and institutes: batches, fees, attendance, tests and parent updates. Remote delivery by EduErpee.",
       heroDescription:
         "Coaching and institute software for Varanasi, set up remotely from Azamgarh with on-site visits on request.",
       context: [
@@ -141,7 +141,7 @@ export const instituteCityPages: ServiceCityPage[] = [
       cityName: "Gorakhpur",
       seoTitle: "Coaching & Institute Management Software in Gorakhpur",
       seoDescription:
-        "Coaching, institute and college-style management software for Gorakhpur — batches, fees, attendance, tests and parent updates — from EduErpee, delivered remotely with visits on request.",
+        "Coaching, institute and college-style management software for Gorakhpur: batches, fees, attendance, tests and parent updates. Remote delivery by EduErpee.",
       heroDescription:
         "Coaching and institute software for Gorakhpur, with an honest note on where our ready software fits colleges and where custom work is needed.",
       context: [
@@ -203,7 +203,7 @@ export const instituteCityPages: ServiceCityPage[] = [
       cityName: "Jaunpur",
       seoTitle: "Institute & College Management Software in Jaunpur",
       seoDescription:
-        "Institute and coaching management software for Jaunpur — batches, fees, attendance, tests and parent updates — with an honest note on college needs. Delivered remotely by EduErpee.",
+        "Institute and coaching management software for Jaunpur: batches, fees, attendance, tests and parent updates, with an honest note on college needs. By EduErpee.",
       heroDescription:
         "Institute and coaching software for Jaunpur, delivered remotely from Azamgarh, with clear guidance on what suits a college.",
       context: [

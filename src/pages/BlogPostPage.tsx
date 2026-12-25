@@ -91,7 +91,7 @@ export default function BlogPostPage() {
   return (
     <>
       <SEO
-        title={post.title}
+        title={lang === "en" ? post.seoTitle ?? post.title : post.title}
         description={post.description}
         path={`/blog/${post.slug}`}
         localizedIn={["en", ...Object.keys(blogPostTranslations[post.slug] ?? {})]}

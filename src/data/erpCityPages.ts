@@ -13,7 +13,7 @@ export const erpCityPages: ServiceCityPage[] = [
       cityName: "Purvanchal",
       seoTitle: "Custom ERP Development Company in Purvanchal",
       seoDescription:
-        "Custom ERP and CRM development company for Purvanchal — Azamgarh, Mau, Varanasi, Gorakhpur, Ballia, Ghazipur and more — built around your workflow. EduErpee, headquartered in Azamgarh.",
+        "Custom ERP and CRM development company for Purvanchal (Azamgarh, Mau, Varanasi, Gorakhpur, Ballia and more), built around your workflow. EduErpee, Azamgarh.",
       heroDescription:
         "Custom and cloud ERP for businesses across Purvanchal, built by a team headquartered in Azamgarh.",
       context: [

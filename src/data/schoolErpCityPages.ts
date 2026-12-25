@@ -45,7 +45,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Azamgarh",
       seoTitle: "School ERP Software in Azamgarh",
       seoDescription:
-        "School management ERP for Azamgarh schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, headquartered in Azamgarh with in-person demos and setup.",
+        "School management ERP for Azamgarh schools: admissions, attendance, fees, exams and a parent app. EduErpee, based in Azamgarh, offers in-person demos and setup.",
       heroDescription:
         "A complete school management system for Azamgarh schools, supported by a team based in the city itself — demos, setup and staff training happen in person.",
       schoolContext: [
@@ -97,7 +97,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Mau",
       seoTitle: "School ERP Software in Mau",
       seoDescription:
-        "School management ERP for Mau schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "School management ERP for Mau schools: admissions, attendance, fees, exams and a parent app. By EduErpee, delivered remotely from Azamgarh.",
       heroDescription:
         "School management software for Mau, set up and supported remotely by our Azamgarh team, about an hour's drive away, with on-site visits on request.",
       schoolContext: [
@@ -149,7 +149,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Varanasi",
       seoTitle: "School ERP Software in Varanasi",
       seoDescription:
-        "School and coaching institute management ERP for Varanasi — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "School and coaching institute management ERP for Varanasi: admissions, attendance, fees, exams and a parent app. Remote delivery by EduErpee from Azamgarh.",
       heroDescription:
         "School management software for Varanasi's schools and coaching institutes, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
       schoolContext: [
@@ -201,7 +201,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Gorakhpur",
       seoTitle: "School ERP Software in Gorakhpur",
       seoDescription:
-        "School management ERP for Gorakhpur schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "School management ERP for Gorakhpur schools: admissions, attendance, fees, exams and a parent app. By EduErpee, delivered remotely from Azamgarh.",
       heroDescription:
         "School management software for Gorakhpur, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
       schoolContext: [
@@ -253,7 +253,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Lucknow",
       seoTitle: "School ERP Software in Lucknow",
       seoDescription:
-        "School management ERP for Lucknow schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "School management ERP for Lucknow schools: admissions, attendance, fees, exams and a parent app. By EduErpee, delivered remotely from Azamgarh.",
       heroDescription:
         "School management software for Lucknow, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
       schoolContext: [
@@ -305,7 +305,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Jaunpur",
       seoTitle: "School ERP Software in Jaunpur",
       seoDescription:
-        "Affordable school management ERP for Jaunpur schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "Affordable school management ERP for Jaunpur schools: admissions, attendance, fees, exams and a parent app. By EduErpee, delivered remotely from Azamgarh.",
       heroDescription:
         "School management software for Jaunpur, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
       schoolContext: [
@@ -357,7 +357,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Ballia",
       seoTitle: "School Management Software in Ballia",
       seoDescription:
-        "School ERP software for Ballia schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "School ERP software for Ballia schools: admissions, attendance, fees, exams and a parent app. By EduErpee, delivered remotely from Azamgarh.",
       heroDescription:
         "School management software for Ballia, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
       schoolContext: [
@@ -419,7 +419,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Ghazipur",
       seoTitle: "School ERP Software in Ghazipur",
       seoDescription:
-        "School management ERP for Ghazipur schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "School management ERP for Ghazipur schools: admissions, attendance, fees, exams and a parent app. By EduErpee, delivered remotely from Azamgarh.",
       heroDescription:
         "School ERP for Ghazipur schools, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
       schoolContext: [
@@ -481,7 +481,7 @@ export const schoolErpCityPages: SchoolErpCityPage[] = [
       cityName: "Deoria",
       seoTitle: "School Management Software in Deoria",
       seoDescription:
-        "School ERP software for Deoria schools — admissions, attendance, fees, exams and a parent app — from EduErpee Technology, delivered remotely from Azamgarh with on-site visits on request.",
+        "School ERP software for Deoria schools: admissions, attendance, fees, exams and a parent app. By EduErpee, delivered remotely from Azamgarh.",
       heroDescription:
         "School management software for Deoria, set up and supported remotely by our Azamgarh team, with on-site visits on request.",
       schoolContext: [

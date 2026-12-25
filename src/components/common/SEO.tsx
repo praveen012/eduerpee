@@ -27,13 +27,17 @@ export function SEO({ title, description, path = "/", jsonLd, image, noindex = f
   const { lang, dir } = useI18n();
   const canonicalLang = localizedIn && !localizedIn.includes(lang) ? "en" : lang;
   const canonical = `${SITE_URL}/${canonicalLang}${path === "/" ? "" : path}`;
+  // Keep the brand suffix unless it would push the title past ~65 characters,
+  // where search engines start cutting titles off.
+  const withBrand = `${title} | EduErpee Technology`;
+  const pageTitle = withBrand.length > 65 ? title : withBrand;
   const ogImage = image ?? DEFAULT_OG_IMAGE;
   const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
   return (
     <Helmet>
       <html lang={lang} dir={dir} />
-      <title>{`${title} | EduErpee Technology`}</title>
+      <title>{pageTitle}</title>
       <meta name="description" content={description} />
       <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
       <link rel="canonical" href={canonical} />
