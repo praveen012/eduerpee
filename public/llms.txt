@@ -1,0 +1,45 @@
+# EduErpee Technology Private Limited
+
+> EduErpee Technology is an IT company headquartered in Azamgarh, Uttar Pradesh, India, with a branch in Greater Noida. It builds ready-to-use management software (school, institute, hospital, clinic and more), custom ERP, websites, mobile apps and AI solutions. Outside Azamgarh and Greater Noida, work is delivered remotely, with on-site visits on request.
+
+Contact: support@eduerpee.com, +91 91980 42867. Azamgarh office: 519/216A, KATRA, Mubarak Pur, Azamgarh - Sadar, Uttar Pradesh 276404. Open Monday to Saturday, 10:00 to 19:00 IST. Prices are quoted per requirement after a demo; the website lists no fixed prices.
+
+## Software products
+- [School Management ERP](https://www.eduerpee.com/en/solutions/school-erp): admissions, attendance, fees, exams and a parent app
+- [Institute / Coaching Management](https://www.eduerpee.com/en/solutions/institute-management): batches, attendance, fee collection and test results
+- [Hospital Management System](https://www.eduerpee.com/en/solutions/hospital-management): OPD/IPD, bed allocation, pharmacy and billing
+- [Doctor / Clinic Software](https://www.eduerpee.com/en/solutions/clinic-management): OPD, patient records, appointments, prescriptions and billing
+- [Pathology Lab Management](https://www.eduerpee.com/en/solutions/pathology-lab-management): test bookings, sample tracking and reports
+- [HRMS](https://www.eduerpee.com/en/solutions/hrms): attendance, leave and payroll
+- [Inventory Management](https://www.eduerpee.com/en/solutions/inventory-management)
+- [Library Management](https://www.eduerpee.com/en/solutions/library-management)
+- [Transportation Management](https://www.eduerpee.com/en/solutions/transport-management)
+- [Content Management System](https://www.eduerpee.com/en/solutions/cms)
+- [Custom and Cloud ERP](https://www.eduerpee.com/en/solutions/custom-erp): built around a client's own workflow
+
+## Services
+- [Website Design and Development](https://www.eduerpee.com/en/services/web-development)
+- [Mobile App Development](https://www.eduerpee.com/en/services/mobile-app-development)
+- [UI/UX Design](https://www.eduerpee.com/en/services/ui-ux-design)
+- [AI Development and Automation](https://www.eduerpee.com/en/services/ai-development)
+- [Cloud and DevOps](https://www.eduerpee.com/en/services/cloud-devops)
+- [Software and IT Consulting](https://www.eduerpee.com/en/services/software-consulting)
+- [IT Staff Augmentation](https://www.eduerpee.com/en/services/staff-augmentation)
+- [Maintenance and Support](https://www.eduerpee.com/en/services/maintenance-support)
+
+## Local pages (Purvanchal, Uttar Pradesh)
+- [Areas we serve](https://www.eduerpee.com/en/locations)
+- [Hospital management software in Azamgarh](https://www.eduerpee.com/en/hospital-management-software/azamgarh)
+- [School ERP software in Azamgarh](https://www.eduerpee.com/en/school-erp-software/azamgarh)
+- [Coaching and institute management software in Azamgarh](https://www.eduerpee.com/en/institute-management-software/azamgarh)
+- [Website development company in Azamgarh](https://www.eduerpee.com/en/website-development-company/azamgarh)
+- [Custom ERP development in Purvanchal](https://www.eduerpee.com/en/custom-erp-development/purvanchal)
+
+## Company and guides
+- [About](https://www.eduerpee.com/en/about)
+- [Contact and demo requests](https://www.eduerpee.com/en/contact)
+- [Blog](https://www.eduerpee.com/en/blog)
+- [How to choose school ERP software: a Purvanchal checklist](https://www.eduerpee.com/en/blog/how-to-choose-school-erp-azamgarh)
+
+## Languages
+The site is in English (/en) and Hindi (/hi). Some pages also exist in other languages but may show English text.
