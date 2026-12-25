@@ -117,7 +117,9 @@ async function main() {
         { timeout: 10000 },
       );
       await page.waitForTimeout(150);
-      const html = await page.content();
+      // The preview server's origin leaks into dynamically injected
+      // <link rel="modulepreload"> tags; make them relative so they work in production.
+      const html = (await page.content()).split(base).join("");
       const outFile = outFileForRoute(routePath);
       mkdirSync(path.dirname(outFile), { recursive: true });
       writeFileSync(outFile, html);

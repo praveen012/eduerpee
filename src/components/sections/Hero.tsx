@@ -56,8 +56,10 @@ export function Hero() {
 
       <Container className="relative pt-10 pb-8 sm:pt-14 lg:pt-16">
         <div className="grid items-center gap-10 lg:grid-cols-[1.18fr_1fr] lg:gap-2">
+          {/* initial={false}: the prerendered hero is already visible, so it must not be
+              reset to opacity 0 on load (that delayed the largest paint on mobile). */}
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.05 }}
             className="max-w-[700px] text-center lg:text-left"
@@ -98,7 +100,7 @@ export function Hero() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
+            initial={false}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.1 }}
             className="relative mx-auto w-full max-w-[600px]"
