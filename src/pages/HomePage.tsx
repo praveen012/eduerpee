@@ -64,6 +64,24 @@ export default function HomePage() {
         },
         areaServed: ["Delhi NCR", "Greater Noida"],
       },
+      {
+        "@type": "ProfessionalService",
+        name: "EduErpee Technology – Mau Office",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "Shankar Tiraha, Near Yuva Collection, Muhammadabad Gohna Market",
+          addressLocality: "Mau",
+          addressRegion: "Uttar Pradesh",
+          postalCode: "276403",
+          addressCountry: "IN",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: contactInfo.offices[2].geo.lat,
+          longitude: contactInfo.offices[2].geo.lng,
+        },
+        areaServed: ["Mau", "Purvanchal"],
+      },
     ],
     // On-site support near Azamgarh/Greater Noida; remote delivery for every other area listed —
     // see src/data/locations.ts and the Locations page (/locations) for the honest breakdown.

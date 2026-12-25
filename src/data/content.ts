@@ -408,9 +408,9 @@ export const contactInfo = {
     {
       label: "Office – Mau",
       address: "Shankar Tiraha, Near Yuva Collection, Muhammadabad Gohna Market, Mau, Uttar Pradesh – 276403",
-      // No coordinates yet — add the exact Google Maps pin once confirmed.
+      geo: { lat: 26.035107, lng: 83.374453 }, // Google Maps pin supplied by the business
     },
-  ] as [OfficeWithGeo, OfficeWithGeo, { label: string; address: string; geo?: undefined }],
+  ] as OfficeWithGeo[],
   social: {
     facebook: "https://www.facebook.com/profile.php?id=61589485346019",
     instagram: "https://instagram.com/eduerpeetechnology",
