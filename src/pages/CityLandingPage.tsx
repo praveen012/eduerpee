@@ -1,4 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import { ORG_LOGO, ORG_SAME_AS } from "@/data/orgProfiles";
 import { CheckCircle2, MapPin } from "lucide-react";
 import { SEO } from "@/components/common/SEO";
 import { PageHero } from "@/components/common/PageHero";
@@ -34,6 +35,8 @@ export default function CityLandingPage() {
       name: `EduErpee Technology – Serving ${city.cityName}`,
       url: `${SITE_URL}/en/locations/${city.slug}`,
       image: `${SITE_URL}/logo.png`,
+      logo: ORG_LOGO,
+      sameAs: ORG_SAME_AS,
       telephone: contactInfo.phone,
       email: contactInfo.email,
       priceRange: contactInfo.priceRange,

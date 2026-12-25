@@ -1,4 +1,5 @@
 import { useParams, Navigate, Link } from "react-router-dom";
+import { ORG_LOGO, ORG_SAME_AS } from "@/data/orgProfiles";
 import { CheckCircle2, MapPin } from "lucide-react";
 import { SEO } from "@/components/common/SEO";
 import { PageHero } from "@/components/common/PageHero";
@@ -38,6 +39,8 @@ export default function SchoolErpCityPage() {
         "@type": "ProfessionalService",
         name: "EduErpee Technology Private Limited",
         url: `${SITE_URL}/en`,
+        logo: ORG_LOGO,
+        sameAs: ORG_SAME_AS,
         telephone: contactInfo.phone,
         address: { "@type": "PostalAddress", streetAddress: hq.address, addressCountry: "IN" },
         geo: { "@type": "GeoCoordinates", latitude: hq.geo.lat, longitude: hq.geo.lng },
@@ -125,6 +128,14 @@ export default function SchoolErpCityPage() {
               Nearest office: Azamgarh HQ, Uttar Pradesh
             </p>
             <CTAButton href={`/${lang}/contact`}>Book a School Demo</CTAButton>
+            <Link
+              to={`/${lang}/blog/how-to-choose-school-erp-azamgarh`}
+              className="text-[13px] font-medium text-brand-orange hover:underline"
+            >
+              {lang === "hi"
+                ? "स्कूल ERP चुनने से पहले: पूर्वांचल के स्कूलों के लिए चेकलिस्ट"
+                : "Before you buy: a school ERP checklist for Purvanchal schools"}
+            </Link>
             {cityPages.some((c) => c.slug === page.slug) && (
               <Link
                 to={`/${lang}/locations/${page.slug}`}

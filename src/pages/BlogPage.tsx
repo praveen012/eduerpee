@@ -41,6 +41,7 @@ export default function BlogPage() {
             "@type": "BlogPosting",
             headline: p.title,
             description: p.description,
+            image: "https://www.eduerpee.com/og-image.png",
             datePublished: p.date,
             url: `https://www.eduerpee.com/en/blog/${p.slug}`,
           })),

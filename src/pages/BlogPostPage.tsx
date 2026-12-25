@@ -100,9 +100,10 @@ export default function BlogPostPage() {
           "@type": "BlogPosting",
           headline: post.title,
           description: post.description,
+          image: "https://www.eduerpee.com/og-image.png",
           datePublished: post.date,
           author: { "@type": "Organization", name: post.author },
-          publisher: { "@type": "Organization", name: "EduErpee Technology Private Limited", url: "https://www.eduerpee.com" },
+          publisher: { "@type": "Organization", name: "EduErpee Technology Private Limited", url: "https://www.eduerpee.com", logo: "https://www.eduerpee.com/logo.png" },
           mainEntityOfPage: `https://www.eduerpee.com/${lang}/blog/${post.slug}`,
         }}
       />

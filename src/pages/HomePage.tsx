@@ -1,4 +1,5 @@
 import { SEO } from "@/components/common/SEO";
+import { ORG_SAME_AS } from "@/data/orgProfiles";
 import { contactInfo } from "@/data/content";
 import { useLocalizedSeo } from "@/data/useLocalizedSeo";
 import { Hero } from "@/components/sections/Hero";
@@ -80,13 +81,7 @@ export default function HomePage() {
       "United Arab Emirates",
       "Gulf Cooperation Council (GCC)",
     ],
-    sameAs: [
-      "https://www.facebook.com/profile.php?id=61589485346019",
-      "https://instagram.com/eduerpeetechnology",
-      "https://www.linkedin.com/company/eduerpee-technology",
-      "https://www.youtube.com/@EduerpeeTechnology",
-      "https://www.justdial.com/Azamgarh/Eduerpee-Technology-Private-Limited",
-    ],
+    sameAs: ORG_SAME_AS,
   };
 
   return (

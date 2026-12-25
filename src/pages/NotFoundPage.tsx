@@ -10,7 +10,7 @@ export default function NotFoundPage() {
   const seo = useLocalizedSeo("notFound");
   return (
     <>
-      <SEO title={seo.title} description={seo.description} path="/404" />
+      <SEO title={seo.title} description={seo.description} path="/404" noindex />
       <section className="flex min-h-[70vh] items-center bg-gradient-to-b from-white to-[#F1F6FF]">
         <Container className="grid grid-cols-1 items-center gap-10 py-20 lg:grid-cols-2">
           <div>

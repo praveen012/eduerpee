@@ -1,4 +1,5 @@
 import { MapPin, CheckCircle2 } from "lucide-react";
+import { ORG_LOGO, ORG_SAME_AS } from "@/data/orgProfiles";
 import { Link } from "react-router-dom";
 import { SEO } from "@/components/common/SEO";
 import { cityPages } from "@/data/cityPages";
@@ -31,6 +32,8 @@ function officeLocalBusinessJsonLd(
     name: `EduErpee Technology – ${group.heading}`,
     url: `${SITE_URL}/en/locations`,
     image: `${SITE_URL}/logo.png`,
+    logo: ORG_LOGO,
+    sameAs: ORG_SAME_AS,
     telephone: contactInfo.phone,
     email: contactInfo.email,
     priceRange: contactInfo.priceRange,
@@ -100,6 +103,9 @@ export default function LocationsPage() {
       "@type": "Organization",
       name: "EduErpee Technology Private Limited",
       url: `${SITE_URL}/en/locations`,
+      logo: ORG_LOGO,
+      telephone: contactInfo.phone,
+      sameAs: ORG_SAME_AS,
       areaServed: internationalSchemaAreaServed,
     },
     {
