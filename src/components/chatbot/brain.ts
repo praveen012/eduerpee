@@ -31,6 +31,7 @@ export interface Knowledge {
     hours: string;
     azamgarh: string;
     noida: string;
+    mau: string;
   };
   /** `/en` or `/hi`-style prefix for internal links. */
   base: string;
@@ -282,8 +283,8 @@ function serviceReply(k: Knowledge, svc: Service): Reply {
 function contactText(k: Knowledge): string {
   const c = k.contact;
   return k.lang === "hi"
-    ? `फोन/WhatsApp: ${c.phone}\nईमेल: ${c.email}\nसमय: ${c.hours}\n\nआज़मगढ़: ${c.azamgarh}\nग्रेटर नोएडा: ${c.noida}`
-    : `Phone/WhatsApp: ${c.phone}\nEmail: ${c.email}\nHours: ${c.hours}\n\nAzamgarh (registered office): ${c.azamgarh}\nGreater Noida (branch): ${c.noida}`;
+    ? `फोन/WhatsApp: ${c.phone}\nईमेल: ${c.email}\nसमय: ${c.hours}\n\nआज़मगढ़: ${c.azamgarh}\nमऊ: ${c.mau}\nग्रेटर नोएडा: ${c.noida}`
+    : `Phone/WhatsApp: ${c.phone}\nEmail: ${c.email}\nHours: ${c.hours}\n\nAzamgarh (registered office): ${c.azamgarh}\nMau (office): ${c.mau}\nGreater Noida (branch): ${c.noida}`;
 }
 
 // ---------- main entry ----------

@@ -26,7 +26,7 @@ export function GlobalPresenceSection() {
         </div>
         <p className="mt-6 max-w-xl text-[12.5px] text-ink-500">
           "Global Delivery" means EduErpee builds and supports software for clients in these regions
-          remotely. Physical offices currently operate only in Azamgarh and Greater Noida, Uttar
+          remotely. Physical offices currently operate only in Azamgarh, Mau and Greater Noida, Uttar
           Pradesh, India.
         </p>
       </Container>

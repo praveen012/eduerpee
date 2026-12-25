@@ -140,6 +140,7 @@ export default function ChatPanel({ onClose }: { onClose: () => void }) {
         hours: l.hours,
         azamgarh: contactInfo.offices[0].address,
         noida: contactInfo.offices[1].address,
+        mau: contactInfo.offices[2].address,
       },
       base: `/${siteLang}`,
     }),

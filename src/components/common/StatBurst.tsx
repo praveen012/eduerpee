@@ -14,7 +14,7 @@ export interface BurstBadge {
 // energetic hero treatment.
 const DEFAULT_BADGES: BurstBadge[] = [
   { value: "6", label: "Featured Clients", top: "10%", side: "left", delay: 0 },
-  { value: "2", label: "Offices", top: "46%", side: "right", delay: 0.5 },
+  { value: "3", label: "Offices", top: "46%", side: "right", delay: 0.5 },
   { value: "10", label: "Ready Products", top: "80%", side: "left", delay: 1 },
 ];
 

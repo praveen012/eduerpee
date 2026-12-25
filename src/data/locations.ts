@@ -36,7 +36,7 @@ export const purvanchalGroup: ServiceAreaGroup = {
     { name: "Gorakhpur", note: "Remote delivery, on-site visits available on request." },
     { name: "Lucknow", note: "Remote delivery, on-site visits available on request." },
     { name: "Jaunpur", note: "Remote delivery, on-site visits available on request." },
-    { name: "Mau", note: "Remote delivery, on-site visits available on request." },
+    { name: "Mau", note: "Office in Mau (Shankar Tiraha, Muhammadabad Gohna) — on-site support available." },
   ],
   schemaAreaServed: ["Azamgarh", "Varanasi", "Gorakhpur", "Lucknow", "Jaunpur", "Mau", "Purvanchal"],
 };
@@ -72,11 +72,12 @@ export const internationalSchemaAreaServed = [
 
 export const locationFaqs = [
   {
-    question: "Does EduErpee have a physical office in Varanasi, Gorakhpur, Lucknow, Jaunpur or Mau?",
+    question: "Does EduErpee have a physical office in Varanasi, Gorakhpur, Lucknow or Jaunpur?",
     answer:
-      "Not yet — EduErpee's only physical offices are the registered office in Azamgarh and the branch " +
-      "office in Greater Noida (Delhi NCR). Clients in Varanasi, Gorakhpur, Lucknow, Jaunpur and Mau are " +
-      "supported remotely, with on-site visits available on request from the Azamgarh team.",
+      "Not yet — EduErpee's physical offices are the registered office in Azamgarh, an office in Mau " +
+      "(Shankar Tiraha, Muhammadabad Gohna) and the branch office in Greater Noida (Delhi NCR). Clients in " +
+      "Varanasi, Gorakhpur, Lucknow and Jaunpur are supported remotely, with on-site visits available on " +
+      "request from the Azamgarh team.",
   },
   {
     question: "Can EduErpee support clients in the USA, EU, UAE or the wider Gulf region?",
@@ -88,7 +89,7 @@ export const locationFaqs = [
   {
     question: "Where is EduErpee Technology registered and headquartered?",
     answer:
-      "EduErpee Technology Private Limited is registered in Azamgarh, Uttar Pradesh, India, with a branch " +
-      "office in Greater Noida.",
+      "EduErpee Technology Private Limited is registered in Azamgarh, Uttar Pradesh, India, with an office " +
+      "in Mau and a branch office in Greater Noida.",
   },
 ];

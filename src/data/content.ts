@@ -377,11 +377,13 @@ export const team: TeamMember[] = [
 
 export const trustStats = [
   { label: "Featured Clients", value: String(clients.length) },
-  { label: "Offices", value: "2" }, // Azamgarh (registered office) + Greater Noida branch
+  { label: "Offices", value: "3" }, // Azamgarh (registered) + Greater Noida + Mau
   { label: "Ready Products", value: String(solutions.filter((s) => s.id !== "custom-erp").length) },
   { label: "Support", value: "24/7" },
   { label: "Across Time Zones", value: "Global" },
 ];
+
+type OfficeWithGeo = { label: string; address: string; geo: { lat: number; lng: number } };
 
 export const contactInfo = {
   phone: "+91 91980 42867",
@@ -403,7 +405,12 @@ export const contactInfo = {
       // City-level (Dadri, Greater Noida) coordinates — same precision caveat as above.
       geo: { lat: 28.55057, lng: 77.55129 },
     },
-  ],
+    {
+      label: "Office – Mau",
+      address: "Shankar Tiraha, Near Yuva Collection, Muhammadabad Gohna Market, Mau, Uttar Pradesh – 276403",
+      // No coordinates yet — add the exact Google Maps pin once confirmed.
+    },
+  ] as [OfficeWithGeo, OfficeWithGeo, { label: string; address: string; geo?: undefined }],
   social: {
     facebook: "https://www.facebook.com/profile.php?id=61589485346019",
     instagram: "https://instagram.com/eduerpeetechnology",
@@ -417,5 +424,5 @@ export const whyChooseUs = [
   { title: "Affordable Without Cutting Corners", description: "Enterprise-grade software at prices that make sense for SMEs, schools and hospitals — no bloatware, only what's needed." },
   { title: "Built for India, GST-Compliant", description: "Hindi & English interface, GST billing, UPI payment support and local compliance built in from day one." },
   { title: "Fast Setup — Live in Days, Not Months", description: "Most clients go live within days. We handle setup, data migration, training and onboarding." },
-  { title: "Local Offices, Real In-Person Support", description: "Branches in Azamgarh and Greater Noida — when on-site support is needed, the team comes to you." },
+  { title: "Local Offices, Real In-Person Support", description: "Offices in Azamgarh, Mau and Greater Noida — when on-site support is needed, the team comes to you." },
 ];

@@ -114,7 +114,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-brand-orange" />
-                <span>Azamgarh &amp; Greater Noida, Uttar Pradesh, India</span>
+                <span>Azamgarh, Mau &amp; Greater Noida, Uttar Pradesh, India</span>
               </li>
             </ul>
           </div>

@@ -130,7 +130,7 @@ export default function LocationsPage() {
       <PageHero
         eyebrow="Where We Work"
         title="Serving Purvanchal, Delhi NCR & Clients Worldwide"
-        description="On-site support near our Azamgarh and Greater Noida offices, remote delivery everywhere else — including international clients."
+        description="On-site support near our Azamgarh, Mau and Greater Noida offices, remote delivery everywhere else — including international clients."
       />
 
       <section className="py-16 sm:py-24">
