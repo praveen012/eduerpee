@@ -24,6 +24,7 @@ const statLabels: Record<string, [string, string, string, string]> = {
   pt: ["Clientes em Destaque", "Escritórios", "Produtos Prontos", "Satisfação do Cliente"],
 };
 
+// Index 0 (featured clients) is intentionally not shown; the card shows three figures.
 const statValues = [
   String(clients.length),
   String(contactInfo.offices.length),
@@ -148,15 +149,16 @@ export function Hero() {
 
         {/* Headline numbers, confirmed by the business. */}
         <div className="relative mt-4 rounded-3xl bg-white/95 px-3 py-5 shadow-[0_18px_50px_-24px_rgba(15,42,90,0.35)] ring-1 ring-ink-900/5 sm:px-6 lg:mt-2">
-          <div className="grid grid-cols-2 gap-y-5 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-y-5 sm:grid-cols-3">
             {statValues.map((value, i) => {
+              if (i === 0) return null;
               const StatIcon = statIcons[i];
               return (
                 <div
                   key={value}
-                  className={`flex items-center gap-3 px-3 sm:gap-4 sm:px-6 lg:justify-center ${
-                    i > 0 ? "lg:border-l lg:border-brand-orange/30" : ""
-                  } ${i % 2 === 1 ? "border-l border-brand-orange/30 lg:border-l" : ""}`}
+                  className={`flex items-center gap-3 px-3 sm:justify-center sm:gap-4 sm:px-6 ${
+                    i === 1 ? "" : "sm:border-l sm:border-brand-orange/30"
+                  } ${i === 2 ? "border-l border-brand-orange/30" : ""} ${i === 3 ? "col-span-2 justify-center sm:col-span-1" : ""}`}
                 >
                   <StatIcon className="h-9 w-9 shrink-0 text-brand-orange sm:h-10 sm:w-10" strokeWidth={1.5} />
                   <div>
