@@ -117,6 +117,14 @@ export default function SolutionDetailPage() {
                 <div>
                   <h2 className={h2}>{labels.deployment}</h2>
                   <p className={para}>{detail.deployment}</p>
+                  {lang === "en" && detail.relatedLink && (
+                    <p className={para}>
+                      {detail.relatedLink.text}{" "}
+                      <Link to={`/${lang}${detail.relatedLink.href}`} className="text-brand-orange hover:underline">
+                        {detail.relatedLink.label}
+                      </Link>
+                    </p>
+                  )}
                 </div>
 
                 <div>

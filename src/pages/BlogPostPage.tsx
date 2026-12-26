@@ -64,6 +64,26 @@ function BlockRenderer({ block, lang }: { block: BlogBlock; lang: string }) {
           {block.text}
         </p>
       );
+    case "sources":
+      return (
+        <div className="mt-8 border-t border-ink-900/10 dark:border-white/10 pt-6">
+          <p className="text-[12.5px] font-semibold text-ink-700 dark:text-mist-200/80">Sources</p>
+          <ul className="mt-2 space-y-1.5">
+            {block.items.map((src) => (
+              <li key={src.href}>
+                <a
+                  href={src.href}
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  className="text-[13px] text-brand-orange hover:underline"
+                >
+                  {src.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      );
     case "links":
       return (
         <div className="mt-6 flex flex-wrap gap-2 border-t border-ink-900/10 dark:border-white/10 pt-6">

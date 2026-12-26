@@ -12,7 +12,9 @@ export type BlogBlock =
   | { type: "subheading"; text: string }
   | { type: "list"; items: string[] }
   | { type: "flow"; text: string }
-  | { type: "links"; items: { label: string; href: string }[] };
+  | { type: "links"; items: { label: string; href: string }[] }
+  /** External references. href is a full https URL, rendered as a normal outbound link. */
+  | { type: "sources"; items: { label: string; href: string }[] };
 
 export interface BlogPost {
   slug: string;
@@ -526,6 +528,46 @@ export const blogPosts: BlogPost[] = [
       { type: "heading", text: "About Eduerpee in Azamgarh" },
       { type: "paragraph", text: "Eduerpee Technology is headquartered in Azamgarh, Uttar Pradesh. Our School Management ERP covers admissions, attendance, fee collection, exams and report cards, a parent portal and Android companion app, staff payroll and library. For schools in Azamgarh we can do the demo, setup and staff training in person. For schools in Mau, Jaunpur, Varanasi, Gorakhpur, Lucknow and elsewhere we work remotely and visit on request." },
       { type: "links", items: [{ label: "School ERP Software in Azamgarh", href: "/school-erp-software/azamgarh" }, { label: "School Management ERP", href: "/solutions/school-erp" }, { label: "School ERP Software in Mau", href: "/school-erp-software/mau" }, { label: "School ERP Software in Jaunpur", href: "/school-erp-software/jaunpur" }, { label: "School ERP Software in Varanasi", href: "/school-erp-software/varanasi" }, { label: "School ERP Software in Gorakhpur", href: "/school-erp-software/gorakhpur" }, { label: "How to choose ERP software for your business", href: "/blog/how-to-choose-right-erp-software" }, { label: "Our Azamgarh office", href: "/locations/azamgarh" }, { label: "Book a Free Demo", href: "/contact" }] },
+    ],
+  },
+  {
+    slug: "up-fsda-pharmacy-website-rule-explained",
+    seoTitle: "UP FSDA Pharmacy Website Rule Explained for Medical Stores",
+    title: "UP FSDA Pharmacy Website Rule: What Medical Stores in Uttar Pradesh Need to Know",
+    description:
+      "What the UP FSDA directive asks retail pharmacies to publish on a public website, the weekly stock update, the counter QR code, and what to check first.",
+    category: "Pharmacy",
+    date: "2026-12-26",
+    readTime: "5 min read",
+    author: "EduErpee Technology",
+    body: [
+      { type: "paragraph", text: "In October 2026 the Uttar Pradesh Food Safety and Drug Administration (UPFSDA) directed retail pharmacies in the state to run a public website with details about the shop and its medicines. This article explains what the reports say the directive asks for, and what a medical store owner can do about it. It is based on published reports, not on the original order, so please read the latest official FSDA notice before you act." },
+      { type: "heading", text: "What the directive asks for, as reported" },
+      { type: "paragraph", text: "According to the reports we read, the website of a retail pharmacy has to show the following:" },
+      { type: "list", items: ["The pharmacy's name and its drug licence number", "The licence holder's name and address", "The registered pharmacist's name, registration number and photograph", "The licensed premises", "The medicine stock, updated every week"] },
+      { type: "paragraph", text: "The website address, and a QR code that opens it, has to be displayed prominently at the billing counter, so a customer can scan it and see the information on their phone. Reports say the rule applies from 1 November 2026." },
+      { type: "heading", text: "Hospital pharmacies and price details" },
+      { type: "paragraph", text: "Reports differ slightly on prices. Some say hospital pharmacies, and pharmacies serving in-patients, must also show purchase and selling price details (PTR and PTC), while one summary describes price disclosure more broadly. This is one of the points to confirm in the official notice for your type of pharmacy." },
+      { type: "heading", text: "What a medical store owner should do" },
+      { type: "list", items: ["Read the latest official FSDA notice, or ask your local drug inspector's office or chemist association what applies to your licence", "Keep your drug licence and your pharmacist's registration details ready, including a clear photograph", "Decide who will update the stock list every week, and how", "Get a website address (domain) and a website that can show all of the above", "Print the QR code and display it, with the address, at the billing counter"] },
+      { type: "heading", text: "Why the weekly stock update matters most" },
+      { type: "paragraph", text: "Setting up a website is a one-time job. The weekly stock list is the part that needs regular effort, because an outdated list defeats the purpose. A simple update panel that works on a phone, and a stock file you can export from your billing software, make this far easier than retyping a list every week." },
+      { type: "heading", text: "How Eduerpee can help" },
+      { type: "paragraph", text: "Eduerpee Technology builds pharmacy websites for medical stores and hospital pharmacies. The website has a licence and pharmacist profile, a weekly stock-update panel, a PTR and PTC rate list for hospital pharmacies, and a QR code for the counter. We do not publish fixed prices: the quote depends on how many shops or counters you run. We have offices in Azamgarh and Mau and serve other cities in Purvanchal and Uttar Pradesh remotely, with visits on request." },
+      { type: "sources", items: [
+        { label: "TeamLease RegTech: FSDAUP directs every retail pharmacy to run a public website", href: "https://teamleaseregtech.com/updates/article/60280/fsdaup-directs-every-retail-pharmacy-to-run-a-public-website" },
+        { label: "GKToday: Uttar Pradesh orders online disclosure by pharmacies", href: "https://www.gktoday.in/uttar-pradesh-orders-online-disclosure-by-pharmacies/" },
+        { label: "Vyapar: UP FSDA pharmacy website rule", href: "https://vyaparapp.in/blog/up-fsda-pharmacy-website-rule/" },
+      ] },
+      { type: "links", items: [
+        { label: "Pharmacy website development in Uttar Pradesh", href: "/pharmacy-website-development" },
+        { label: "Pharmacy Website in Azamgarh", href: "/pharmacy-website-development/azamgarh" },
+        { label: "Pharmacy Website in Mau", href: "/pharmacy-website-development/mau" },
+        { label: "Pharmacy Website in Lucknow", href: "/pharmacy-website-development/lucknow" },
+        { label: "Pharmacy Website in Varanasi", href: "/pharmacy-website-development/varanasi" },
+        { label: "Hospital Management System", href: "/solutions/hospital-management" },
+        { label: "Talk to us", href: "/contact" },
+      ] },
     ],
   },
 ];

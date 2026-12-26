@@ -12,6 +12,8 @@ export interface SolutionDetail {
   highlights: { title: string; text: string }[];
   deployment: string;
   faqs: { q: string; a: string }[];
+  /** Optional extra link shown under the deployment text (English entries only). */
+  relatedLink?: { text: string; label: string; href: string };
 }
 
 export interface SolutionDetailLabels {
@@ -158,6 +160,11 @@ export const solutionDetailsEn: Record<string, SolutionDetail> = {
       { q: "Is patient data kept secure?", a: "Access is role-based, and data is stored on the cloud or on your own server depending on the deployment you choose." },
       { q: "Can we move existing patient records?", a: "We can help import existing records from spreadsheets. The effort depends on how the data is kept today." },
     ],
+    relatedLink: {
+      text: "Running a medical store or hospital pharmacy in Uttar Pradesh? We also build the public pharmacy website that UP FSDA asks retail pharmacies to maintain.",
+      label: "Pharmacy website development in Uttar Pradesh",
+      href: "/pharmacy-website-development",
+    },
   },
   "custom-erp": {
     problem:
@@ -266,6 +273,11 @@ export const solutionDetailsEn: Record<string, SolutionDetail> = {
       { q: "Can it be configured for our departments?", a: "Yes. The system is set up around your departments and workflow." },
       { q: "How long does setup take?", a: "It depends on the size of the hospital and how many departments go live together. We give a timeline after understanding your setup." },
     ],
+    relatedLink: {
+      text: "Running a medical store or hospital pharmacy in Uttar Pradesh? We also build the public pharmacy website that UP FSDA asks retail pharmacies to maintain.",
+      label: "Pharmacy website development in Uttar Pradesh",
+      href: "/pharmacy-website-development",
+    },
   },
 };
 

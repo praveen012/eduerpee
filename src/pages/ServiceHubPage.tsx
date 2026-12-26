@@ -132,6 +132,11 @@ export default function ServiceHubPage({ hub }: { hub: HubKey }) {
             <Link to={`/${lang}${h.productHref}`} className="text-[13px] text-brand-orange hover:underline">
               {h.productLabel}
             </Link>
+            {hub === "pharmacy" && (
+              <Link to={`/${lang}/blog/up-fsda-pharmacy-website-rule-explained`} className="text-[13px] text-ink-500 hover:text-brand-orange">
+                Read: the UP FSDA pharmacy website rule, explained
+              </Link>
+            )}
             <CTAButton href={`/${lang}/contact`}>{isHi ? "हमसे बात करें" : "Talk to Us"}</CTAButton>
           </div>
         </Container>
