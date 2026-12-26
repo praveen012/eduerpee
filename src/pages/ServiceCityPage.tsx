@@ -22,9 +22,9 @@ export default function ServiceCityPage({ service }: { service: ServiceKey }) {
   if (!page) return <Navigate to={`/${lang}/404`} replace />;
 
   const cfg = serviceCityConfig[service];
-  const isHi = lang === "hi";
-  const copy = isHi ? page.hi : page.en;
-  const labels = isHi ? cfg.hi : cfg.en;
+  const isHi = lang === "hi" && !!page.hi && !!cfg.hi;
+  const copy = isHi && page.hi ? page.hi : page.en;
+  const labels = isHi && cfg.hi ? cfg.hi : cfg.en;
   const hq = contactInfo.offices[0];
   const url = `${SITE_URL}/en/${cfg.path}/${page.slug}`;
 
@@ -87,7 +87,7 @@ export default function ServiceCityPage({ service }: { service: ServiceKey }) {
         title={copy.seoTitle}
         description={copy.seoDescription}
         path={`/${cfg.path}/${page.slug}`}
-        localizedIn={["en", "hi"]}
+        localizedIn={page.hi ? ["en", "hi"] : ["en"]}
         jsonLd={jsonLd}
       />
       <PageHero
@@ -151,9 +151,10 @@ export default function ServiceCityPage({ service }: { service: ServiceKey }) {
                       to={`/${lang}/${serviceCityConfig[s.service].path}/${s.slug}`}
                       className="inline-block py-1 text-ink-500 hover:text-brand-orange"
                     >
-                      {(isHi ? serviceCityConfig[s.service].hi : serviceCityConfig[s.service].en).footerLabel(
-                        isHi ? s.hi.cityName : s.en.cityName
-                      )}
+                      {(isHi && s.hi && serviceCityConfig[s.service].hi
+                        ? serviceCityConfig[s.service].hi!
+                        : serviceCityConfig[s.service].en
+                      ).footerLabel(isHi && s.hi ? s.hi.cityName : s.en.cityName)}
                     </Link>
                   </li>
                 ))}

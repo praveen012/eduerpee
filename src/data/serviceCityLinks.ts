@@ -35,6 +35,18 @@ export const serviceCityLinks: ServiceCityLink[] = [
   { service: "website", slug: "deoria", en: "Deoria", hi: "देवरिया" },
   { service: "website", slug: "mirzapur", en: "Mirzapur", hi: "मिर्ज़ापुर" },
   { service: "erp", slug: "purvanchal", en: "Purvanchal", hi: "पूर्वांचल" },
+  { service: "pharmacy", slug: "azamgarh", en: "Azamgarh", hi: "Azamgarh" },
+  { service: "pharmacy", slug: "mau", en: "Mau", hi: "Mau" },
+  { service: "pharmacy", slug: "varanasi", en: "Varanasi", hi: "Varanasi" },
+  { service: "pharmacy", slug: "lucknow", en: "Lucknow", hi: "Lucknow" },
+  { service: "pharmacy", slug: "ballia", en: "Ballia", hi: "Ballia" },
+  { service: "pharmacy", slug: "ghazipur", en: "Ghazipur", hi: "Ghazipur" },
+  { service: "pharmacy", slug: "jaunpur", en: "Jaunpur", hi: "Jaunpur" },
+  { service: "pharmacy", slug: "gorakhpur", en: "Gorakhpur", hi: "Gorakhpur" },
+  { service: "pharmacy", slug: "deoria", en: "Deoria", hi: "Deoria" },
+  { service: "pharmacy", slug: "mirzapur", en: "Mirzapur", hi: "Mirzapur" },
+  { service: "pharmacy", slug: "ayodhya", en: "Ayodhya", hi: "Ayodhya" },
+  { service: "pharmacy", slug: "purvanchal", en: "Purvanchal", hi: "Purvanchal" },
 ];
 
 export const serviceFooterGroups: Record<
@@ -60,5 +72,10 @@ export const serviceFooterGroups: Record<
     path: "custom-erp-development",
     en: { group: "Custom ERP Development", label: (c) => `Custom ERP Development in ${c}` },
     hi: { group: "कस्टम ERP डेवलपमेंट", label: (c) => `${c} में कस्टम ERP डेवलपमेंट` },
+  },
+  pharmacy: {
+    path: "pharmacy-website-development",
+    en: { group: "Pharmacy Website Development", label: (c) => `Pharmacy Website in ${c}` },
+    hi: { group: "Pharmacy Website Development", label: (c) => `Pharmacy Website in ${c}` },
   },
 };

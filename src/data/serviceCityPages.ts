@@ -3,6 +3,7 @@ import { hospitalCityPages } from "./hospitalCityPages";
 import { instituteCityPages } from "./instituteCityPages";
 import { websiteCityPages } from "./websiteCityPages";
 import { erpCityPages } from "./erpCityPages";
+import { pharmacyCityPages } from "./pharmacyCityPages";
 
 export const serviceCityConfig: Record<ServiceKey, ServiceCityConfig> = {
   hospital: {
@@ -181,6 +182,31 @@ export const serviceCityConfig: Record<ServiceKey, ServiceCityConfig> = {
       groupLabel: "कस्टम ERP डेवलपमेंट",
     },
   },
+  pharmacy: {
+    path: "pharmacy-website-development",
+    productHref: "/contact",
+    schemaType: "Service",
+    en: {
+      schemaName: "Pharmacy Website Development (UP FSDA)",
+      eyebrowHq: "Headquarters",
+      eyebrowServing: "Serving",
+      featuresEyebrow: "What the website includes",
+      featuresHeading: "Everything the pharmacy website needs to show",
+      features: [
+        "Drug licence and licence-holder profile page",
+        "Registered pharmacist profile with registration number and photo",
+        "Weekly medicine stock list with a simple update panel",
+        "PTR and PTC rate list for hospital pharmacies",
+        "QR code for the billing counter that opens your website",
+        "Mobile-friendly pages, with domain and hosting help",
+      ],
+      productLink: "Talk to us about your pharmacy website →",
+      cta: "Get a Quote for Your Pharmacy Website",
+      faqHeading: (c) => `${c}, answered honestly`,
+      footerLabel: (c) => `Pharmacy Website in ${c}`,
+      groupLabel: "Pharmacy Website Development",
+    },
+  },
 };
 
 export const serviceCityPages: ServiceCityPage[] = [
@@ -188,6 +214,7 @@ export const serviceCityPages: ServiceCityPage[] = [
   ...instituteCityPages,
   ...websiteCityPages,
   ...erpCityPages,
+  ...pharmacyCityPages,
 ];
 
 export function findServiceCityPage(service: ServiceKey, slug: string | undefined) {

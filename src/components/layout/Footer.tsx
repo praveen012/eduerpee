@@ -4,10 +4,17 @@ import { Container } from "@/components/common/Container";
 import { useI18n } from "@/i18n/I18nProvider";
 import { contactInfo } from "@/data/content";
 import { primaryNav } from "@/data/nav";
-import { schoolErpCityPages } from "@/data/schoolErpCityPages";
-import { serviceCityLinks, serviceFooterGroups } from "@/data/serviceCityLinks";
-import type { ServiceKey } from "@/data/serviceCityTypes";
 import { FacebookIcon, InstagramIcon, LinkedinIcon, YoutubeIcon, WhatsappIcon } from "@/components/common/SocialIcons";
+
+// One link per service; each leads to an index page that links to every city page.
+const localHubs = [
+  { href: "/school-erp-software", en: "School ERP in Purvanchal", hi: "पूर्वांचल में स्कूल ERP" },
+  { href: "/hospital-management-software", en: "Hospital Management Software", hi: "हॉस्पिटल मैनेजमेंट सॉफ्टवेयर" },
+  { href: "/institute-management-software", en: "Coaching & Institute Software", hi: "कोचिंग व इंस्टीट्यूट सॉफ्टवेयर" },
+  { href: "/website-development-company", en: "Website Development", hi: "वेबसाइट डेवलपमेंट" },
+  { href: "/custom-erp-development/purvanchal", en: "Custom ERP Development", hi: "कस्टम ERP डेवलपमेंट" },
+  { href: "/pharmacy-website-development", en: "Pharmacy Website Development", hi: "", enOnly: true },
+] as { href: string; en: string; hi: string; enOnly?: boolean }[];
 
 export function Footer() {
   const { t, lang } = useI18n();
@@ -121,48 +128,26 @@ export function Footer() {
         </div>
 
         {hasCityPages && (
-        <div className="mt-12 border-t border-white/10 pt-8">
-          <h3 className="font-mono text-[11px] uppercase tracking-[0.16em] text-mist-200/40">
-            {lang === "hi" ? "पूर्वांचल में स्कूल ERP" : "School ERP in Purvanchal"}
-          </h3>
-          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-            {schoolErpCityPages.map((page) => (
-              <li key={page.slug}>
-                <Link
-                  to={withLang(`/school-erp-software/${page.slug}`)}
-                  className="inline-block py-1.5 text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors"
-                >
-                  {lang === "hi" ? `${page.hi.cityName} में स्कूल ERP` : `School ERP in ${page.en.cityName}`}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        )}
-
-        {hasCityPages && (Object.keys(serviceFooterGroups) as ServiceKey[]).map((key) => {
-          const cfg = serviceFooterGroups[key];
-          const items = serviceCityLinks.filter((p) => p.service === key);
-          return (
-            <div key={key} className="mt-8 border-t border-white/10 pt-8">
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.16em] text-mist-200/40">
-                {(lang === "hi" ? cfg.hi : cfg.en).group}
-              </h3>
-              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-                {items.map((page) => (
-                  <li key={page.slug}>
+          <div className="mt-12 border-t border-white/10 pt-8">
+            <h3 className="font-mono text-[11px] uppercase tracking-[0.16em] text-mist-200/40">
+              {lang === "hi" ? "पूर्वांचल में हमारी सेवाएं" : "Our services across Purvanchal"}
+            </h3>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+              {localHubs
+                .filter((h) => !h.enOnly || lang === "en")
+                .map((h) => (
+                  <li key={h.href}>
                     <Link
-                      to={withLang(`/${cfg.path}/${page.slug}`)}
+                      to={withLang(h.href)}
                       className="inline-block py-1.5 text-[13.5px] text-mist-200/70 hover:text-brand-orange transition-colors"
                     >
-                      {(lang === "hi" ? cfg.hi : cfg.en).label(lang === "hi" ? page.hi : page.en)}
+                      {lang === "hi" ? h.hi : h.en}
                     </Link>
                   </li>
                 ))}
-              </ul>
-            </div>
-          );
-        })}
+            </ul>
+          </div>
+        )}
 
         <div className="mt-14 border-t border-white/10 pt-8 pb-16 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between md:pb-0">
           <p className="text-[12.5px] text-mist-200/40">

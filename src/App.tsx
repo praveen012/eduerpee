@@ -9,6 +9,7 @@ const AboutPage = lazy(() => import("@/pages/AboutPage"));
 const TeamPage = lazy(() => import("@/pages/TeamPage"));
 const SolutionsPage = lazy(() => import("@/pages/SolutionsPage"));
 const SolutionDetailPage = lazy(() => import("@/pages/SolutionDetailPage"));
+const ServiceHubPage = lazy(() => import("@/pages/ServiceHubPage"));
 const ServicesPage = lazy(() => import("@/pages/ServicesPage"));
 const ServiceDetailPage = lazy(() => import("@/pages/ServiceDetailPage"));
 const IndustriesPage = lazy(() => import("@/pages/IndustriesPage"));
@@ -51,11 +52,17 @@ export default function App() {
               <Route path="industries" element={<IndustriesPage />} />
               <Route path="locations" element={<LocationsPage />} />
               <Route path="locations/:citySlug" element={<CityLandingPage />} />
+              <Route path="school-erp-software" element={<ServiceHubPage hub="school" />} />
               <Route path="school-erp-software/:citySlug" element={<SchoolErpCityPage />} />
+              <Route path="hospital-management-software" element={<ServiceHubPage hub="hospital" />} />
               <Route path="hospital-management-software/:citySlug" element={<ServiceCityPage service="hospital" />} />
+              <Route path="institute-management-software" element={<ServiceHubPage hub="institute" />} />
               <Route path="institute-management-software/:citySlug" element={<ServiceCityPage service="institute" />} />
+              <Route path="website-development-company" element={<ServiceHubPage hub="website" />} />
               <Route path="website-development-company/:citySlug" element={<ServiceCityPage service="website" />} />
               <Route path="custom-erp-development/:citySlug" element={<ServiceCityPage service="erp" />} />
+              <Route path="pharmacy-website-development" element={<ServiceHubPage hub="pharmacy" />} />
+              <Route path="pharmacy-website-development/:citySlug" element={<ServiceCityPage service="pharmacy" />} />
               <Route path="technologies" element={<TechnologiesPage />} />
               <Route path="case-studies" element={<CaseStudiesPage />} />
               <Route path="clients" element={<CaseStudiesPage />} />

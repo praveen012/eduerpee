@@ -5,7 +5,7 @@
 // or testimonials. Every page's context paragraphs and FAQs are written for that place
 // (not one template with the city name swapped) to avoid doorway-page patterns.
 
-export type ServiceKey = "hospital" | "institute" | "website" | "erp";
+export type ServiceKey = "hospital" | "institute" | "website" | "erp" | "pharmacy";
 
 export interface ServiceCityFaq {
   question: string;
@@ -26,7 +26,8 @@ export interface ServiceCityPage {
   slug: string;
   isHq: boolean;
   en: ServiceCityCopy;
-  hi: ServiceCityCopy;
+  /** Optional: pages without a Hindi version are English-only. */
+  hi?: ServiceCityCopy;
 }
 
 export interface ServiceCityConfig {
@@ -48,7 +49,7 @@ export interface ServiceCityConfig {
     footerLabel: (city: string) => string;
     groupLabel: string;
   };
-  hi: {
+  hi?: {
     eyebrowHq: string;
     eyebrowServing: string;
     featuresEyebrow: string;
