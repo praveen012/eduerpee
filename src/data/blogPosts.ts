@@ -232,6 +232,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-choose-right-erp-software",
+    seoTitle: "How to Choose ERP Software for Your Business in India",
     title: "How to Choose the Right ERP Software for Your Business",
     description:
       "What ERP software includes, why growing businesses need it, and a practical checklist covering workflows, customization, integrations and security.",
@@ -273,6 +274,11 @@ export const blogPosts: BlogPost[] = [
       { type: "subheading", text: "Evaluate Security" },
       { type: "paragraph", text: "Business systems contain sensitive information. Security should therefore be considered from the beginning. Important areas include:" },
       { type: "list", items: ["Role-based access", "Authentication", "Authorization", "Data encryption", "Audit logs", "Backup", "Monitoring"] },
+      { type: "heading", text: "Questions to ask every ERP vendor" },
+      { type: "paragraph", text: "A demo shows what a vendor wants you to see. These questions show how the project will actually run:" },
+      { type: "list", items: ["Which modules are included in the quoted price, and which are extra?", "Can the system be adjusted to our workflows, and who does that work?", "How will our existing data in spreadsheets or older software be moved in?", "Who trains our staff, and is the training in person?", "Who do we call when something stops working, and where is that team based?", "Where is our data stored, who can see it, and how are backups taken?", "Can we start with a few modules and add more later?"] },
+      { type: "heading", text: "Common mistakes when buying ERP" },
+      { type: "list", items: ["Choosing on the length of the feature list instead of the problems to be solved", "Skipping the step of writing down current workflows before the demos", "Not involving the people who will use the system every day", "Ignoring training and support until after the purchase", "Trying to switch every department on the same day instead of in phases"] },
       { type: "heading", text: "Custom ERP vs Ready-Made ERP" },
       { type: "paragraph", text: "A ready-made ERP can be useful when business processes closely match the software's existing functionality." },
       { type: "paragraph", text: "A custom ERP software solution can be considered when an organization has unique workflows or industry-specific requirements." },
@@ -290,7 +296,11 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: "Contact Eduerpee Technology to discuss your ERP requirements and explore the right solution for your organization." },
       { type: "links", items: [
         { label: "Custom & Cloud ERP", href: "/solutions/custom-erp" },
+        { label: "School ERP", href: "/solutions/school-erp" },
+        { label: "Hospital Management Software", href: "/solutions/hospital-management" },
         { label: "HRMS", href: "/solutions/hrms" },
+        { label: "Custom ERP development in Purvanchal", href: "/custom-erp-development/purvanchal" },
+        { label: "School ERP Software in Azamgarh", href: "/school-erp-software/azamgarh" },
         { label: "Software & IT Consulting", href: "/services/software-consulting" },
         { label: "Contact Us", href: "/contact" },
       ] },
@@ -515,7 +525,7 @@ export const blogPosts: BlogPost[] = [
       { type: "paragraph", text: "Shortlist two or three vendors, ask for the same demo from each, and let the accountant, one teacher and the principal sit through it. They will each notice different things. Then ask for a short pilot or a detailed written scope before you commit." },
       { type: "heading", text: "About Eduerpee in Azamgarh" },
       { type: "paragraph", text: "Eduerpee Technology is headquartered in Azamgarh, Uttar Pradesh. Our School Management ERP covers admissions, attendance, fee collection, exams and report cards, a parent portal and Android companion app, staff payroll and library. For schools in Azamgarh we can do the demo, setup and staff training in person. For schools in Mau, Jaunpur, Varanasi, Gorakhpur, Lucknow and elsewhere we work remotely and visit on request." },
-      { type: "links", items: [{ label: "School ERP Software in Azamgarh", href: "/school-erp-software/azamgarh" }, { label: "School Management ERP", href: "/solutions/school-erp" }, { label: "Our Azamgarh office", href: "/locations/azamgarh" }, { label: "Book a Free Demo", href: "/contact" }] },
+      { type: "links", items: [{ label: "School ERP Software in Azamgarh", href: "/school-erp-software/azamgarh" }, { label: "School Management ERP", href: "/solutions/school-erp" }, { label: "School ERP Software in Mau", href: "/school-erp-software/mau" }, { label: "School ERP Software in Jaunpur", href: "/school-erp-software/jaunpur" }, { label: "School ERP Software in Varanasi", href: "/school-erp-software/varanasi" }, { label: "School ERP Software in Gorakhpur", href: "/school-erp-software/gorakhpur" }, { label: "How to choose ERP software for your business", href: "/blog/how-to-choose-right-erp-software" }, { label: "Our Azamgarh office", href: "/locations/azamgarh" }, { label: "Book a Free Demo", href: "/contact" }] },
     ],
   },
 ];
