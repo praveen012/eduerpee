@@ -64,6 +64,36 @@ function BlockRenderer({ block, lang }: { block: BlogBlock; lang: string }) {
           {block.text}
         </p>
       );
+    case "note":
+      return (
+        <div className="mt-5 rounded-lg border-l-4 border-brand-orange bg-brand-orange/5 px-4 py-3">
+          <p className="text-[12.5px] font-semibold text-brand-orange">{block.label}</p>
+          <p className="mt-1 text-[13.5px] italic leading-relaxed text-ink-700 dark:text-mist-200/80">{block.text}</p>
+        </div>
+      );
+    case "table":
+      return (
+        <div className="mt-5 overflow-x-auto">
+          <table className="w-full border-collapse text-left text-[13.5px]">
+            <thead>
+              <tr>
+                {block.rows[0].map((h) => (
+                  <th key={h} className="border-b border-ink-900/15 dark:border-white/15 px-3 py-2 font-semibold text-ink-800 dark:text-mist-100">{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.slice(1).map((row) => (
+                <tr key={row[0]}>
+                  {row.map((c, i) => (
+                    <td key={i} className="border-b border-ink-900/10 dark:border-white/10 px-3 py-2 text-ink-600 dark:text-mist-200/75">{c}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      );
     case "sources":
       return (
         <div className="mt-8 border-t border-ink-900/10 dark:border-white/10 pt-6">

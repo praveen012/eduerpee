@@ -13,6 +13,10 @@ export type BlogBlock =
   | { type: "list"; items: string[] }
   | { type: "flow"; text: string }
   | { type: "links"; items: { label: string; href: string }[] }
+  /** Highlighted verification or tip box. */
+  | { type: "note"; label: string; text: string }
+  /** Simple table: first row is the header. */
+  | { type: "table"; rows: string[][] }
   /** External references. href is a full https URL, rendered as a normal outbound link. */
   | { type: "sources"; items: { label: string; href: string }[] };
 
@@ -532,32 +536,47 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "up-fsda-pharmacy-website-rule-explained",
-    seoTitle: "UP FSDA Pharmacy Website Rule Explained for Medical Stores",
-    title: "UP FSDA Pharmacy Website Rule: What Medical Stores in Uttar Pradesh Need to Know",
+    seoTitle: "UP FSDA Pharmacy Website Rule: A Practical Guide for Chemists",
+    title: "Your Medical Store Needs a Website: A Practical Guide to the UP FSDA Directive",
     description:
-      "What the UP FSDA directive asks retail pharmacies to publish on a public website, the weekly stock update, the counter QR code, and what to check first.",
+      "A chemist's guide to the UP FSDA pharmacy website directive: pages to build, a weekly stock routine, the counter QR code, common mistakes. Verify with UP FSDA.",
     category: "Pharmacy",
     date: "2026-12-26",
-    readTime: "5 min read",
+    readTime: "6 min read",
     author: "EduErpee Technology",
     body: [
-      { type: "paragraph", text: "In October 2026 the Uttar Pradesh Food Safety and Drug Administration (UPFSDA) directed retail pharmacies in the state to run a public website with details about the shop and its medicines. This article explains what the reports say the directive asks for, and what a medical store owner can do about it. It is based on published reports, not on the original order, so please read the latest official FSDA notice before you act." },
-      { type: "heading", text: "What the directive asks for, as reported" },
-      { type: "paragraph", text: "According to the reports we read, the website of a retail pharmacy has to show the following:" },
-      { type: "list", items: ["The pharmacy's name and its drug licence number", "The licence holder's name and address", "The registered pharmacist's name, registration number and photograph", "The licensed premises", "The medicine stock, updated every week"] },
-      { type: "paragraph", text: "The website address, and a QR code that opens it, has to be displayed prominently at the billing counter, so a customer can scan it and see the information on their phone. Reports say the rule applies from 1 November 2026." },
-      { type: "heading", text: "Hospital pharmacies and price details" },
-      { type: "paragraph", text: "Reports differ slightly on prices. Some say hospital pharmacies, and pharmacies serving in-patients, must also show purchase and selling price details (PTR and PTC), while one summary describes price disclosure more broadly. This is one of the points to confirm in the official notice for your type of pharmacy." },
-      { type: "heading", text: "What a medical store owner should do" },
-      { type: "list", items: ["Read the latest official FSDA notice, or ask your local drug inspector's office or chemist association what applies to your licence", "Keep your drug licence and your pharmacist's registration details ready, including a clear photograph", "Decide who will update the stock list every week, and how", "Get a website address (domain) and a website that can show all of the above", "Print the QR code and display it, with the address, at the billing counter"] },
-      { type: "heading", text: "Why the weekly stock update matters most" },
-      { type: "paragraph", text: "Setting up a website is a one-time job. The weekly stock list is the part that needs regular effort, because an outdated list defeats the purpose. A simple update panel that works on a phone, and a stock file you can export from your billing software, make this far easier than retyping a list every week." },
+      { type: "note", label: "Please verify with UP FSDA", text: "We wrote this from published news reports and legal-update summaries, not from the original order. Please cross-check every point with the latest official notice from UP FSDA or your district drug licensing office before you act on it." },
+      { type: "paragraph", text: "If you run a medical store in Uttar Pradesh, you have probably heard that FSDA wants every retail pharmacy to have its own website. This guide skips the news angle and looks at the practical side: which pages you would need, who keeps them up to date, and how to avoid the mistakes that are easy to make." },
+      { type: "heading", text: "The directive in plain words" },
+      { type: "paragraph", text: "In October 2026 the Uttar Pradesh Food Safety and Drug Administration directed retail pharmacies to run a public website with details of the shop and its medicines. Reports say it applies from 1 November 2026. The website address and a QR code have to be shown at the billing counter, so a customer can open the page on a phone." },
+      { type: "heading", text: "Does this apply to your shop?" },
+      { type: "paragraph", text: "Reports describe the rule as covering retail pharmacies across the state. They also say hospital pharmacies, and pharmacies serving in-patients, have extra price disclosures. If you run a stand-alone chemist shop, a pharmacy inside a nursing home, or a pharmacy attached to a hospital, your page list will differ slightly." },
+      { type: "note", label: "Please verify with UP FSDA", text: "Ask your drug licensing office which category your licence falls in and what exactly it has to show." },
+      { type: "heading", text: "The pages your website needs" },
+      { type: "paragraph", text: "Thinking in pages makes the job easier to plan. Based on the items reported, a compliant website would have roughly these parts:" },
+      { type: "table", rows: [
+        ["Page", "What goes on it", "Updated"],
+        ["Shop details", "Pharmacy name, premises address, drug licence number, licence holder name and address", "When something changes"],
+        ["Pharmacist", "Registered pharmacist's name, registration number and photograph", "When the pharmacist changes"],
+        ["Medicine stock", "The list of medicines you hold", "Every week"],
+        ["Price list (hospital pharmacies)", "Purchase and selling price details, PTR and PTC", "Check the official notice"],
+      ] },
+      { type: "note", label: "Please verify with UP FSDA", text: "The exact fields and the format of the stock list should be taken from the official notice, not from this table." },
+      { type: "heading", text: "The weekly stock update is the real work" },
+      { type: "paragraph", text: "Building the website happens once. The stock list is what you will deal with every week, and an outdated list defeats the purpose of the rule. Some habits help:" },
+      { type: "list", items: ["Fix one day and one person for the update, for example the same weekday after the main supplier delivery", "Update from your billing or stock register rather than from memory", "Use a form or panel you can open on a phone, so the update does not wait for a computer", "Keep a short record of when you last updated"] },
+      { type: "heading", text: "The QR code at the counter" },
+      { type: "paragraph", text: "The QR code is what connects the shop to the website. Print it large enough to scan from a normal counter distance, keep it where customers actually look, and test it with a phone before you stick it up. Show the website address next to it as well, since that is also what the reports say should be displayed." },
+      { type: "heading", text: "Mistakes to avoid" },
+      { type: "list", items: ["Publishing the site once and never updating the stock list", "Using an old or unclear photograph of the pharmacist", "Leaving out the licence number or the licence holder's address", "Printing a QR code that opens a broken or wrong page", "Copying the website of another shop instead of your own details"] },
+      { type: "heading", text: "A simple plan" },
+      { type: "list", items: ["This week: read the official notice and collect your licence and pharmacist details", "Next: get a domain name and have the website built", "Then: decide who does the weekly update and test it once", "Finally: print the QR code and display it, with the address, at the counter"] },
       { type: "heading", text: "How Eduerpee can help" },
       { type: "paragraph", text: "Eduerpee Technology builds pharmacy websites for medical stores and hospital pharmacies. The website has a licence and pharmacist profile, a weekly stock-update panel, a PTR and PTC rate list for hospital pharmacies, and a QR code for the counter. We do not publish fixed prices: the quote depends on how many shops or counters you run. We have offices in Azamgarh and Mau and serve other cities in Purvanchal and Uttar Pradesh remotely, with visits on request." },
+      { type: "note", label: "Please verify with UP FSDA", text: "Whichever vendor you choose, make sure the website shows exactly what the latest official requirement asks for before you publish it." },
       { type: "sources", items: [
         { label: "TeamLease RegTech: FSDAUP directs every retail pharmacy to run a public website", href: "https://teamleaseregtech.com/updates/article/60280/fsdaup-directs-every-retail-pharmacy-to-run-a-public-website" },
         { label: "GKToday: Uttar Pradesh orders online disclosure by pharmacies", href: "https://www.gktoday.in/uttar-pradesh-orders-online-disclosure-by-pharmacies/" },
-        { label: "Vyapar: UP FSDA pharmacy website rule", href: "https://vyaparapp.in/blog/up-fsda-pharmacy-website-rule/" },
       ] },
       { type: "links", items: [
         { label: "Pharmacy website development in Uttar Pradesh", href: "/pharmacy-website-development" },
