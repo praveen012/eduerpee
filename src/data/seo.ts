@@ -44,7 +44,7 @@ export const seoBase = {
     description: "Meet the leadership team at EduErpee Technology Private Limited.",
   },
   careers: {
-    title: "Careers",
+    title: "Careers in Azamgarh, Uttar Pradesh",
     description: "Careers at EduErpee Technology Private Limited.",
   },
   contact: {
@@ -63,7 +63,7 @@ export const seoBase = {
       "EduErpee serves Azamgarh, Varanasi, Gorakhpur, Lucknow, Jaunpur, Mau and Delhi NCR on-site, with remote delivery for clients in the USA, EU, UAE and Gulf.",
   },
   blog: {
-    title: "Blog",
+    title: "Blog: ERP, AI and Cloud Guides",
     description: "Insights on ERP, AI, cloud, cybersecurity and digital transformation from EduErpee Technology.",
   },
   notFound: {

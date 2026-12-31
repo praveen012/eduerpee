@@ -137,6 +137,11 @@ export default function ServiceHubPage({ hub }: { hub: HubKey }) {
                 Read: the UP FSDA pharmacy website rule, explained
               </Link>
             )}
+            {hub === "pharmacy" && (
+              <Link to={`/${lang}/blog/what-to-put-on-a-medical-store-website`} className="text-[13px] text-ink-500 hover:text-brand-orange">
+                Read: what to put on a medical store website, page by page
+              </Link>
+            )}
             <CTAButton href={`/${lang}/contact`}>{isHi ? "हमसे बात करें" : "Talk to Us"}</CTAButton>
           </div>
         </Container>
