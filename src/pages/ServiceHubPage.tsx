@@ -142,6 +142,16 @@ export default function ServiceHubPage({ hub }: { hub: HubKey }) {
                 Read: what to put on a medical store website, page by page
               </Link>
             )}
+            {hub === "pharmacy" && (
+              <Link to={`/${lang}/blog/weekly-stock-update-routine-for-chemists`} className="text-[13px] text-ink-500 hover:text-brand-orange">
+                Read: a simple weekly stock update routine for chemists
+              </Link>
+            )}
+            {hub === "pharmacy" && (
+              <Link to={`/${lang}/blog/pharmacy-counter-qr-code-placement-guide`} className="text-[13px] text-ink-500 hover:text-brand-orange">
+                Read: the counter QR code, placement and link guide
+              </Link>
+            )}
             <CTAButton href={`/${lang}/contact`}>{isHi ? "हमसे बात करें" : "Talk to Us"}</CTAButton>
           </div>
         </Container>

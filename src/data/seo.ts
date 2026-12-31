@@ -45,7 +45,7 @@ export const seoBase = {
   },
   careers: {
     title: "Careers in Azamgarh, Uttar Pradesh",
-    description: "Careers at EduErpee Technology Private Limited.",
+    description: "Open roles at EduErpee Technology in Azamgarh: Business Development Manager and Sales Executive, each with 2+ years of experience.",
   },
   contact: {
     title: "Contact Us",

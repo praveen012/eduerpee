@@ -330,7 +330,7 @@ export const team: TeamMember[] = [
     name: "Priya Kumari",
     role: "Director – Human Resources",
     bio: "Leads HR planning, talent acquisition and team building, driving EduErpee's operational excellence and growth.",
-    photoUrl: "/team/mridu-pandey.jpg",
+    photoUrl: "/team/mridu-pandey.webp",
     photoObjectPosition: "center 15%",
   },
   {
@@ -338,7 +338,7 @@ export const team: TeamMember[] = [
     name: "Mridu Pandey",
     role: "Business Development Manager",
     bio: "Bridges business challenges and technology solutions by understanding client requirements and market trends.",
-    photoUrl: "/team/priya-kumari.jpg",
+    photoUrl: "/team/priya-kumari.webp",
     photoObjectPosition: "center 15%",
   },
   {
@@ -346,7 +346,7 @@ export const team: TeamMember[] = [
     name: "Uday Shankar Pandey",
     role: "Chief Marketing Officer",
     bio: "Oversees digital marketing, branding, product promotion and market research, working closely with sales and product teams to drive growth.",
-    photoUrl: "/team/uday-shankar-pandey.jpg",
+    photoUrl: "/team/uday-shankar-pandey.webp",
     photoObjectPosition: "center 25%",
   },
   {
@@ -354,7 +354,7 @@ export const team: TeamMember[] = [
     name: "Sushil Jaiswal",
     role: "CEO & CTO",
     bio: "Leads EduErpee's vision, strategy and technology innovation, overseeing business operations and technology development.",
-    photoUrl: "/team/sushil-jaiswal.jpg",
+    photoUrl: "/team/sushil-jaiswal.webp",
     photoObjectPosition: "center 20%",
   },
   {
@@ -362,7 +362,7 @@ export const team: TeamMember[] = [
     name: "Dharmendra Singh",
     role: "Client Relationship Manager",
     bio: "Acts as the bridge between clients and technical teams, ensuring smooth communication and timely delivery.",
-    photoUrl: "/team/dharmendra-singh.jpg",
+    photoUrl: "/team/dharmendra-singh.webp",
     photoObjectPosition: "center 15%",
   },
   {
@@ -370,7 +370,7 @@ export const team: TeamMember[] = [
     name: "Anil Jaiswal",
     role: "Operations Delivery Manager",
     bio: "Ensures seamless execution of IT projects, aligning operational strategy with client expectations from resourcing through delivery.",
-    photoUrl: "/team/anil-jaiswal.jpg",
+    photoUrl: "/team/anil-jaiswal.webp",
     photoObjectPosition: "center 20%",
   },
 ];

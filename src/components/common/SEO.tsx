@@ -29,8 +29,11 @@ export function SEO({ title, description, path = "/", jsonLd, image, noindex = f
   const canonical = `${SITE_URL}/${canonicalLang}${path === "/" ? "" : path}`;
   // Keep the brand suffix unless it would push the title past ~65 characters,
   // where search engines start cutting titles off.
+  // When even that is too long, fall back to the short brand so the title
+  // still differs from the page's H1 (identical title and H1 gets flagged).
   const withBrand = `${title} | EduErpee Technology`;
-  const pageTitle = withBrand.length > 65 ? title : withBrand;
+  const withShortBrand = `${title} | EduErpee`;
+  const pageTitle = withBrand.length <= 65 ? withBrand : withShortBrand.length <= 65 ? withShortBrand : title;
   const ogImage = image ?? DEFAULT_OG_IMAGE;
   const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 

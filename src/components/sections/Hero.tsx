@@ -131,7 +131,7 @@ export function Hero() {
               sizes="(min-width: 1024px) 560px, 90vw"
               width={1000}
               height={917}
-              alt=""
+              alt="Globe marking EduErpee service areas: Azamgarh, Delhi NCR, UAE and Europe"
               fetchPriority="high"
               decoding="async"
               className={`relative z-0 h-auto w-full select-none transition-opacity duration-500 ${globeLive ? "opacity-0" : "opacity-100"}`}
