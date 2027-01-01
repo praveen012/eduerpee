@@ -10,10 +10,9 @@ export function TeamCard({ member }: { member: TeamMember }) {
   return (
     <div className="overflow-hidden rounded-lg border border-ink-900/10 dark:border-white/10 bg-white dark:bg-navy-900">
       {member.photoUrl ? (
-        // Fixed 1:1 box regardless of the source photo's own aspect ratio —
-        // object-cover + a per-person object-position (set in content.ts)
-        // keeps the face framed instead of being cropped awkwardly.
-        <div className="aspect-square w-full overflow-hidden bg-mist-100 dark:bg-navy-950">
+        // Small round avatar. object-cover + a per-person object-position (set in
+        // content.ts) keeps the face framed whatever the source photo's aspect ratio.
+        <div className="mx-5 mt-5 h-28 w-28 overflow-hidden rounded-full bg-mist-100 dark:bg-navy-950">
           <img
             src={member.photoUrl}
             alt={member.name}
@@ -23,11 +22,11 @@ export function TeamCard({ member }: { member: TeamMember }) {
           />
         </div>
       ) : (
-        <div className="flex aspect-square w-full items-center justify-center bg-gradient-to-br from-brand-orange to-domain-enterprise">
-          <span className="font-display text-3xl font-semibold text-white">{initials}</span>
+        <div className="mx-5 mt-5 flex h-28 w-28 items-center justify-center rounded-full bg-gradient-to-br from-brand-orange to-domain-enterprise">
+          <span className="font-display text-2xl font-semibold text-white">{initials}</span>
         </div>
       )}
-      <div className="p-5">
+      <div className="p-5 pt-4">
         <h3 className="font-display text-[15px] font-semibold text-ink-900 dark:text-mist-100">{member.name}</h3>
         <div className="text-[12.5px] font-medium text-brand-orange">{member.role}</div>
         <p className="mt-2 text-[13px] leading-relaxed text-ink-500 dark:text-mist-200/70">{member.bio}</p>
