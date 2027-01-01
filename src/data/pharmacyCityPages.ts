@@ -31,13 +31,13 @@ const sc = (
     // page says so once in plain words and answers the question in an FAQ.
     context: [
       ...context,
-      `Medical store website in ${cityName}: whether you call your shop a medical store, a chemist shop or a pharmacy, the website we build is the same. It is a public page with your shop name, drug licence details, registered pharmacist, premises and weekly stock list, plus a QR code for the billing counter. A hospital pharmacy can use it too.`,
+      `Medical store website in ${cityName}: whether you call your shop a medical store, a chemist shop or a pharmacy, the website we build is the same. It is a public page with your shop name, drug licence details, registered pharmacist, premises and weekly stock list, plus a QR code for the billing counter. A hospital pharmacy can use it too. Please verify the latest requirements once with UP FSDA (UPFSDA) before you go live.`,
     ],
     faqs: [
       ...faqs,
       {
         question: `Do you build a website for a medical store or chemist shop in ${cityName}?`,
-        answer: `Yes. "Medical store", "chemist shop" and "pharmacy" mean the same shop here, and the website is built for all of them. Please check the latest official FSDA notice for what applies to your shop, and contact us for a quote.`,
+        answer: `Yes. "Medical store", "chemist shop" and "pharmacy" mean the same shop here, and the website is built for all of them. Please verify what applies to your shop with UPFSDA (UP FSDA) once, and contact us for a quote.`,
       },
     ],
   },

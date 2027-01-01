@@ -83,7 +83,7 @@ const hubs: Record<
     intro:
       "Uttar Pradesh's drug regulator has directed retail pharmacies to run a public website. We build it for medical stores and hospital pharmacies. Choose your city below. Azamgarh and Mau have our offices, and other cities are served remotely with visits on request. Please check the latest official FSDA notice for what applies to your shop.",
     productHref: "/contact",
-    about: ["A pharmacy website for Uttar Pradesh is a public page that shows the shop name, drug licence details, registered pharmacist, premises and stock information as the regulator requires. We build it, add a weekly stock-update panel and prepare a QR code for the billing counter.", "Rules change, so please check the latest official FSDA notice for what applies to your shop. We build the pages to match what you tell us and update them when requirements change.", "Prices depend on the pages and features, so please contact us for a quote."],
+    about: ["A pharmacy website for Uttar Pradesh is a public page that shows the shop name, drug licence details, registered pharmacist, premises and stock information as the regulator requires. We build it, add a weekly stock-update panel and prepare a QR code for the billing counter.", "Rules change, so please verify what applies to your shop with UP FSDA (UPFSDA) once before you go live. We build the pages to match what you tell us and update them when requirements change.", "Prices depend on the pages and features, so please contact us for a quote."],
     productLabel: "Talk to us about your pharmacy website →",
   },
 };
@@ -126,6 +126,14 @@ export default function ServiceHubPage({ hub }: { hub: HubKey }) {
               {h.about.map((t) => (
                 <p key={t} className="text-[14px] leading-relaxed text-ink-500 dark:text-mist-200/70">{t}</p>
               ))}
+              {hub === "pharmacy" && (
+                <div className="mt-5 rounded-lg border-l-4 border-brand-orange bg-brand-orange/5 px-4 py-3">
+              <p className="text-[12.5px] font-semibold text-brand-orange">Please verify with UP FSDA (UPFSDA)</p>
+              <p className="mt-1 text-[13.5px] italic leading-relaxed text-ink-700 dark:text-mist-200/80">
+                Ask your drug licensing office which category your licence falls in and what exactly it has to show.
+              </p>
+            </div>
+              )}
               <h2 className="pt-4 font-display text-xl font-semibold text-ink-900 dark:text-mist-100">Choose your city</h2>
             </div>
           )}

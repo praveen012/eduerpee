@@ -540,13 +540,13 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "UP FSDA Pharmacy Website Rule: A Practical Guide for Chemists",
     title: "Your Medical Store Needs a Website: A Practical Guide to the UP FSDA Directive",
     description:
-      "A chemist's guide to the UP FSDA pharmacy website directive: pages to build, a weekly stock routine, the counter QR code, common mistakes. Verify with UP FSDA.",
+      "A chemist's guide to the UP FSDA pharmacy website directive: pages to build, a weekly stock routine, the counter QR code, common mistakes. Verify with UPFSDA.",
     category: "Pharmacy",
     date: "2026-12-26",
     readTime: "6 min read",
     author: "EduErpee Technology",
     body: [
-      { type: "note", label: "Please verify with UP FSDA", text: "We wrote this from published news reports and legal-update summaries, not from the original order. Please cross-check every point with the latest official notice from UP FSDA or your district drug licensing office before you act on it." },
+      { type: "note", label: "Please verify with UP FSDA (UPFSDA)", text: "We wrote this from published news reports and legal-update summaries, not from the original order. Please cross-check every point with the latest official notice from UP FSDA or your district drug licensing office before you act on it." },
       { type: "paragraph", text: "If you run a medical store in Uttar Pradesh, you have probably heard that FSDA wants every retail pharmacy to have its own website. This guide skips the news angle and looks at the practical side: which pages you would need, who keeps them up to date, and how to avoid the mistakes that are easy to make." },
       { type: "heading", text: "The directive in plain words" },
       { type: "paragraph", text: "In October 2026 the Uttar Pradesh Food Safety and Drug Administration directed retail pharmacies to run a public website with details of the shop and its medicines. Reports say it applies from 1 November 2026. The website address and a QR code have to be shown at the billing counter, so a customer can open the page on a phone." },
@@ -602,7 +602,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min read",
     author: "EduErpee Technology",
     body: [
-      { type: "note", label: "Please verify with UP FSDA", text: "This checklist is practical advice based on news reports about the UP FSDA directive, not on the original order. Before you publish, compare every page with the latest official notice from UP FSDA or your district drug licensing office." },
+      { type: "note", label: "Please verify with UP FSDA (UPFSDA)", text: "This checklist is practical advice based on news reports about the UP FSDA directive, not on the original order. Before you publish, compare every page with the latest official notice from UP FSDA or your district drug licensing office." },
       { type: "paragraph", text: "Most chemists who decide to build a website get stuck on the same question: what exactly goes on it? A medical store website does not need to be big. It needs a few pages, each doing one job properly. This checklist goes page by page, so you or your web developer can tick items off." },
       { type: "paragraph", text: "If you want the background on the directive itself, read our guide to the UP FSDA pharmacy website rule first. This post is the hands-on companion." },
       { type: "heading", text: "Page 1: Home" },
@@ -668,7 +668,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min read",
     author: "EduErpee Technology",
     body: [
-      { type: "note", label: "Please verify with UP FSDA", text: "News reports say the UP FSDA directive asks pharmacies to update their stock information every week. We have not seen the original order, so confirm the update frequency and the format of the list with the latest official notice or your district drug licensing office." },
+      { type: "note", label: "Please verify with UP FSDA (UPFSDA)", text: "News reports say the UP FSDA directive asks pharmacies to update their stock information every week. We have not seen the original order, so confirm the update frequency and the format of the list with the latest official notice or your district drug licensing office." },
       { type: "paragraph", text: "Building a pharmacy website is a one-time job. The stock list is different. It has to be right again next week, and the week after that. Most shops will not struggle with the website itself. They will struggle with keeping the list current when the counter is busy." },
       { type: "paragraph", text: "This post is about that routine: who does the update, when, from which source, and how to make sure it still happens during a festival rush or when the usual person is on leave." },
       { type: "heading", text: "Why an old list is worse than a short list" },
@@ -742,7 +742,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "5 min read",
     author: "EduErpee Technology",
     body: [
-      { type: "note", label: "Please verify with UP FSDA", text: "News reports say the website address and a QR code must be displayed at the billing counter. We have not seen the original order, so check the latest official notice or your district drug licensing office for exactly what has to be shown and where." },
+      { type: "note", label: "Please verify with UP FSDA (UPFSDA)", text: "News reports say the website address and a QR code must be displayed at the billing counter. We have not seen the original order, so check the latest official notice or your district drug licensing office for exactly what has to be shown and where." },
       { type: "paragraph", text: "A QR code looks like the simplest part of the pharmacy website rule. It is a small square on a sheet of paper. But a QR code that is too small, hidden behind glare or linked to the wrong page is as good as no QR code. This guide covers the practical details." },
       { type: "heading", text: "What the QR code is for" },
       { type: "paragraph", text: "The idea reported is simple: a customer at the counter scans the code with a phone and lands on your pharmacy's website. So the code only has to do one thing well, which is to open the right page quickly on a phone." },

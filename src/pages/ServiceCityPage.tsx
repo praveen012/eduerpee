@@ -103,6 +103,14 @@ export default function ServiceCityPage({ service }: { service: ServiceKey }) {
               {para}
             </p>
           ))}
+          {service === "pharmacy" && (
+            <div className="mt-5 rounded-lg border-l-4 border-brand-orange bg-brand-orange/5 px-4 py-3">
+              <p className="text-[12.5px] font-semibold text-brand-orange">Please verify with UP FSDA (UPFSDA)</p>
+              <p className="mt-1 text-[13.5px] italic leading-relaxed text-ink-700 dark:text-mist-200/80">
+                Ask your drug licensing office which category your licence falls in and what exactly it has to show.
+              </p>
+            </div>
+          )}
         </Container>
       </section>
 
