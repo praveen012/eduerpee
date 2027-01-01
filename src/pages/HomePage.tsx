@@ -13,7 +13,6 @@ import { IndustriesSection } from "@/components/sections/IndustriesSection";
 import { WhyUsSection } from "@/components/sections/WhyUsSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { TestimonialsSection } from "@/components/sections/TestimonialsSection";
-import { TeamSection } from "@/components/sections/TeamSection";
 import { GlobalPresenceSection } from "@/components/sections/GlobalPresenceSection";
 import { FooterCTA } from "@/components/sections/FooterCTA";
 
@@ -116,7 +115,6 @@ export default function HomePage() {
       <WhyUsSection />
       <ProcessSection />
       <TestimonialsSection />
-      <TeamSection />
       <GlobalPresenceSection />
       <FooterCTA />
     </>
